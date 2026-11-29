@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Admin – Raj SSO</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;background:#f1f5f9;color:#0f172a}
+header{background:#0f172a;color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+nav button{background:none;border:0;color:#cbd5e1;padding:8px 10px;font-size:14px;cursor:pointer;border-radius:6px}nav button.on{background:#2563eb;color:#fff}
+main{max-width:900px;margin:0 auto;padding:14px}.card{background:#fff;border-radius:10px;padding:14px;margin-bottom:14px;box-shadow:0 1px 3px #0001}
+label{display:block;font-weight:600;margin:10px 0 4px;font-size:13px}input,textarea,select{width:100%;padding:9px;border:1px solid #cbd5e1;border-radius:7px;font:inherit}
+textarea{min-height:320px;font-family:ui-monospace,monospace;font-size:13px}
+.btn{background:#2563eb;color:#fff;border:0;padding:9px 14px;border-radius:7px;font:inherit;cursor:pointer;margin:6px 6px 0 0}.btn.g{background:#475569}.btn.r{background:#dc2626}.btn.s{padding:5px 9px;font-size:13px}
+.row{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:9px 0;border-bottom:1px solid #e2e8f0;flex-wrap:wrap}.row:last-child{border:0}
+#st{position:sticky;top:0;padding:8px 14px;font-size:13px;z-index:5}#st.ok{background:#dcfce7}#st.err{background:#fee2e2}
+.tb button{margin:2px}iframe{width:100%;height:340px;border:1px solid #cbd5e1;border-radius:7px;background:#fff}small{color:#64748b}.hide{display:none}.bd{background:#fde68a;padding:1px 6px;border-radius:5px;font-size:12px}
+</style></head><body>
+<header><b>⚙️ Raj SSO Admin</b><nav id="nav" class="hide">
+<button data-v="posts">पोस्ट</button><button data-v="edit">नई पोस्ट</button><button data-v="home">Home</button><button data-v="pages">Pages</button><button data-v="sitemap">Sitemap</button><button data-v="settings">Settings</button><button id="out">Logout</button></nav></header>
+<div id="st"></div>
+<main>
+<section id="login" class="card"><h3>GitHub से कनेक्ट करें</h3>
+<small>Fine-grained token बनाएं (सिर्फ इसी repo के लिए, Contents: Read and write)। Token सिर्फ आपके इस ब्राउज़र में रहता है।</small>
+<label>Repository (username/repo)</label><input id="repo" placeholder="vikash/rajsso">
+<label>Branch</label><input id="branch" value="main">
+<label>GitHub Token</label><input id="token" type="password" placeholder="github_pat_...">
+<button class="btn" id="conn">Connect</button></section>
+
+<section id="v-posts" class="hide"><div class="card"><button class="btn" onclick="newPost()">+ नई पोस्ट</button><div id="plist"></div></div></section>
+
+<section id="v-edit" class="hide"><div class="card">
+<label>Title (H1 / SEO title)</label><input id="f-title">
+<label>URL path (जैसे blog/apna-khata-login.html)</label><input id="f-path" placeholder="blog/my-post.html">
+<label>Meta description (150-160 अक्षर)</label><textarea id="f-desc" style="min-height:70px"></textarea>
+<label>Keywords (comma से अलग)</label><input id="f-kw">
+<label>Content (HTML)</label>
+<div class="tb"><button class="btn s g" data-t="h2">H2</button><button class="btn s g" data-t="h3">H3</button><button class="btn s g" data-t="b">Bold</button><button class="btn s g" data-t="a">Link</button><button class="btn s g" data-t="ul">List</button><button class="btn s g" data-t="call">Callout</button><button class="btn s g" data-t="ad">📢 Ad</button><button class="btn s g" id="imgb">🖼 Image</button><input type="file" id="imgf" accept="image/*" class="hide"></div>
+<textarea id="f-body"></textarea>
+<button class="btn g" id="prev">Preview</button><button class="btn g" id="draft">💾 Save Draft</button><button class="btn" id="pub">🚀 Publish</button>
+<iframe id="pv" class="hide"></iframe></div></section>
+
+<section id="v-home" class="hide"><div class="card"><h3>Homepage अपडेट</h3><small>यहां से होम पेज की ऊपर की पट्टी और "आज के SSO अपडेट" बदलें। Save करते ही "अंतिम अपडेट" की तारीख भी अपने-आप बदल जाती है।</small>
+<label>ऊपर की पट्टी (Ticker) का text</label><input id="h-tick">
+<label>आज के अपडेट (हर लाइन: text | link)</label><textarea id="h-items" style="min-height:200px" placeholder="CET एडमिट कार्ड जारी | /blog/my-post.html"></textarea>
+<button class="btn" id="hsave">💾 Home पर Save करें</button></div></section>
+
+<section id="v-pages" class="hide"><div class="card"><h3>सभी पेज (पूरा HTML edit)</h3><small>पुराने पेज यहीं से बदलें। सावधानी से edit करें।</small><br>
+<button class="btn g" id="lpages">पेज लोड करें</button><div id="pgl"></div>
+<div id="rawbox" class="hide"><label id="rawp"></label><textarea id="raw" style="min-height:420px"></textarea><button class="btn" id="rsave">💾 Save करें</button></div></div></section>
+
+<section id="v-sitemap" class="hide"><div class="card"><h3>Sitemap</h3>
+<small>पोस्ट Publish/Delete पर sitemap अपने-आप अपडेट होता है। पूरी साइट स्कैन करके नया बनाने के लिए:</small><br>
+<button class="btn" id="regen">🔄 Sitemap दोबारा बनाएं</button><button class="btn g" id="vsm">Sitemap देखें</button><pre id="smout" style="overflow:auto;font-size:12px"></pre></div></section>
+
+<section id="v-settings" class="hide"><div class="card"><h3>Settings</h3>
+<label>Site name</label><input id="s-name"><label>Base URL (बिना / के)</label><input id="s-base">
+<label>Google Analytics ID</label><input id="s-ga"><label>Author name</label><input id="s-auth">
+<label>AdSense Publisher ID (ca-pub-xxxxxxxxxxxxxxxx)</label><input id="s-ad" placeholder="ca-pub-0000000000000000">
+<button class="btn" id="ssave">Save</button><button class="btn g" id="gaall">GA ID सभी पेजों में लगाएं</button>
+<hr><b>AdSense</b><br><button class="btn g" id="adon">Code सभी पेजों में लगाएं</button><button class="btn g" id="adoff">Code हटाएं</button><button class="btn g" id="adtxt">ads.txt बनाएं</button>
+<p><small>पहले ID Save करें, फिर बटन दबाएं। Save करने पर नई पोस्ट नई सेटिंग्स से बनेंगी; पुराने पेज बदलने के लिए "सभी पेजों में लगाएं" वाले बटन दबाएं।</small></p></div></section>
+</main>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let C=JSON.parse(localStorage.getItem('rajadmin')||'{}'),P=[],RP='',D={siteName:'Raj SSO',baseUrl:'https://www.rajsso.in',ga:'',author:'Raj SSO Team',adsense:''},S={...D};
+const log=(m,e)=>{const s=$('#st');s.textContent=m;s.className=e?'err':'ok'},esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),jv=s=>JSON.stringify(s).slice(1,-1),today=()=>new Date().toISOString().slice(0,10);
+async function api(p,o={}){const r=await fetch('https://api.github.com/repos/'+C.repo+p,{...o,headers:{Authorization:'Bearer '+C.token,Accept:'application/vnd.github+json',...(o.headers||{})}});if(!r.ok&&r.status!==404)throw new Error(r.status+' '+(await r.text()).slice(0,160));return r}
+const b64=s=>{const b=new TextEncoder().encode(s);let o='';for(let i=0;i<b.length;i+=8192)o+=String.fromCharCode(...b.subarray(i,i+8192));return btoa(o)},unb=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g,'')),c=>c.charCodeAt(0)));
+async function get(p){const r=await api('/contents/'+encodeURI(p)+'?ref='+C.branch+'&_='+Date.now());if(r.status===404)return null;const j=await r.json();return{sha:j.sha,text:unb(j.content)}}
+async function put(p,c64,msg,sha){await api('/contents/'+encodeURI(p),{method:'PUT',body:JSON.stringify({message:msg,content:c64,branch:C.branch,...(sha?{sha}:{})})})}
+async function save(p,text,msg){const f=await get(p);await put(p,b64(text),msg,f&&f.sha)}
+async function del(p,msg){const f=await get(p);if(f)await api('/contents/'+encodeURI(p),{method:'DELETE',body:JSON.stringify({message:msg,sha:f.sha,branch:C.branch})})}
+function view(v){if(v==='home')homeLoad();$$('main>section').forEach(s=>s.classList.add('hide'));$('#v-'+v).classList.remove('hide');$$('#nav button[data-v]').forEach(b=>b.classList.toggle('on',b.dataset.v===v))}
+function ui(on){$('#login').classList.toggle('hide',on);$('#nav').classList.toggle('hide',!on);if(on)view('posts')}
+async function load(){const s=await get('_data/settings.json');if(s)S={...D,...JSON.parse(s.text)};const p=await get('_data/posts.json');P=p?JSON.parse(p.text):[];list();$('#s-name').value=S.siteName;$('#s-base').value=S.baseUrl;$('#s-ga').value=S.ga;$('#s-auth').value=S.author;$('#s-ad').value=S.adsense||''}
+const isD=x=>x&&x.status==='draft',dk=p=>'_drafts/'+p.replace(/[\/.]/g,'_')+'.json';
+const adBlock=()=>S.adsense?'<!--ADSENSE-->\n  <meta name="google-adsense-account" content="'+S.adsense+'">\n  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+S.adsense+'" crossorigin="anonymous"><\/script>\n  <!--/ADSENSE-->':'';
+function list(){$('#plist').innerHTML=P.length?[...P].reverse().map(x=>`<div class="row"><div><b>${esc(x.title)}</b> ${isD(x)?'<span class="bd">Draft</span>':''}<br><small>/${x.path} · ${x.mod}</small></div><div>${isD(x)?'':`<a class="btn s g" style="text-decoration:none" target="_blank" href="/${x.path}">देखें</a>`}<button class="btn s" onclick="editPost('${x.path}')">Edit</button><button class="btn s r" onclick="delPost('${x.path}')">Delete</button></div></div>`).join(''):'<p><small>अभी कोई पोस्ट नहीं। "नई पोस्ट" दबाएं।</small></p>'}
+const sm=async fn=>{const f=await get('sitemap.xml');let x=f?f.text:'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n</urlset>';await put('sitemap.xml',b64(fn(x)),'Update sitemap',f&&f.sha)};
+const rx=s=>s.replace(/[.*+?^${}()|[\]\\\/]/g,'\\$&'),smRm=(x,l)=>x.replace(new RegExp('\\s*<url>\\s*<loc>'+rx(l)+'</loc>[\\s\\S]*?</url>','g'),''),
+smAdd=(x,l,d)=>smRm(x,l).replace('</urlset>','  <url>\n    <loc>'+l+'</loc>\n    <lastmod>'+d+'</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n</urlset>');
+async function home(){const f=await get('index.html');if(!f||!/<!--LATEST_START-->/.test(f.text))return;const l=P.filter(x=>!isD(x)).reverse().slice(0,6);const h=l.length?'<section class="articles-section" id="latest"><div class="container"><div class="section-head"><h2>ताज़ा पोस्ट</h2></div><ul>'+l.map(x=>`<li><a href="/${x.path}">${esc(x.title)}</a></li>`).join('')+'</ul></div></section>':'';await put('index.html',b64(f.text.replace(/<!--LATEST_START-->[\s\S]*?<!--LATEST_END-->/,'<!--LATEST_START-->'+h+'<!--LATEST_END-->')),'Update latest posts',f.sha)}
+const form=()=>({title:$('#f-title').value.trim(),path:$('#f-path').value.trim().replace(/^\//,''),desc:$('#f-desc').value.trim(),kw:$('#f-kw').value.trim(),body:$('#f-body').value});
+function chk(f){if(!f.title||!f.body||!f.desc){log('Title, description और content ज़रूरी हैं',1);return}if(!/^[a-z0-9\-\/]+\.html$/.test(f.path)){log('URL path ऐसा हो: blog/my-post.html (छोटे अंग्रेज़ी अक्षर, - और .html)',1);return}if(/^(admin|data|_data|_drafts|assets|index\.html)/.test(f.path)){log('यह path इस्तेमाल नहीं हो सकता',1);return}return 1}
+function newPost(){['title','path','desc','kw','body'].forEach(k=>$('#f-'+k).value='');$('#pv').classList.add('hide');view('edit')}
+async function editPost(p){try{log('लोड हो रहा है...');const x=P.find(y=>y.path===p);let body;if(isD(x)){const d=await get(dk(p));if(!d)throw new Error('Draft नहीं मिला');body=JSON.parse(d.text).body}else{const f=await get(p),m=f&&f.text.match(/<!--CONTENT_START-->([\s\S]*?)<!--CONTENT_END-->/);if(!m)throw new Error('कंटेंट नहीं मिला');body=m[1]}$('#f-title').value=x.title;$('#f-path').value=p;$('#f-desc').value=x.desc||'';$('#f-kw').value=x.kw||'';$('#f-body').value=body;view('edit');log('तैयार')}catch(e){log(e.message,1)}}
+async function draft(){const f=form();if(!chk(f))return;const old=P.find(x=>x.path===f.path);if(old&&!isD(old))return log('यह पोस्ट live है। Update के लिए Publish दबाएं',1);try{log('Draft save हो रहा है...');await save(dk(f.path),JSON.stringify({body:f.body}),'Draft: '+f.title);P=P.filter(x=>x.path!==f.path).concat({path:f.path,title:f.title,desc:f.desc,kw:f.kw,date:today(),mod:today(),status:'draft'});await save('_data/posts.json',JSON.stringify(P,null,1),'Update posts list');list();log('✅ Draft save हो गया (site पर नहीं दिखेगा)')}catch(e){log(e.message,1)}}
+async function publish(){const f=form();if(!chk(f))return;
+try{log('Publish हो रहा है...');const tpl=await(await fetch('post-template.tpl?'+Date.now())).text(),old=P.find(x=>x.path===f.path),wasD=isD(old),m=today(),d=old&&!wasD?old.date:m,u=S.baseUrl+'/'+f.path;
+const V={TITLE:esc(f.title),H1:esc(f.title),TITLEJ:jv(f.title),DESC:esc(f.desc),DESCJ:jv(f.desc),KEYWORDS:esc(f.kw),AUTHOR:esc(S.author),URL:u,BASE:S.baseUrl,SITENAME:esc(S.siteName),SITENAMEJ:jv(S.siteName),DATE:d,MOD:m,MODTXT:m.split('-').reverse().join('/'),GA:S.ga,ADHEAD:adBlock(),CONTENT:f.body};
+await save(f.path,tpl.replace(/\{\{(\w+)\}\}/g,(a,k)=>k in V?V[k]:a),'Post: '+f.title);
+P=P.filter(x=>x.path!==f.path).concat({path:f.path,title:f.title,desc:f.desc,kw:f.kw,date:d,mod:m,status:'live'});
+await save('_data/posts.json',JSON.stringify(P,null,1),'Update posts list');if(wasD)await del(dk(f.path),'Remove draft');await sm(x=>smAdd(x,u,m));await home();list();log('✅ Publish हो गया! GitHub Pages पर 1-2 मिनट में live होगा: '+u)}catch(e){log('Error: '+e.message,1)}}
+async function delPost(p){if(!confirm('यह पोस्ट हमेशा के लिए delete करें?\n'+p))return;try{log('Delete हो रहा है...');const dr=isD(P.find(y=>y.path===p));await del(dr?dk(p):p,'Delete '+p);P=P.filter(y=>y.path!==p);await save('_data/posts.json',JSON.stringify(P,null,1),'Update posts list');if(!dr){await sm(y=>smRm(y,S.baseUrl+'/'+p));await home()}list();log('✅ Delete हो गया')}catch(e){log(e.message,1)}}
+async function tree(){const r=await(await api('/git/trees/'+C.branch+'?recursive=1')).json();return r.tree.filter(t=>t.type==='blob'&&/\.html$/.test(t.path)&&!/^(admin\/|\.|404|google)/.test(t.path)).map(t=>t.path)}
+async function regen(){try{log('स्कैन हो रहा है...');const f=await get('sitemap.xml'),lm={};[...(f?f.text:'').matchAll(/<loc>(.*?)<\/loc>\s*<lastmod>(.*?)<\/lastmod>/g)].forEach(x=>lm[x[1]]=x[2]);const ps=(await tree()).filter(p=>!P.some(x=>isD(x)&&x.path===p));let x='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';ps.forEach(p=>{const l=p==='index.html'?S.baseUrl+'/':S.baseUrl+'/'+p;x+='  <url>\n    <loc>'+l+'</loc>\n    <lastmod>'+(lm[l]||today())+'</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>'+(p==='index.html'?'1.0':'0.8')+'</priority>\n  </url>\n'});x+='</urlset>\n';await put('sitemap.xml',b64(x),'Regenerate sitemap',f&&f.sha);log('✅ Sitemap बन गया ('+ps.length+' पेज)')}catch(e){log(e.message,1)}}
+async function bulk(fn,msg){try{const ps=await tree();let n=0;for(const p of ps){log('अपडेट: '+p);const f=await get(p);if(!f)continue;const t=fn(f.text);if(t!==f.text){await put(p,b64(t),msg,f.sha);n++}}log('✅ '+n+' पेज अपडेट हुए')}catch(e){log(e.message,1)}}
+const gaAll=()=>{if(!S.ga||!confirm('सभी पेजों में GA ID बदलें: '+S.ga+' ?'))return;bulk(t=>t.includes('googletagmanager.com/gtag/js')?t.replace(/G-[A-Z0-9]{8,12}/g,S.ga):t,'Update GA ID')};
+const adAll=on=>{if(on&&!S.adsense)return log('पहले AdSense ID Save करें',1);if(!confirm((on?'AdSense code लगाएं':'AdSense code हटाएं')+' – सभी पेजों में?'))return;bulk(t=>{let x=t.replace(/\s*<!--ADSENSE-->[\s\S]*?<!--\/ADSENSE-->/,'');return on?x.replace('</head>','  '+adBlock()+'\n</head>'):x},on?'Add AdSense':'Remove AdSense')};
+async function adtxt(){if(!S.adsense)return log('पहले AdSense ID Save करें',1);try{await save('ads.txt','google.com, '+S.adsense.replace('ca-','')+', DIRECT, f08c47fec0942fa0\n','Add ads.txt');log('✅ ads.txt बन गया: '+S.baseUrl+'/ads.txt')}catch(e){log(e.message,1)}}
+async function lpages(){try{log('लोड हो रहा है...');const ps=await tree();$('#pgl').innerHTML=ps.map(p=>`<div class="row"><span>/${p}</span><button class="btn s" onclick="rawEdit('${p}')">Edit</button></div>`).join('');log('✅ '+ps.length+' पेज')}catch(e){log(e.message,1)}}
+async function rawEdit(p){try{const f=await get(p);RP=p;$('#rawp').textContent=p;$('#raw').value=f.text;$('#rawbox').classList.remove('hide');$('#raw').scrollIntoView()}catch(e){log(e.message,1)}}
+
+async function homeLoad(){try{const f=await get('_data/home.json');if(!f)return;const d=JSON.parse(f.text);$('#h-tick').value=d.tick||'';$('#h-items').value=(d.items||[]).map(x=>x.t+(x.u?' | '+x.u:'')).join('\n')}catch(e){log(e.message,1)}}
+async function homeSave(){try{log('Save हो रहा है...');const tick=$('#h-tick').value.trim(),items=$('#h-items').value.split('\n').map(x=>x.trim()).filter(Boolean).map(x=>{const a=x.split('|').map(s=>s.trim());return{t:a[0],u:a[1]||''}});
+const d=new Date(),mn=['जनवरी','फ़रवरी','मार्च','अप्रैल','मई','जून','जुलाई','अगस्त','सितंबर','अक्टूबर','नवंबर','दिसंबर'],st=d.getDate()+' '+mn[d.getMonth()]+' '+d.getFullYear();
+const f=await get('index.html');if(!f||!/<!--UPD_START-->/.test(f.text))throw new Error('index.html में Home markers नहीं मिले');
+const ul=items.length?'<section class="articles-section" id="updates"><div class="container"><div class="section-head"><h2>आज के SSO अपडेट</h2><p>अंतिम अपडेट: '+st+'</p></div><ul>'+items.map(x=>'<li>'+(x.u?'<a href="'+esc(x.u)+'">'+esc(x.t)+'</a>':esc(x.t))+'</li>').join('')+'</ul></div></section>':'';
+const h=f.text.replace(/<!--NEWS_START-->[\s\S]*?<!--NEWS_END-->/,()=>'<!--NEWS_START-->'+(tick?'📢 '+esc(tick):'')+'<!--NEWS_END-->').replace(/<!--UPD_START-->[\s\S]*?<!--UPD_END-->/,()=>'<!--UPD_START-->'+ul+'<!--UPD_END-->').replace(/<!--STAMP_START-->[\s\S]*?<!--STAMP_END-->/,()=>'<!--STAMP_START-->अंतिम अपडेट: '+st+'<!--STAMP_END-->');
+await put('index.html',b64(h),'Home update',f.sha);await save('_data/home.json',JSON.stringify({tick,items},null,1),'Home data');log('✅ Home अपडेट हो गया ('+st+')। 1-2 मिनट में live')}catch(e){log(e.message,1)}}
+function tool(t){const a=$('#f-body'),s=a.selectionStart,e=a.selectionEnd,x=a.value.slice(s,e)||'text';if(t==='ad'&&!S.adsense)return log('पहले Settings में AdSense ID डालें',1);const W={h2:`<h2>${x}</h2>`,h3:`<h3>${x}</h3>`,b:`<strong>${x}</strong>`,a:`<a href="${prompt('Link URL','https://')||'#'}">${x}</a>`,ul:`<ul>\n  <li>${x}</li>\n  <li></li>\n</ul>`,call:`<div class="callout callout-info"><div>💡</div><div>${x}</div></div>`,ad:`<ins class="adsbygoogle" style="display:block" data-ad-client="${S.adsense}" data-ad-slot="${prompt('Ad slot ID (अंकों वाला)','')||''}" data-ad-format="auto" data-full-width-responsive="true"></ins>\n<script>(adsbygoogle=window.adsbygoogle||[]).push({});<\/script>`};a.setRangeText(W[t],s,e,'end');a.focus()}
+$('#conn').onclick=async()=>{C={repo:$('#repo').value.trim(),branch:$('#branch').value.trim()||'main',token:$('#token').value.trim()};try{const r=await api('');if(r.status===404)throw new Error('Repo नहीं मिला');localStorage.setItem('rajadmin',JSON.stringify(C));await load();ui(1);log('✅ Connected')}catch(e){log(e.message,1)}};
+$('#out').onclick=()=>{localStorage.removeItem('rajadmin');location.reload()};
+$$('#nav button[data-v]').forEach(b=>b.onclick=()=>view(b.dataset.v));$$('.tb [data-t]').forEach(b=>b.onclick=()=>tool(b.dataset.t));
+$('#prev').onclick=()=>{const f=$('#pv');f.classList.remove('hide');f.srcdoc='<link rel="stylesheet" href="/assets/css/style.css"><body style="padding:16px"><article class="guide-article"><h1>'+esc($('#f-title').value)+'</h1>'+$('#f-body').value.replace(/<script[\s\S]*?<\/script>/g,'')+'</article>'};
+$('#pub').onclick=publish;$('#hsave').onclick=homeSave;$('#draft').onclick=draft;$('#regen').onclick=regen;$('#gaall').onclick=gaAll;$('#adon').onclick=()=>adAll(1);$('#adoff').onclick=()=>adAll(0);$('#adtxt').onclick=adtxt;$('#lpages').onclick=lpages;
+$('#rsave').onclick=async()=>{if(!RP||!confirm(RP+' save करें?'))return;try{await save(RP,$('#raw').value,'Edit '+RP);log('✅ Save हो गया: '+RP)}catch(e){log(e.message,1)}};
+$('#vsm').onclick=async()=>{const f=await get('sitemap.xml');$('#smout').textContent=f?f.text:'sitemap.xml नहीं मिला'};
+$('#ssave').onclick=async()=>{S={siteName:$('#s-name').value.trim(),baseUrl:$('#s-base').value.trim().replace(/\/$/,''),ga:$('#s-ga').value.trim(),author:$('#s-auth').value.trim(),adsense:$('#s-ad').value.trim()};if(S.adsense&&!/^ca-pub-\d{10,20}$/.test(S.adsense))return log('AdSense ID ऐसी हो: ca-pub-1234567890123456',1);try{await save('_data/settings.json',JSON.stringify(S,null,1),'Update settings');log('✅ Settings save हो गईं')}catch(e){log(e.message,1)}};
+$('#imgb').onclick=()=>$('#imgf').click();
+$('#imgf').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=async()=>{try{log('Image upload हो रही है...');const n='assets/uploads/'+Date.now()+'-'+f.name.toLowerCase().replace(/[^a-z0-9.]+/g,'-');await put(n,r.result.split(',')[1],'Upload image');const alt=prompt('Image का alt text (SEO के लिए)','')||'';const a=$('#f-body');a.setRangeText(`<img src="/${n}" alt="${esc(alt)}" loading="lazy" style="max-width:100%;border-radius:8px">`,a.selectionStart,a.selectionEnd,'end');log('✅ Image जुड़ गई');e.target.value=''}catch(x){log(x.message,1)}};r.readAsDataURL(f)};
+if(C.token){$('#repo').value=C.repo;(async()=>{try{await load();ui(1)}catch(e){log(e.message,1)}})()}
+</script></body></html>

@@ -1030,7 +1030,7 @@ li {
   box-shadow: 0 0 0 4px var(--bg-card);
 }
 
-.step-body h4 {
+.step-body h4, .step-body h3 {
   font-size: 1.15rem;
   margin-bottom: 0.4rem;
 }
@@ -1258,7 +1258,7 @@ tr:hover td {
   line-height: 1.6;
 }
 
-.footer-col h4 {
+.footer-col h4, .footer-col h3 {
   color: #f8fafc;
   font-size: 1.05rem;
   margin-bottom: 1.25rem;
@@ -1266,7 +1266,7 @@ tr:hover td {
   padding-bottom: 0.5rem;
 }
 
-.footer-col h4::after {
+.footer-col h4::after, .footer-col h3::after {
   content: "";
   position: absolute;
   bottom: 0;

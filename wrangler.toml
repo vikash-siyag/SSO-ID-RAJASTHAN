@@ -1,0 +1,29 @@
+# rajsso.in — one Worker serving the static site + API.  Deploy: `npm run build && npx wrangler deploy`
+name = "rajsso"
+main = "worker/index.js"
+compatibility_date = "2026-11-29"
+workers_dev = true
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+# Keep URLs exactly as written (…/page.html stays …/page.html). Do NOT remove: it protects your existing Google rankings.
+html_handling = "none"
+not_found_handling = "none"
+# Worker runs for pages + API; static files under /assets are served directly (free, fastest).
+run_worker_first = ["/*", "!/assets/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "rajsso-db"
+database_id = "a5448681-2bc5-4cfd-bbd0-7d32c9631378"   # already created in your Cloudflare account
+migrations_dir = "database/migrations"
+
+# Optional: R2 bucket for OMR question-paper PDFs / previews (OMR works without it using file links)
+# [[r2_buckets]]
+# binding = "FILES"
+# bucket_name = "rajsso-files"
+
+# Secrets (never commit):  npx wrangler secret put OMR_HASH_SECRET   |   ADMIN_SETUP_KEY
+# [vars]
+# ALLOWED_ORIGINS = "https://rajsso.in"

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="hi" data-t="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>RajSSO Admin</title>
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/admin/admin.css">
+<script>try{document.documentElement.dataset.t=localStorage.getItem('rajsso_admin_theme')||'light'}catch(e){}</script>
+</head>
+<body>
+<div class="app">
+  <aside class="side" id="side">
+    <div class="brand"><i>⚙️</i><div>RajSSO Admin<small>Site • SEO • OMR</small></div></div>
+    <nav class="nav" id="nav"></nav>
+  </aside>
+  <div class="main">
+    <div class="top">
+      <button class="btn g s menu" id="menu" aria-label="Menu">☰</button>
+      <h1 id="title">Dashboard</h1>
+      <span class="chip" id="chipGh" title="GitHub connection (content publishing)">GitHub: …</span>
+      <span class="chip" id="chipApi" title="API login (OMR, messages)">API: …</span>
+      <button class="btn g s" id="theme" aria-label="Theme">🌙</button>
+    </div>
+    <div id="view">Loading…</div>
+  </div>
+</div>
+<div id="toast" aria-live="polite"></div>
+<div id="modal" class="modal hide"></div>
+<noscript>This admin needs JavaScript.</noscript>
+<script type="module" src="/admin/admin.js"></script>
+</body>
+</html>

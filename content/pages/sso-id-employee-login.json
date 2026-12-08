@@ -1,0 +1,40 @@
+{
+ "url": "/sso-id-employee-login.html",
+ "type": "guide",
+ "cluster": "services",
+ "icon": "🧑‍💼",
+ "primaryKeyword": "sso id rajasthan employee",
+ "crumb": "कर्मचारी SSO लॉगिन",
+ "title": "SSO ID Rajasthan Employee Login: Govt Employee SSO गाइड 2026",
+ "h1": "SSO ID Rajasthan Employee Login – राजकीय कर्मचारी (Govt Employee) गाइड",
+ "description": "राजकीय कर्मचारियों के लिए Govt Employee SSO ID क्या है, SIPF नंबर से कैसे बनती है, लॉगिन कैसे करें और आम समस्याओं में क्या करें — 2026 की सरल गाइड।",
+ "keywords": [
+  "sso id rajasthan employee",
+  "sso employee login rajasthan",
+  "govt employee sso id",
+  "sso sipf login"
+ ],
+ "summary": "राजकीय कर्मचारियों के लिए SSO पोर्टल पर अलग <strong>Govt Employee</strong> प्रकार की ID होती है, जो SIPF नंबर से जुड़ी होती है। लॉगिन उसी पोर्टल <code>sso.rajasthan.gov.in</code> से होता है।",
+ "body": "<p>राजस्थान SSO पोर्टल पर तीन तरह की ID होती है — Citizen, Udyog और <strong>Govt Employee</strong>। नागरिक वाली ID और कर्मचारी वाली ID अलग हैं, इसलिए कर्मचारी साथी अक्सर गलत विकल्प चुनकर परेशान हो जाते हैं। यह गाइड उसी भ्रम को दूर करती है।</p>\n<div class=\"callout callout-info\"><div aria-hidden=\"true\">ℹ️</div><div>विभागीय प्रक्रिया और ऐप्स समय-समय पर बदलते हैं। कर्मचारी-विशेष समस्या के लिए अपने विभाग/DDO या <a href=\"/sso-id-helpdesk-number.html\">SSO हेल्पडेस्क</a> से पुष्टि जरूर करें।</div></div>\n<h2>Govt Employee SSO ID क्या है?</h2>\n<p>यह राजकीय कर्मचारियों के लिए बनी SSO पहचान है जो SIPF नंबर से बनती है (देखें <a href=\"/blog/rajasthan-sso-kya-hai.html\">SSO के प्रकार</a>)। इसी से विभागीय ऐप्स डैशबोर्ड पर खुलते हैं। नागरिक सेवाओं (भर्ती फॉर्म, छात्रवृत्ति आदि) के लिए आम तौर पर आपकी अलग Citizen ID इस्तेमाल होती है।</p>\n<h2>Employee लॉगिन कैसे करें?</h2>\n<div class=\"timeline-steps\"><div class=\"step-item\"><div class=\"step-marker\">1</div><div class=\"step-body\"><h3>पोर्टल खोलें</h3><p><code>sso.rajasthan.gov.in</code> खोलकर Sign In चुनें।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">2</div><div class=\"step-body\"><h3>कर्मचारी ID डालें</h3><p>अपनी Govt Employee SSO ID/यूजरनेम और पासवर्ड भरें।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">3</div><div class=\"step-body\"><h3>कैप्चा और Login</h3><p>कैप्चा भरकर Login दबाएं; डैशबोर्ड पर आपके विभाग के ऐप दिखेंगे।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">4</div><div class=\"step-body\"><h3>पासवर्ड भूल गए?</h3><p>लॉगिन पेज पर “I Forgot My Password” से OTP द्वारा रीसेट करें — <a href=\"/p/sso-forget-id.html\">पूरी गाइड</a>।</p></div></div></div>\n<h2>Citizen ID और Employee ID में फर्क</h2>\n<div class=\"responsive-table\"><table><thead><tr><th>बिंदु</th><th>Citizen ID</th><th>Govt Employee ID</th></tr></thead><tbody>\n<tr><td>किसके लिए</td><td>नागरिक / परीक्षार्थी / विद्यार्थी</td><td>राजकीय कर्मचारी</td></tr>\n<tr><td>आधार</td><td>जन आधार या Google</td><td>SIPF नंबर</td></tr>\n<tr><td>उपयोग</td><td><a href=\"/blog/sso-login-recruitment-portal.html\">भर्ती</a>, <a href=\"/blog/rajasthan-scholarship-sso.html\">छात्रवृत्ति</a>, <a href=\"/blog/emitra-sso-login-services.html\">ई-मित्र</a></td><td>विभागीय कर्मचारी ऐप्स</td></tr>\n</tbody></table></div>\n<h2>आम समस्याएं और समाधान</h2>\n<ul><li><strong>Invalid credentials:</strong> शायद आप Citizen ID डालकर Employee ऐप खोल रहे हैं (या उल्टा) — सही ID इस्तेमाल करें।</li><li><strong>OTP नहीं आ रहा:</strong> रजिस्टर्ड मोबाइल/ईमेल पुराना हो सकता है; अपडेट के लिए विभागीय प्रक्रिया या हेल्पडेस्क से संपर्क करें।</li><li><strong>ऐप नहीं दिख रहा:</strong> आपके विभाग द्वारा ऐप मैप न होने पर ऐसा होता है; अपने DDO से कहें।</li></ul>",
+ "faq": [
+  {
+   "q": "क्या कर्मचारी Citizen SSO ID भी रख सकते हैं?",
+   "a": "कई कर्मचारी भर्ती/छात्रवृत्ति जैसे नागरिक कार्यों के लिए अलग Citizen ID इस्तेमाल करते हैं। अपने मामले में निश्चित होने के लिए हेल्पडेस्क से पुष्टि करें।"
+  },
+  {
+   "q": "Govt Employee SSO ID किस नंबर से बनती है?",
+   "a": "SSO के प्रकारों के अनुसार Govt Employee ID SIPF नंबर से बनती है।"
+  }
+ ],
+ "related": [
+  "/blog/rajasthan-sso-kya-hai.html",
+  "/p/sso-forget-id.html",
+  "/sso-id-helpdesk-number.html"
+ ],
+ "status": "published",
+ "author": "RajSSO Team",
+ "datePublished": "2026-12-08",
+ "dateModified": "2026-12-08",
+ "ticker": "",
+ "tickerBadge": ""
+}

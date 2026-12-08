@@ -22,3 +22,4 @@ Deploy steps: **DEPLOY.md**. SEO analysis: **seo/ANALYSIS.md**.
 ## Naya page kaise banayein
 Admin → **New Page** → title/description/H1/body → right side me live Google preview + SEO score → **Save & Publish**.
 Internal links khud lagte hain (links.json rules + related guides + hub lists).
+

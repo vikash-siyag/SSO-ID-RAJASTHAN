@@ -1,0 +1,39 @@
+{
+ "url": "/jda-sso-login.html",
+ "type": "guide",
+ "cluster": "services",
+ "icon": "🏛️",
+ "primaryKeyword": "jda sso login",
+ "crumb": "JDA SSO लॉगिन",
+ "title": "JDA SSO Login: जयपुर विकास प्राधिकरण में SSO ID से लॉगिन",
+ "h1": "JDA SSO Login – जयपुर विकास प्राधिकरण में SSO ID से लॉगिन",
+ "description": "JDA SSO Login कैसे करें? जयपुर विकास प्राधिकरण की ऑनलाइन सेवाओं के लिए SSO ID से लॉगिन की सरल प्रक्रिया, जरूरी तैयारी और लॉगिन न होने पर समाधान।",
+ "keywords": [
+  "jda sso login",
+  "jda login sso id",
+  "jaipur development authority sso"
+ ],
+ "summary": "JDA की ऑनलाइन सेवाओं के लिए आधिकारिक JDA पोर्टल खोलें, लॉगिन विकल्प में <strong>SSO</strong> चुनें और अपनी SSO ID-पासवर्ड से साइन-इन करें। ID न हो तो पहले <a href=\"/2026/02/sso-id-kaise-banaye-2026.html\">SSO ID बनाएं</a>।",
+ "body": "<p>जयपुर विकास प्राधिकरण (JDA) की कई ऑनलाइन सेवाओं में नागरिक लॉगिन के लिए राजस्थान की SSO ID का उपयोग होता है। यानी अलग से JDA का नया पासवर्ड बनाने की जरूरत नहीं — वही SSO ID काम आती है।</p>\n<div class=\"callout callout-warning\"><div aria-hidden=\"true\">⚠️</div><div>JDA पोर्टल का इंटरफेस और विकल्पों के नाम बदलते रहते हैं। नीचे दिए स्टेप सामान्य प्रक्रिया हैं; स्क्रीन पर जो विकल्प दिखे वही अंतिम माने जाएं और लॉगिन केवल आधिकारिक <code>.gov.in</code> साइट पर करें।</div></div>\n<h2>JDA में SSO Login के सामान्य स्टेप</h2>\n<div class=\"timeline-steps\"><div class=\"step-item\"><div class=\"step-marker\">1</div><div class=\"step-body\"><h3>पहले SSO ID तैयार रखें</h3><p>अगर ID नहीं है तो <a href=\"/2026/02/sso-id-kaise-banaye-2026.html\">नई SSO ID बनाएं</a>; पासवर्ड याद न हो तो <a href=\"/p/sso-forget-id.html\">रीसेट करें</a>।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">2</div><div class=\"step-body\"><h3>JDA का आधिकारिक पोर्टल खोलें</h3><p>ब्राउज़र में खुद JDA की आधिकारिक वेबसाइट का पता टाइप करें (.gov.in)।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">3</div><div class=\"step-body\"><h3>Login / Citizen Login चुनें</h3><p>लॉगिन विकल्पों में SSO से साइन-इन का विकल्प चुनें।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">4</div><div class=\"step-body\"><h3>SSO ID और पासवर्ड डालें</h3><p>आप SSO पोर्टल पर पहुंचेंगे; वहां ID, पासवर्ड और कैप्चा भरें, फिर अनुमति (Allow) देकर JDA सेवाओं पर लौटें।</p></div></div></div>\n<h2>लॉगिन में दिक्कत आए तो</h2>\n<ul><li>गलत ID/पासवर्ड या कैप्चा — <a href=\"/blog/sso-id-login-problem-solution.html\">लॉगिन समस्या गाइड</a></li><li>दो SSO ID होने पर गलत ID से लॉगिन — <a href=\"/blog/sso-id-merge-deactivate-delete.html\">मर्ज गाइड</a></li><li>OTP/मोबाइल की समस्या — <a href=\"/sso-id-helpdesk-number.html\">हेल्पडेस्क</a></li></ul>\n<!--v3--><h2>JDA सेवाओं के लिए तैयारी की चेकलिस्ट</h2>\n<ul><li>सक्रिय SSO ID और रजिस्टर्ड मोबाइल (OTP के लिए)</li><li>संबंधित सेवा के दस्तावेज (जैसे पहचान/संपत्ति संबंधी कागज़ात — सेवा के अनुसार)</li><li>स्थिर इंटरनेट और अपडेटेड ब्राउज़र</li><li>पेमेंट के लिए ऑनलाइन बैंकिंग/UPI, जहां शुल्क लगता हो</li></ul>\n<h2>सुरक्षा सुझाव</h2>\n<p>JDA या किसी भी विभाग का लॉगिन करते समय पता <code>.gov.in</code> पर खत्म होना चाहिए। एजेंट या सोशल मीडिया पर मिले लिंक पर SSO पासवर्ड न डालें। अधिक जानकारी के लिए <a href=\"/sso-rajasthan-gov-in.html\">असली-नकली साइट की पहचान</a> पढ़ें।</p>",
+ "faq": [
+  {
+   "q": "क्या JDA के लिए अलग ID बनानी पड़ती है?",
+   "a": "JDA की कई ऑनलाइन सेवाओं में SSO ID से लॉगिन होता है, इसलिए अलग पासवर्ड की जरूरत नहीं पड़ती। विकल्प स्क्रीन पर देखकर ही आगे बढ़ें।"
+  },
+  {
+   "q": "JDA SSO लॉगिन फ्री है?",
+   "a": "SSO ID बनाना और लॉगिन फ्री है। सेवा-शुल्क संबंधित सेवा के अनुसार अलग हो सकता है।"
+  }
+ ],
+ "related": [
+  "/p/sso-login.html",
+  "/sso-rajasthan-gov-in.html",
+  "/blog/emitra-sso-login-services.html"
+ ],
+ "status": "published",
+ "author": "RajSSO Team",
+ "datePublished": "2026-12-08",
+ "dateModified": "2026-12-08",
+ "ticker": "",
+ "tickerBadge": ""
+}

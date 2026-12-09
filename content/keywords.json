@@ -1,0 +1,5963 @@
+{
+ "generated": "2026-12-08",
+ "source": {
+  "keywordPlanner": "Keyword_Stats_2026-12-07 (Nov 2025 - Oct 2026)",
+  "gsc": "Search Console exports 24h / 7d / 28d / 3 months (to 2026-12-08)"
+ },
+ "clusters": [
+  {
+   "id": "home",
+   "target": "/",
+   "keywords": 49,
+   "volTierSum": 13108650,
+   "top": [
+    {
+     "kw": "id sso",
+     "vol": 5000000,
+     "gsc": null
+    },
+    {
+     "kw": "sso id",
+     "vol": 5000000,
+     "gsc": {
+      "clicks": 5,
+      "impr": 52,
+      "pos": 117.1
+     }
+    },
+    {
+     "kw": "rajasthan sso id login",
+     "vol": 500000,
+     "gsc": null
+    },
+    {
+     "kw": "rajasthan sso login",
+     "vol": 500000,
+     "gsc": null
+    },
+    {
+     "kw": "rajsso",
+     "vol": 500000,
+     "gsc": {
+      "clicks": 5,
+      "impr": 275,
+      "pos": 9.0
+     }
+    },
+    {
+     "kw": "sso id login rajasthan",
+     "vol": 500000,
+     "gsc": {
+      "clicks": 0,
+      "impr": 1,
+      "pos": 3.0
+     }
+    },
+    {
+     "kw": "sso raj",
+     "vol": 500000,
+     "gsc": {
+      "clicks": 0,
+      "impr": 12,
+      "pos": 32.8
+     }
+    },
+    {
+     "kw": "sso rajasthan",
+     "vol": 500000,
+     "gsc": {
+      "clicks": 6,
+      "impr": 80,
+      "pos": 35.6
+     }
+    }
+   ]
+  },
+  {
+   "id": "login",
+   "target": "/p/sso-login.html",
+   "keywords": 82,
+   "volTierSum": 10125650,
+   "top": [
+    {
+     "kw": "sso id login",
+     "vol": 5000000,
+     "gsc": {
+      "clicks": 0,
+      "impr": 27,
+      "pos": 17.7
+     }
+    },
+    {
+     "kw": "sso login",
+     "vol": 5000000,
+     "gsc": null
+    },
+    {
+     "kw": "sso id portal",
+     "vol": 50000,
+     "gsc": {
+      "clicks": 0,
+      "impr": 3,
+      "pos": 20.7
+     }
+    },
+    {
+     "kw": "sso login id",
+     "vol": 50000,
+     "gsc": {
+      "clicks": 0,
+      "impr": 1,
+      "pos": 69.0
+     }
+    },
+    {
+     "kw": "log in sso id",
+     "vol": 5000,
+     "gsc": null
+    },
+    {
+     "kw": "sso login portal",
+     "vol": 5000,
+     "gsc": null
+    },
+    {
+     "kw": "sso sign in",
+     "vol": 5000,
+     "gsc": null
+    },
+    {
+     "kw": "sso single login",
+     "vol": 5000,
+     "gsc": null
+    }
+   ]
+  },
+  {
+   "id": "portal",
+   "target": "/sso-rajasthan-gov-in.html",
+   "keywords": 16,
+   "volTierSum": 505950,
+   "top": [
+    {
+     "kw": "sso rajasthan gov in",
+     "vol": 500000,
+     "gsc": {
+      "clicks": 0,
+      "impr": 4,
+      "pos": 40.2
+     }
+    },
+    {
+     "kw": "https sso rajasthan gov in login",
+     "vol": 5000,
+     "gsc": null
+    },
+    {
+     "kw": "sso gem gov in login",
+     "vol": 500,
+     "gsc": null
+    },
+    {
+     "kw": "https sso gem gov in arxsso",
+     "vol": 50,
+     "gsc": null
+    },
+    {
+     "kw": "https sso gem gov in arxsso oauth",
+     "vol": 50,
+     "gsc": null
+    },
+    {
+     "kw": "https sso gem gov in arxsso oauth dologin",
+     "vol": 50,
+     "gsc": null
+    },
+    {
+     "kw": "https sso gem gov in login",
+     "vol": 50,
+     "gsc": null
+    },
+    {
+     "kw": "sso gem gov in arxsso",
+     "vol": 50,
+     "gsc": null
+    }
+   ]
+  },
+  {
+   "id": "kya",
+   "target": "/blog/rajasthan-sso-kya-hai.html",
+   "keywords": 7,
+   "volTierSum": 50650,
+   "top": [
+    {
+     "kw": "rajasthan single sign on",
+     "vol": 50000,
+     "gsc": {
+      "clicks": 0,
+      "impr": 1,
+      "pos": 33.0
+     }
+    },
+    {
+     "kw": "sso id single sign on",
+     "vol": 500,
+     "gsc": null
+    },
+    {
+     "kw": "rajasthan single sign on app download",
+     "vol": 50,
+     "gsc": null
+    },
+    {
+     "kw": "single sign on sso login",
+     "vol": 50,
+     "gsc": null
+    },
+    {
+     "kw": "sso id single sign on 1",
+     "vol": 50,
+     "gsc": null
+    },
+    {
+     "kw": "federated id management enables single sign on sso",
+     "vol": 0,
+     "gsc": null
+    },
+    {
+     "kw": "portal single sign on sso",
+     "vol": 0,
+     "gsc": null
+    }
+   ]
+  },
+  {
+   "id": "jda",
+   "target": "/jda-sso-login.html",
+   "keywords": 1,
+   "volTierSum": 5000,
+   "top": [
+    {
+     "kw": "jda sso login",
+     "vol": 5000,
+     "gsc": null
+    }
+   ]
+  },
+  {
+   "id": "register",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "keywords": 29,
+   "volTierSum": 26650,
+   "top": [
+    {
+     "kw": "rajasthan sso id registration",
+     "vol": 5000,
+     "gsc": {
+      "clicks": 0,
+      "impr": 1,
+      "pos": 42.0
+     }
+    },
+    {
+     "kw": "sso id application",
+     "vol": 5000,
+     "gsc": null
+    },
+    {
+     "kw": "sso id registration rajasthan",
+     "vol": 5000,
+     "gsc": {
+      "clicks": 0,
+      "impr": 1,
+      "pos": 44.0
+     }
+    },
+    {
+     "kw": "sso rajasthan gov in register",
+     "vol": 5000,
+     "gsc": null
+    },
+    {
+     "kw": "create sso id rajasthan",
+     "vol": 500,
+     "gsc": {
+      "clicks": 0,
+      "impr": 1,
+      "pos": 66.0
+     }
+    },
+    {
+     "kw": "new sso id",
+     "vol": 500,
+     "gsc": null
+    },
+    {
+     "kw": "new sso id login",
+     "vol": 500,
+     "gsc": null
+    },
+    {
+     "kw": "rajasthan single sign on registration",
+     "vol": 500,
+     "gsc": null
+    }
+   ]
+  },
+  {
+   "id": "emitra",
+   "target": "/blog/emitra-sso-login-services.html",
+   "keywords": 5,
+   "volTierSum": 6500,
+   "top": [
+    {
+     "kw": "sso id login near jaipur rajasthan",
+     "vol": 5000,
+     "gsc": null
+    },
+    {
+     "kw": "emitra sso id",
+     "vol": 500,
+     "gsc": null
+    },
+    {
+     "kw": "sso emitra",
+     "vol": 500,
+     "gsc": null
+    },
+    {
+     "kw": "sso id emitra",
+     "vol": 500,
+     "gsc": null
+    },
+    {
+     "kw": "emitra sso new account",
+     "vol": 0,
+     "gsc": null
+    }
+   ]
+  },
+  {
+   "id": "employee",
+   "target": "/sso-id-employee-login.html",
+   "keywords": 4,
+   "volTierSum": 5600,
+   "top": [
+    {
+     "kw": "sso id rajasthan employee",
+     "vol": 5000,
+     "gsc": {
+      "clicks": 0,
+      "impr": 2,
+      "pos": 54.0
+     }
+    },
+    {
+     "kw": "sso sipf",
+     "vol": 500,
+     "gsc": null
+    },
+    {
+     "kw": "employee sso id",
+     "vol": 50,
+     "gsc": null
+    },
+    {
+     "kw": "staff sso portal",
+     "vol": 50,
+     "gsc": null
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "target": "/sso-id-helpdesk-number.html",
+   "keywords": 6,
+   "volTierSum": 2100,
+   "top": [
+    {
+     "kw": "helpdesk sso rajasthan gov in",
+     "vol": 500,
+     "gsc": null
+    },
+    {
+     "kw": "rajsso helpdesk",
+     "vol": 500,
+     "gsc": null
+    },
+    {
+     "kw": "sso id customer care number",
+     "vol": 500,
+     "gsc": null
+    },
+    {
+     "kw": "sso id helpdesk",
+     "vol": 500,
+     "gsc": null
+    },
+    {
+     "kw": "helpdesk sso rajasthan gov",
+     "vol": 50,
+     "gsc": null
+    },
+    {
+     "kw": "sso id helpdesk no",
+     "vol": 50,
+     "gsc": null
+    }
+   ]
+  },
+  {
+   "id": "janaadhaar",
+   "target": "/blog/link-jan-aadhaar-sso.html",
+   "keywords": 1,
+   "volTierSum": 500,
+   "top": [
+    {
+     "kw": "janaadhar sso id",
+     "vol": 500,
+     "gsc": null
+    }
+   ]
+  },
+  {
+   "id": "forgot",
+   "target": "/p/sso-forget-id.html",
+   "keywords": 1,
+   "volTierSum": 0,
+   "top": [
+    {
+     "kw": "sso passwordless login",
+     "vol": 0,
+     "gsc": null
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  {
+   "kw": "id sso",
+   "vol": 5000000,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 500000
+  },
+  {
+   "kw": "sso id",
+   "vol": 5000000,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": {
+    "clicks": 5,
+    "impr": 52,
+    "pos": 117.1
+   },
+   "opportunity": 462053
+  },
+  {
+   "kw": "sso id login",
+   "vol": 5000000,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": {
+    "clicks": 0,
+    "impr": 27,
+    "pos": 17.7
+   },
+   "opportunity": 1188457
+  },
+  {
+   "kw": "sso login",
+   "vol": 5000000,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 500000
+  },
+  {
+   "kw": "rajasthan sso id login",
+   "vol": 500000,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "-90%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 50000
+  },
+  {
+   "kw": "rajasthan sso login",
+   "vol": 500000,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 50000
+  },
+  {
+   "kw": "rajsso",
+   "vol": 500000,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/",
+   "cluster": "home",
+   "gsc": {
+    "clicks": 5,
+    "impr": 275,
+    "pos": 9.0
+   },
+   "opportunity": 166667
+  },
+  {
+   "kw": "sso id login rajasthan",
+   "vol": 500000,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/",
+   "cluster": "home",
+   "gsc": {
+    "clicks": 0,
+    "impr": 1,
+    "pos": 3.0
+   },
+   "opportunity": 288675
+  },
+  {
+   "kw": "sso raj",
+   "vol": 500000,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/",
+   "cluster": "home",
+   "gsc": {
+    "clicks": 0,
+    "impr": 12,
+    "pos": 32.8
+   },
+   "opportunity": 87304
+  },
+  {
+   "kw": "sso rajasthan",
+   "vol": 500000,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/",
+   "cluster": "home",
+   "gsc": {
+    "clicks": 6,
+    "impr": 80,
+    "pos": 35.6
+   },
+   "opportunity": 83800
+  },
+  {
+   "kw": "sso rajasthan gov in",
+   "vol": 500000,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "-90%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/sso-rajasthan-gov-in.html",
+   "cluster": "portal",
+   "gsc": {
+    "clicks": 0,
+    "impr": 4,
+    "pos": 40.2
+   },
+   "opportunity": 78860
+  },
+  {
+   "kw": "rajasthan single sign on",
+   "vol": 50000,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/blog/rajasthan-sso-kya-hai.html",
+   "cluster": "kya",
+   "gsc": {
+    "clicks": 0,
+    "impr": 1,
+    "pos": 33.0
+   },
+   "opportunity": 8704
+  },
+  {
+   "kw": "sso id portal",
+   "vol": 50000,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": {
+    "clicks": 0,
+    "impr": 3,
+    "pos": 20.7
+   },
+   "opportunity": 10990
+  },
+  {
+   "kw": "sso id rajasthan",
+   "vol": 50000,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/",
+   "cluster": "home",
+   "gsc": {
+    "clicks": 0,
+    "impr": 42,
+    "pos": 15.9
+   },
+   "opportunity": 12539
+  },
+  {
+   "kw": "sso id rajasthan login",
+   "vol": 50000,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5000
+  },
+  {
+   "kw": "sso login id",
+   "vol": 50000,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": {
+    "clicks": 0,
+    "impr": 1,
+    "pos": 69.0
+   },
+   "opportunity": 6019
+  },
+  {
+   "kw": "https sso rajasthan gov in login",
+   "vol": 5000,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/sso-rajasthan-gov-in.html",
+   "cluster": "portal",
+   "gsc": null,
+   "opportunity": 500
+  },
+  {
+   "kw": "jda sso login",
+   "vol": 5000,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "-90%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/jda-sso-login.html",
+   "cluster": "jda",
+   "gsc": null,
+   "opportunity": 500
+  },
+  {
+   "kw": "log in sso id",
+   "vol": 5000,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 500
+  },
+  {
+   "kw": "my sso id",
+   "vol": 5000,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": {
+    "clicks": 0,
+    "impr": 1,
+    "pos": 39.0
+   },
+   "opportunity": 801
+  },
+  {
+   "kw": "rajasthan sso id registration",
+   "vol": 5000,
+   "comp": "Low",
+   "yoy": "9900%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": {
+    "clicks": 0,
+    "impr": 1,
+    "pos": 42.0
+   },
+   "opportunity": 772
+  },
+  {
+   "kw": "sso id application",
+   "vol": 5000,
+   "comp": "Low",
+   "yoy": "-90%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 500
+  },
+  {
+   "kw": "sso id login near jaipur rajasthan",
+   "vol": 5000,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/blog/emitra-sso-login-services.html",
+   "cluster": "emitra",
+   "gsc": null,
+   "opportunity": 500
+  },
+  {
+   "kw": "sso id rajasthan employee",
+   "vol": 5000,
+   "comp": "Low",
+   "yoy": "99900%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/sso-id-employee-login.html",
+   "cluster": "employee",
+   "gsc": {
+    "clicks": 0,
+    "impr": 2,
+    "pos": 54.0
+   },
+   "opportunity": 680
+  },
+  {
+   "kw": "sso id registration rajasthan",
+   "vol": 5000,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": {
+    "clicks": 0,
+    "impr": 1,
+    "pos": 44.0
+   },
+   "opportunity": 754
+  },
+  {
+   "kw": "sso login portal",
+   "vol": 5000,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "-90%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 500
+  },
+  {
+   "kw": "sso rajasthan gov in register",
+   "vol": 5000,
+   "comp": "Low",
+   "yoy": "-90%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 500
+  },
+  {
+   "kw": "sso sign in",
+   "vol": 5000,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 500
+  },
+  {
+   "kw": "sso single login",
+   "vol": 5000,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 500
+  },
+  {
+   "kw": "create sso id rajasthan",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": {
+    "clicks": 0,
+    "impr": 1,
+    "pos": 66.0
+   },
+   "opportunity": 62
+  },
+  {
+   "kw": "emitra sso id",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "-90%",
+   "chg3": "-90%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/blog/emitra-sso-login-services.html",
+   "cluster": "emitra",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "helpdesk sso rajasthan gov in",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/sso-id-helpdesk-number.html",
+   "cluster": "help",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "janaadhar sso id",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/blog/link-jan-aadhaar-sso.html",
+   "cluster": "janaadhaar",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "new sso id",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "new sso id login",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "rajasthan single sign on registration",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "rajasthan sso registration",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": {
+    "clicks": 0,
+    "impr": 2,
+    "pos": 55.5
+   },
+   "opportunity": 67
+  },
+  {
+   "kw": "rajsso helpdesk",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/sso-id-helpdesk-number.html",
+   "cluster": "help",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "rajsso login sso id",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "ss0 id",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "sso admin login",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "-90%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "sso emitra",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/blog/emitra-sso-login-services.html",
+   "cluster": "emitra",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "sso gem gov in login",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/sso-rajasthan-gov-in.html",
+   "cluster": "portal",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "sso id com",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": {
+    "clicks": 0,
+    "impr": 1,
+    "pos": 55.0
+   },
+   "opportunity": 67
+  },
+  {
+   "kw": "sso id customer care number",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/sso-id-helpdesk-number.html",
+   "cluster": "help",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "sso id emitra",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/blog/emitra-sso-login-services.html",
+   "cluster": "emitra",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "sso id helpdesk",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/sso-id-helpdesk-number.html",
+   "cluster": "help",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "sso id new",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "sso id sign in",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "sso id sign up",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "sso id single sign on",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/blog/rajasthan-sso-kya-hai.html",
+   "cluster": "kya",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "sso id sso id",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "-90%",
+   "chg3": "-90%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "sso in login",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "sso login page",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "sso portal registration",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "sso rajasthan app",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "sso rajasthan registration",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "sso registration rajasthan",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": {
+    "clicks": 0,
+    "impr": 1,
+    "pos": 39.0
+   },
+   "opportunity": 80
+  },
+  {
+   "kw": "sso sign up",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "sso sipf",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "sso sipf = State Insurance & PF portal (Rajasthan govt employees)",
+   "target": "/sso-id-employee-login.html",
+   "cluster": "employee",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "www sso rajasthan gov in and sign up",
+   "vol": 500,
+   "comp": "Low",
+   "yoy": "-90%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 50
+  },
+  {
+   "kw": "android sso login",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "-100%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "angular sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "∞",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "apple id sso",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "-100%",
+   "chg3": "-100%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "applications sso login types",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "∞",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "benefits of sso login",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "-100%",
+   "chg3": "-100%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "birchstreet sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "bitbucket sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "brn registration online rajasthan",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "check sso id",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "confluence sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "connectwise sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "∞",
+   "chg3": "∞",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "cotiviti sso portal",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "-100%",
+   "chg3": "-100%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "css sso login",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "-100%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "datadog sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "dynatrace sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "900%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "employee sso id",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/sso-id-employee-login.html",
+   "cluster": "employee",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "expensify sso login",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "find my sso id",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "find sso id",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "flutter sso login",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "-100%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "freshdesk sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "ge sso id",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "-100%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "get sso id",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "glint login with sso",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "∞",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "gmail sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "google login sso",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "gov sso id",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "grafana sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "grammarly sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "hello id sso",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "helpdesk sso rajasthan gov",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "∞",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/sso-id-helpdesk-number.html",
+   "cluster": "help",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "https sso gem gov in arxsso",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/sso-rajasthan-gov-in.html",
+   "cluster": "portal",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "https sso gem gov in arxsso oauth",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/sso-rajasthan-gov-in.html",
+   "cluster": "portal",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "https sso gem gov in arxsso oauth dologin",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/sso-rajasthan-gov-in.html",
+   "cluster": "portal",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "https sso gem gov in login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "-90%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/sso-rajasthan-gov-in.html",
+   "cluster": "portal",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "iframe sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "∞",
+   "chg3": "∞",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "insight sso login",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "-100%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "jira sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "login sso portal",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "login to sso",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "login using sso",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "login via sso",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "making sso id",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "mural login sso",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "-100%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "mural sso login",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "-100%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "new account sso id",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "new sso id account",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "new sso id login rajasthan",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "newrelic sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "o reilly login sso",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "one login sso",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "opsgenie login sso",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "opsgenie sso login",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "-100%",
+   "chg3": "-100%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "outlook sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "pagerduty login sso",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "pagerduty sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "power bi sso login",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "-100%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "rajasthan single sign on app download",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/blog/rajasthan-sso-kya-hai.html",
+   "cluster": "kya",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "rajasthan single sign on registration google",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "rajasthan sso app",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "rajasthan sso id app download",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "∞",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "rajasthan sso id kaise banaye",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "rajasthan sso id sign up",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "react native sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "samsung sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "servicenow sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "shopify sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sign in using sso",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sign in with sso",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "900%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sign up sso id",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "single nodal account rajasthan login",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "single sign on sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/blog/rajasthan-sso-kya-hai.html",
+   "cluster": "kya",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "single sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso auto login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso client id",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "-100%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso connect login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "∞",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso dynatrace login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso email id",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso gem gov in arxsso",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/sso-rajasthan-gov-in.html",
+   "cluster": "portal",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso gem gov in arxsso oauth dologin",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "-100%",
+   "chg3": "-100%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/sso-rajasthan-gov-in.html",
+   "cluster": "portal",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso gem gov in for sso login",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "-100%",
+   "chg3": "-100%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/sso-rajasthan-gov-in.html",
+   "cluster": "portal",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso gmail login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso id account",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso id card",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso id check",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso id create rajasthan",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso id for pensioners",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso id helpdesk no",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "∞",
+   "chg3": "∞",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/sso-id-helpdesk-number.html",
+   "cluster": "help",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso id login rajasthan create",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso id login rajasthan new account",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso id making",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso id me",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso id new account",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso id new login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso id number",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso id rajasthan government registration",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+   "cluster": "register",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso id scholarship rajasthan",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso id se",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "900%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso id single sign on 1",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/blog/rajasthan-sso-kya-hai.html",
+   "cluster": "kya",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso id website",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "900%",
+   "chg3": "900%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso id what is",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso kiosk id",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso login angular",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso login app",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso one login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso otp login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "∞",
+   "chg3": "∞",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso page login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso portal app",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso portal sign in",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso prm login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso rajasthan android app",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "-100%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso rajasthan app download",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso rajasthan gov in e mitra kiosk",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "∞",
+   "chg3": "∞",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/sso-rajasthan-gov-in.html",
+   "cluster": "portal",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso rajasthan gov in water bill payment",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/sso-rajasthan-gov-in.html",
+   "cluster": "portal",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso rajasthan new account",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "∞",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso sign in portal",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso sso id",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso third party login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso user id",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "sso web portal",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "∞",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "staff sso portal",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/sso-id-employee-login.html",
+   "cluster": "employee",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "synchrony sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "ti web sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "web sso login",
+   "vol": 50,
+   "comp": "Low",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "web sso sign in",
+   "vol": 50,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 5
+  },
+  {
+   "kw": "axa sso login",
+   "vol": 0,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 0
+  },
+  {
+   "kw": "emitra sso new account",
+   "vol": 0,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/blog/emitra-sso-login-services.html",
+   "cluster": "emitra",
+   "gsc": null,
+   "opportunity": 0
+  },
+  {
+   "kw": "federated id management enables single sign on sso",
+   "vol": 0,
+   "comp": "Unknown",
+   "yoy": " --",
+   "chg3": " --",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/blog/rajasthan-sso-kya-hai.html",
+   "cluster": "kya",
+   "gsc": null,
+   "opportunity": 0
+  },
+  {
+   "kw": "gem login sso gem gov in arxsso login",
+   "vol": 0,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/sso-rajasthan-gov-in.html",
+   "cluster": "portal",
+   "gsc": null,
+   "opportunity": 0
+  },
+  {
+   "kw": "guestline login sso",
+   "vol": 0,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 0
+  },
+  {
+   "kw": "guestline sso login",
+   "vol": 0,
+   "comp": "Unknown",
+   "yoy": " --",
+   "chg3": " --",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 0
+  },
+  {
+   "kw": "https id sso reserva be login business",
+   "vol": 0,
+   "comp": "Unknown",
+   "yoy": " --",
+   "chg3": " --",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/sso-rajasthan-gov-in.html",
+   "cluster": "portal",
+   "gsc": null,
+   "opportunity": 0
+  },
+  {
+   "kw": "portal single sign on sso",
+   "vol": 0,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/blog/rajasthan-sso-kya-hai.html",
+   "cluster": "kya",
+   "gsc": null,
+   "opportunity": 0
+  },
+  {
+   "kw": "rezlynx sso login",
+   "vol": 0,
+   "comp": "Unknown",
+   "yoy": " --",
+   "chg3": " --",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 0
+  },
+  {
+   "kw": "siteforge sso login",
+   "vol": 0,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 0
+  },
+  {
+   "kw": "sso gem gov in arxsso login",
+   "vol": 0,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/sso-rajasthan-gov-in.html",
+   "cluster": "portal",
+   "gsc": null,
+   "opportunity": 0
+  },
+  {
+   "kw": "sso hello id",
+   "vol": 0,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/",
+   "cluster": "home",
+   "gsc": null,
+   "opportunity": 0
+  },
+  {
+   "kw": "sso passwordless login",
+   "vol": 0,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-forget-id.html",
+   "cluster": "forgot",
+   "gsc": null,
+   "opportunity": 0
+  },
+  {
+   "kw": "telemed sso login",
+   "vol": 0,
+   "comp": "Unknown",
+   "yoy": " --",
+   "chg3": " --",
+   "class": "relevant",
+   "why": "generic \"SSO ID\" intent - Indian traffic is dominated by Rajasthan SSO",
+   "target": "/p/sso-login.html",
+   "cluster": "login",
+   "gsc": null,
+   "opportunity": 0
+  },
+  {
+   "kw": "visit https sso gem gov in arxsso oauth dologin",
+   "vol": 0,
+   "comp": "Unknown",
+   "yoy": "0%",
+   "chg3": "0%",
+   "class": "relevant",
+   "why": "explicit Rajasthan intent",
+   "target": "/sso-rajasthan-gov-in.html",
+   "cluster": "portal",
+   "gsc": null,
+   "opportunity": 0
+  }
+ ],
+ "excluded": [
+  {
+   "kw": "okta single sign on",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on login",
+   "vol": 5000,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on portal",
+   "vol": 50000,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "azure single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on solutions",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "okta sso login",
+   "vol": 50000,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "google single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on providers",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso services",
+   "vol": 500,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "oracle applications cloud company single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on authentication",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "google sso login",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "saml 2.0 authentication",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on service",
+   "vol": 500,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "pingid sign in",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on platforms",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "company single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "azure active directory sign in",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on applications",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "okta single sign on login",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "oracle cloud single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "okta azure ad federation",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso dashboard",
+   "vol": 500,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "jira single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on azure ad",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "azure active directory single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on vendors",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on options",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "implementing sso",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on for personal use",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on api",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "oauth single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "okta admin dashboard",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on products",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "integrate okta with azure ad",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "web single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "implementing single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "federated sso",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on for multiple web applications",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso okta login",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "servicenow single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on integration",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on apps",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "okta admin login",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on system",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "okta single sign on pricing",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on cloud",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "saml single sign on for jira",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "okta adfs integration",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso example",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on web application",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "freshdesk single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "azure ad sso integration",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "zoho sso",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "use your sso username and password",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sign in with azure ad",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso web",
+   "vol": 500,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "azure ad saml 2.0",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "azure okta integration",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single user sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on google workspace",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "federated single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "okta admin portal",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "pingid single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on security",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "sso password",
+   "vol": 500,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "saml single sign on for confluence",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "jpmorgan single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "top single sign on solutions",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "servicenow okta sso",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "azure ad connect sso",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on registration",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "confluence single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on saas",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "okta sso portal",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign sso",
+   "vol": 5000,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "real single sign on",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on website",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "azure sso login",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "ping id sso",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "okta one login",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "pingid sso login",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on server",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "slack single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "active directory saml idp",
+   "vol": 0,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "personal single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "pingid sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "ad single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "oracle fusion single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "simple single sign on",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on plugin",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "jpmc single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "login with saml",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "use single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on mac",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on presentation",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "ms365 sso",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "sign in to azure active directory",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "workplace single sign on",
+   "vol": 0,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "connectwise single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "udemy business single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on feature",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "oidc openid",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "saml id",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "setting up single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "linkedin learning single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on techniques",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on ux",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "okta single sign in",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "saml id provider",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "gcp single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "sign in with saml",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "google workspace single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "jpmorgan sso login",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "penskesso",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on advantages",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "maximo single sign on",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "identity management and single sign on systems",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "third party single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "google cloud single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on overview",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "myrewardsatwork single sign on",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "saml single sign on settings",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "custom single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "gmail single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "freshservice single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "sso ping identity",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on across multiple applications",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on workflow",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "kajabi single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "web sso authentication",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on net core",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "0365 single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "account sso",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "adfs auto login",
+   "vol": 0,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "adfs entity id",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "adfs log successful login",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "adfs sign in",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "angular single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "apa itu single sign on",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "apple id single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "apps_sso_local_login",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "axa sso dashboard",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "azure ad provides single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "azure ad sign in configuration",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "azure devops single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "azure intel single sign on",
+   "vol": 0,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "azure sso e login",
+   "vol": 0,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "blackbaud single sign on",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "bmc remedy single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "chase single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "chase sso login",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "cloud based single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "connect single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "connect sso",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "connect with sso",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "creative cloud sso",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "definition of single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "employee single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "epic single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "esso single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "example of single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "exchange online sso",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "gem login sso",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "gem portal login sso",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "gem portal sso login",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "gem sso login",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "gem sso login portal",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "gmail saml",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "google account single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "google analytics single sign on",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "google apps single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "google apps sso",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "google auth saml",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "google cloud identity sso",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "google idp id",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "google login saml",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "google saml entity id",
+   "vol": 0,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "google saml login",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "google single sign in",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "google sso id",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "google sso sign in",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "ibm single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "identity management single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "identity provider active directory",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "idp initiated sso okta",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "intune single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "iwa sso",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "jira adfs",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "jp morgan sso",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "jpm chase sso login",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "jpm single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "jpm sso login",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "jpmc login sso",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "jpmc sso",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "jpmc sso login",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "jpmorgan chase single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "jpmorgan chase sso login",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "jpmorgan login sso",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "linkedin single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "log in with single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "log masuk sso",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "mahindra finance sso login",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "mahindra finance sso portal",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "marketing cloud single sign on",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "myworkspace jpmc sso login",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "okta google idp",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "okta google sign in",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "okta quidel",
+   "vol": 0,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "okta saml login",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "okta snowflake",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "one identity single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "one login idp",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "one sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "oracle ebs single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "outlook single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "peoplesoft single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "phpmyadmin single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "pingfederate idp",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "portal identity",
+   "vol": 500,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "power bi embedded single sign on",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "power bi single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "powerapps portal single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "react native single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "redmine single sign on",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "saas saml",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "salesforce sso entity id",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "saml aad",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "saml for single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "saml https",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "saml log",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "saml log in",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "saml login page",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "saml single sign on implementation",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "saml single sign on saml sso login",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "saml single sign on sso",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "saml sso adfs",
+   "vol": 0,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "saml user id",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sephora single sign on",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "sharefile single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "sign in azure active directory",
+   "vol": 0,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sign in with single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "sign up with saml sso",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single authentication for multiple applications",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single login for multiple applications",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on 1",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on access control",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on ad connect",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on adfs",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on and identity management",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on android",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on assistant",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on basics",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on capability",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on cloud based applications",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on directory",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on disadvantages",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on federation services",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on for all applications",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on for consumers",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on functionality",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on help in",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on id",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on imprivata",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on in angular",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on in net core",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on in pega",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on jpm",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on login page",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on marketing cloud",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on method",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on oplossing",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on pdf",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on port",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on react native",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on risks",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on settings",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on slack",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on sso integration",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on sso is",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on support",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on symfony",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on token",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on trailhead",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on typo3",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on ui",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on up",
+   "vol": 500,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on user experience",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "single sign on windows 10",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single sign on windows authentication",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "single source sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "sistem single sign on",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "sp initiated login",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "ss0 login",
+   "vol": 5000000,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso and federation",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "sso employee login mahindra finance",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso freshservice",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "sso gem gov",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso gem login",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso gem portal",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso gem portal login",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso id max life",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso id max life insurance",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso integration meaning",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso integration with active directory",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso is login",
+   "vol": 5000,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso jpmc",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso jpmc login",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso jpmorgan login",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso login api",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso login jpmc",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso login mahindra finance",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso portal mahindra finance",
+   "vol": 500,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso secure server login",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sso sisnaker",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "sso windows server",
+   "vol": 0,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "sts single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "system single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "udemy for business login with sso",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "udemy single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "up single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "usd single sign on",
+   "vol": 0,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "va single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "web app single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "web based single sign on",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "web single sign on solutions",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "web single sign on sso",
+   "vol": 50,
+   "why": "generic / enterprise SSO or off-topic"
+  },
+  {
+   "kw": "windows server sso",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "woocommerce single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "workplace sso login",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  },
+  {
+   "kw": "wp single sign on",
+   "vol": 50,
+   "why": "enterprise/other-brand SSO intent (not Rajasthan SSO)"
+  }
+ ],
+ "gscQueries": [
+  {
+   "q": "sso id login rajasthan 2026",
+   "clicks": 11650,
+   "impr": 141569,
+   "pos": 5.6
+  },
+  {
+   "q": "sso id 2026",
+   "clicks": 1815,
+   "impr": 9862,
+   "pos": 4.0
+  },
+  {
+   "q": "sso id rajasthan 2026",
+   "clicks": 169,
+   "impr": 1556,
+   "pos": 5.1
+  },
+  {
+   "q": "sso id login rajasthan 2026 login",
+   "clicks": 30,
+   "impr": 548,
+   "pos": 6.5
+  },
+  {
+   "q": "sso id new update 2026",
+   "clicks": 188,
+   "impr": 301,
+   "pos": 1.9
+  },
+  {
+   "q": "rajsso",
+   "clicks": 5,
+   "impr": 275,
+   "pos": 9.0
+  },
+  {
+   "q": "sso id 2026 rajasthan",
+   "clicks": 56,
+   "impr": 273,
+   "pos": 3.5
+  },
+  {
+   "q": "rajsso.gov.in login",
+   "clicks": 33,
+   "impr": 258,
+   "pos": 7.0
+  },
+  {
+   "q": "sso rajasthan 2026",
+   "clicks": 8,
+   "impr": 202,
+   "pos": 5.1
+  },
+  {
+   "q": "sso new update 2026",
+   "clicks": 39,
+   "impr": 193,
+   "pos": 2.5
+  },
+  {
+   "q": "sso id portal login rajasthan 2026",
+   "clicks": 7,
+   "impr": 191,
+   "pos": 8.0
+  },
+  {
+   "q": "sso id login rajasthan 2026 cet",
+   "clicks": 7,
+   "impr": 180,
+   "pos": 6.3
+  },
+  {
+   "q": "raj sso 2026",
+   "clicks": 62,
+   "impr": 163,
+   "pos": 3.8
+  },
+  {
+   "q": "sso id login 2026 rajasthan",
+   "clicks": 4,
+   "impr": 152,
+   "pos": 7.3
+  },
+  {
+   "q": "rajsso id login rajasthan",
+   "clicks": 7,
+   "impr": 104,
+   "pos": 3.8
+  },
+  {
+   "q": "ssoid 2026",
+   "clicks": 34,
+   "impr": 102,
+   "pos": 3.7
+  },
+  {
+   "q": "sso login rajasthan 2026",
+   "clicks": 3,
+   "impr": 87,
+   "pos": 3.8
+  },
+  {
+   "q": "sso rajasthan",
+   "clicks": 6,
+   "impr": 80,
+   "pos": 35.6
+  },
+  {
+   "q": "sso id login rajasthan 2026 admit card",
+   "clicks": 3,
+   "impr": 80,
+   "pos": 7.6
+  },
+  {
+   "q": "rajsso 2026",
+   "clicks": 31,
+   "impr": 74,
+   "pos": 1.9
+  },
+  {
+   "q": "sso id update 2026",
+   "clicks": 20,
+   "impr": 70,
+   "pos": 4.7
+  },
+  {
+   "q": "sso rajasthan gov in login 2026",
+   "clicks": 1,
+   "impr": 53,
+   "pos": 2.0
+  },
+  {
+   "q": "sso id open 2026",
+   "clicks": 6,
+   "impr": 52,
+   "pos": 3.9
+  },
+  {
+   "q": "sso id",
+   "clicks": 5,
+   "impr": 52,
+   "pos": 117.1
+  },
+  {
+   "q": "sso id login rajasthan 2026 link",
+   "clicks": 0,
+   "impr": 52,
+   "pos": 7.3
+  },
+  {
+   "q": "rajsso.rajasthan.gov.in login",
+   "clicks": 0,
+   "impr": 48,
+   "pos": 7.3
+  },
+  {
+   "q": "raj sso id login 2026",
+   "clicks": 4,
+   "impr": 44,
+   "pos": 6.0
+  },
+  {
+   "q": "sso id rajasthan",
+   "clicks": 0,
+   "impr": 42,
+   "pos": 15.9
+  },
+  {
+   "q": "sso update 2026",
+   "clicks": 3,
+   "impr": 35,
+   "pos": 4.8
+  },
+  {
+   "q": "raj sso login 2026",
+   "clicks": 1,
+   "impr": 35,
+   "pos": 7.1
+  },
+  {
+   "q": "sso id login rajasthan portal 2026",
+   "clicks": 3,
+   "impr": 27,
+   "pos": 5.8
+  },
+  {
+   "q": "sso id login",
+   "clicks": 0,
+   "impr": 27,
+   "pos": 17.7
+  },
+  {
+   "q": "sso",
+   "clicks": 1,
+   "impr": 25,
+   "pos": 44.1
+  },
+  {
+   "q": "sso+id+login+rajasthan+2026",
+   "clicks": 0,
+   "impr": 22,
+   "pos": 5.5
+  },
+  {
+   "q": "sso id login rajasthan 2026 official",
+   "clicks": 0,
+   "impr": 22,
+   "pos": 6.5
+  },
+  {
+   "q": "sso id login rajasthan gov in 2026",
+   "clicks": 0,
+   "impr": 21,
+   "pos": 3.3
+  },
+  {
+   "q": "sso login 2026 new update",
+   "clicks": 5,
+   "impr": 20,
+   "pos": 4.2
+  },
+  {
+   "q": "sso login rajasthan gov in 2026",
+   "clicks": 1,
+   "impr": 19,
+   "pos": 4.5
+  },
+  {
+   "q": "www.rajsso.login",
+   "clicks": 1,
+   "impr": 19,
+   "pos": 5.9
+  },
+  {
+   "q": "sso login 2026 rajasthan",
+   "clicks": 0,
+   "impr": 19,
+   "pos": 4.8
+  },
+  {
+   "q": "sso id registration",
+   "clicks": 0,
+   "impr": 18,
+   "pos": 10.2
+  },
+  {
+   "q": "sso 2026 rajasthan",
+   "clicks": 4,
+   "impr": 17,
+   "pos": 5.1
+  },
+  {
+   "q": "ssoid",
+   "clicks": 0,
+   "impr": 16,
+   "pos": 107.4
+  },
+  {
+   "q": "rajsso rajasthan",
+   "clicks": 0,
+   "impr": 15,
+   "pos": 11.9
+  },
+  {
+   "q": "rajsso login 2026",
+   "clicks": 2,
+   "impr": 13,
+   "pos": 3.6
+  },
+  {
+   "q": "raj sso id login rajasthan 2026",
+   "clicks": 3,
+   "impr": 12,
+   "pos": 2.5
+  },
+  {
+   "q": "sso id login rajasthan recruitment portal",
+   "clicks": 0,
+   "impr": 12,
+   "pos": 11.1
+  },
+  {
+   "q": "sso raj",
+   "clicks": 0,
+   "impr": 12,
+   "pos": 32.8
+  },
+  {
+   "q": "sso login single rajasthan",
+   "clicks": 1,
+   "impr": 11,
+   "pos": 7.7
+  },
+  {
+   "q": "rajsso portal",
+   "clicks": 1,
+   "impr": 11,
+   "pos": 13.6
+  },
+  {
+   "q": "sso 2026 registration",
+   "clicks": 1,
+   "impr": 10,
+   "pos": 7.0
+  },
+  {
+   "q": "sso .rajasthan.gov.in",
+   "clicks": 1,
+   "impr": 10,
+   "pos": 49.3
+  },
+  {
+   "q": "sso id rajasthan login 2026",
+   "clicks": 0,
+   "impr": 10,
+   "pos": 5.7
+  },
+  {
+   "q": "sso id portal rajasthan 2026",
+   "clicks": 1,
+   "impr": 8,
+   "pos": 7.4
+  },
+  {
+   "q": "sso.rajasthan.gov.in",
+   "clicks": 1,
+   "impr": 7,
+   "pos": 32.9
+  },
+  {
+   "q": "sso login new update 2026",
+   "clicks": 0,
+   "impr": 7,
+   "pos": 1.9
+  },
+  {
+   "q": "rajsso login sso id rajasthan gov in",
+   "clicks": 0,
+   "impr": 7,
+   "pos": 7.4
+  },
+  {
+   "q": "sso id 2026 new update",
+   "clicks": 2,
+   "impr": 6,
+   "pos": 2.3
+  },
+  {
+   "q": "rajasthan sso id login 2026",
+   "clicks": 2,
+   "impr": 6,
+   "pos": 5.0
+  },
+  {
+   "q": "sso id login rajasthan 2026 new",
+   "clicks": 1,
+   "impr": 6,
+   "pos": 6.5
+  },
+  {
+   "q": "rajsso id",
+   "clicks": 0,
+   "impr": 6,
+   "pos": 36.3
+  },
+  {
+   "q": "rajsso rajasthan gov in login",
+   "clicks": 0,
+   "impr": 5,
+   "pos": 4.6
+  },
+  {
+   "q": "sso id open login rajasthan 2026",
+   "clicks": 0,
+   "impr": 5,
+   "pos": 6.8
+  },
+  {
+   "q": "sso id login rajasthan 2026 scholarship",
+   "clicks": 0,
+   "impr": 4,
+   "pos": 9.5
+  },
+  {
+   "q": "ssi login",
+   "clicks": 0,
+   "impr": 4,
+   "pos": 17.8
+  },
+  {
+   "q": "raj sso gov in",
+   "clicks": 0,
+   "impr": 4,
+   "pos": 36.8
+  },
+  {
+   "q": "sso rajasthan gov in",
+   "clicks": 0,
+   "impr": 4,
+   "pos": 40.2
+  },
+  {
+   "q": "एसएसओ",
+   "clicks": 0,
+   "impr": 4,
+   "pos": 43.0
+  },
+  {
+   "q": "raj sso",
+   "clicks": 0,
+   "impr": 4,
+   "pos": 46.5
+  },
+  {
+   "q": "rajasthan sso",
+   "clicks": 0,
+   "impr": 4,
+   "pos": 46.5
+  },
+  {
+   "q": "sso id registration rajasthan 2026",
+   "clicks": 1,
+   "impr": 3,
+   "pos": 4.3
+  },
+  {
+   "q": "sso gov in",
+   "clicks": 1,
+   "impr": 3,
+   "pos": 11.3
+  },
+  {
+   "q": "raj sso id",
+   "clicks": 1,
+   "impr": 3,
+   "pos": 30.7
+  },
+  {
+   "q": "sso id portal",
+   "clicks": 0,
+   "impr": 3,
+   "pos": 20.7
+  },
+  {
+   "q": "sso rajasthan government in",
+   "clicks": 0,
+   "impr": 3,
+   "pos": 33.3
+  },
+  {
+   "q": "sso id raj",
+   "clicks": 0,
+   "impr": 3,
+   "pos": 39.0
+  },
+  {
+   "q": "www sso rajasthan",
+   "clicks": 0,
+   "impr": 3,
+   "pos": 40.3
+  },
+  {
+   "q": "rajasthan sso id",
+   "clicks": 0,
+   "impr": 3,
+   "pos": 40.7
+  },
+  {
+   "q": "rajsso login",
+   "clicks": 0,
+   "impr": 3,
+   "pos": 41.0
+  },
+  {
+   "q": "https sso rajasthan gov in",
+   "clicks": 0,
+   "impr": 3,
+   "pos": 50.7
+  },
+  {
+   "q": "sso id portal 2026",
+   "clicks": 2,
+   "impr": 2,
+   "pos": 2.0
+  },
+  {
+   "q": "एसएसओ आईडी लॉगिन राजस्थान 2026",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 1.5
+  },
+  {
+   "q": "एसएसओ आईडी लॉगिन राजस्थान 2026 लॉगिन",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 2.5
+  },
+  {
+   "q": "sso id2026",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 6.5
+  },
+  {
+   "q": "rajso",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 7.0
+  },
+  {
+   "q": "rajsso.nic.in",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 7.5
+  },
+  {
+   "q": "sso rajstahn",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 7.5
+  },
+  {
+   "q": "sso regi",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 7.5
+  },
+  {
+   "q": "rajsso gov in login",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 9.0
+  },
+  {
+   "q": "sso id login rajasthan 2026 recruitment",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 9.5
+  },
+  {
+   "q": "rajsso log in",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 10.0
+  },
+  {
+   "q": "sso.rajasthan",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 13.5
+  },
+  {
+   "q": "sjms",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 24.5
+  },
+  {
+   "q": "sso raj gov in",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 28.0
+  },
+  {
+   "q": "sso login recruitment rajasthan",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 29.5
+  },
+  {
+   "q": "rajasthan single sign",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 30.0
+  },
+  {
+   "q": "sso id portal rajasthan",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 33.5
+  },
+  {
+   "q": "rsso portal",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 36.0
+  },
+  {
+   "q": "sso rajasthan gov in login admit card",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 38.0
+  },
+  {
+   "q": "rpsc sso id login",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 41.0
+  },
+  {
+   "q": "sso id rajasthan gov in",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 42.0
+  },
+  {
+   "q": "sso id rajasthan employee",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 54.0
+  },
+  {
+   "q": "rajasthan sso registration",
+   "clicks": 0,
+   "impr": 2,
+   "pos": 55.5
+  },
+  {
+   "q": "cracker licence online apply 2026",
+   "clicks": 1,
+   "impr": 1,
+   "pos": 1.0
+  },
+  {
+   "q": "8sso",
+   "clicks": 1,
+   "impr": 1,
+   "pos": 4.0
+  },
+  {
+   "q": "rajasthan sso portal",
+   "clicks": 1,
+   "impr": 1,
+   "pos": 11.0
+  },
+  {
+   "q": "sso od",
+   "clicks": 1,
+   "impr": 1,
+   "pos": 43.0
+  },
+  {
+   "q": "how to apply for firecracker license",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 1.0
+  },
+  {
+   "q": "sso login official website",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 1.0
+  },
+  {
+   "q": "iomms login id and password",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 2.0
+  },
+  {
+   "q": "rpcb login",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 2.0
+  },
+  {
+   "q": "staff login",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 2.0
+  },
+  {
+   "q": "password",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 3.0
+  },
+  {
+   "q": "police verification download",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 3.0
+  },
+  {
+   "q": "sso id login rajasthan",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 3.0
+  },
+  {
+   "q": "fourth grade result name wise",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 4.0
+  },
+  {
+   "q": "sso id login 2026",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 4.0
+  },
+  {
+   "q": "sso rajasthan login 2026",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 4.0
+  },
+  {
+   "q": "ssosso",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 4.0
+  },
+  {
+   "q": "cet admit card",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 6.0
+  },
+  {
+   "q": "sso govt employee login",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 7.0
+  },
+  {
+   "q": "raj sso login",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 10.0
+  },
+  {
+   "q": "rajsso rajasthan gov in",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 10.0
+  },
+  {
+   "q": "sso.gov.in",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 10.0
+  },
+  {
+   "q": "ssoidportalrajasthans.in",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 10.0
+  },
+  {
+   "q": "www raj sso rajasthan gov in login",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 10.0
+  },
+  {
+   "q": "www.raj sso.rajasthan.gov.in login",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 10.0
+  },
+  {
+   "q": "rajasthan sso helpdesk",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 12.0
+  },
+  {
+   "q": "ras sso login",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 13.0
+  },
+  {
+   "q": "sso.rajasthan.gov.in).",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 13.0
+  },
+  {
+   "q": "sso.gov.in.rajashthan",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 15.0
+  },
+  {
+   "q": "sso id login sje",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 16.0
+  },
+  {
+   "q": "rpsc sso id login rajasthan",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 17.0
+  },
+  {
+   "q": "sso gov.in",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 18.0
+  },
+  {
+   "q": "ssoid raj",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 18.0
+  },
+  {
+   "q": "sso .gov.in",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 20.0
+  },
+  {
+   "q": "rsmssb sso id login",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 23.0
+  },
+  {
+   "q": "rajsso official website",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 25.0
+  },
+  {
+   "q": "ssoid rajasthan gov",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 25.0
+  },
+  {
+   "q": "s s o rajasthan",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 26.0
+  },
+  {
+   "q": "https://sso.rajasthan.gov.in",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 28.0
+  },
+  {
+   "q": "sso logi",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 31.0
+  },
+  {
+   "q": "sso portal",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 31.0
+  },
+  {
+   "q": "raj sso reg",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 33.0
+  },
+  {
+   "q": "rajasthan single sign on",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 33.0
+  },
+  {
+   "q": "sso id single sign on rajasthan gov in",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 33.0
+  },
+  {
+   "q": "sso rajasthan com",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 33.0
+  },
+  {
+   "q": "sso rajasthan official website",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 34.0
+  },
+  {
+   "q": "ssoid rajasthan",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 34.0
+  },
+  {
+   "q": "rajaso",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 35.0
+  },
+  {
+   "q": "rajasthan portal sso",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 35.0
+  },
+  {
+   "q": "sso राजस्थान gov in",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 35.0
+  },
+  {
+   "q": "raj sso id registration",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 36.0
+  },
+  {
+   "q": "sipf employee details rajasthan gov in login",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 36.0
+  },
+  {
+   "q": "sos rajasthan",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 37.0
+  },
+  {
+   "q": "single sign-on rajasthan",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 38.0
+  },
+  {
+   "q": "sso id rajsthan gov.in",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 38.0
+  },
+  {
+   "q": "my sso id",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 39.0
+  },
+  {
+   "q": "raj sso id login",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 39.0
+  },
+  {
+   "q": "raj sso portal",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 39.0
+  },
+  {
+   "q": "sso registration rajasthan",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 39.0
+  },
+  {
+   "q": "ssoid registration",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 39.0
+  },
+  {
+   "q": "rajasthan sign on",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 41.0
+  },
+  {
+   "q": "sso. rajasthan. gov. in",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 41.0
+  },
+  {
+   "q": "rajasthan sso id registration",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 42.0
+  },
+  {
+   "q": "sso id registration rajasthan",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 44.0
+  },
+  {
+   "q": "rajasthan sso gov in",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 45.0
+  },
+  {
+   "q": "www sso rajasthan gov in",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 46.0
+  },
+  {
+   "q": "s s o id",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 47.0
+  },
+  {
+   "q": "sso id login kaise kare",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 47.0
+  },
+  {
+   "q": "sso rajasthan gov",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 47.0
+  },
+  {
+   "q": "sso portal rajasthan gov in",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 48.0
+  },
+  {
+   "q": "राजस्थान सिंगल साइन ऑन",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 48.0
+  },
+  {
+   "q": "sso id ka password kaise banaye",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 52.0
+  },
+  {
+   "q": "rajasthan single sign on 93",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 55.0
+  },
+  {
+   "q": "sipf id kaise banaye",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 55.0
+  },
+  {
+   "q": "sso id com",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 55.0
+  },
+  {
+   "q": "sso 2026",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 60.0
+  },
+  {
+   "q": "sso i d rajasthan",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 60.0
+  },
+  {
+   "q": "soo",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 61.0
+  },
+  {
+   "q": "sso.com rajasthan",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 61.0
+  },
+  {
+   "q": "sso पोर्टल",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 62.0
+  },
+  {
+   "q": "create sso id rajasthan",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 66.0
+  },
+  {
+   "q": "sso login id",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 69.0
+  },
+  {
+   "q": "राज एसएसओ",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 72.0
+  },
+  {
+   "q": "s s o id rajasthan",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 75.0
+  },
+  {
+   "q": "ssoid login",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 79.0
+  },
+  {
+   "q": "sso 2026 login",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 81.0
+  },
+  {
+   "q": "sso id admit card",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 86.0
+  },
+  {
+   "q": "उद्यम प्रमाणपत्र भूल गया",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 86.0
+  },
+  {
+   "q": "जन सूचना पोर्टल पेंशन राजस्थान",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 109.0
+  },
+  {
+   "q": "भू नक्शा राजस्थान 2026",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 115.0
+  },
+  {
+   "q": "भू नक्शा राजस्थान",
+   "clicks": 0,
+   "impr": 1,
+   "pos": 130.0
+  }
+ ],
+ "targets": {
+  "forgot": "/p/sso-forget-id.html",
+  "register": "/2026/02/sso-id-kaise-banaye-2026.html",
+  "help": "/sso-id-helpdesk-number.html",
+  "employee": "/sso-id-employee-login.html",
+  "admit": "/blog/sso-admit-card-download-2026.html",
+  "emitra": "/blog/emitra-sso-login-services.html",
+  "janaadhaar": "/blog/link-jan-aadhaar-sso.html",
+  "jda": "/jda-sso-login.html",
+  "portal": "/sso-rajasthan-gov-in.html",
+  "rajssogov": "/blog/rajsso-gov-in-login.html",
+  "kya": "/blog/rajasthan-sso-kya-hai.html",
+  "update": "/2026/11/sso-id-new-update-2026.html",
+  "problem": "/blog/sso-id-login-problem-solution.html",
+  "login": "/p/sso-login.html",
+  "home": "/"
+ }
+}

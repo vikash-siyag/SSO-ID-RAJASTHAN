@@ -1,0 +1,46 @@
+{
+ "url": "/blog/sso-id-login-problem-solution.html",
+ "status": "published",
+ "title": "SSO ID Login नहीं हो रहा? 8 कारण और समाधान (Rajasthan SSO)",
+ "description": "SSO ID Login नहीं हो रहा, OTP नहीं आ रहा या Password Expired दिख रहा है? राजस्थान SSO लॉगिन की आम समस्याओं के 8 कारण और आसान समाधान।",
+ "keywords": [
+  "SSO ID login problem",
+  "SSO login nahi ho raha",
+  "SSO OTP not received",
+  "SSO password expired",
+  "SSO invalid captcha",
+  "Rajasthan SSO error"
+ ],
+ "datePublished": "2026-11-21",
+ "dateModified": "2026-12-08",
+ "author": "RajSSO Team",
+ "ticker": "🔑 एसएमएस से पासवर्ड रिकवर करने हेतु 'RJ SSO PASSWORD' लिखकर 9223166166 पर भेजें।",
+ "tickerBadge": "त्वरित सहायता",
+ "type": "article",
+ "h1": "SSO ID Login नहीं हो रहा? 8 कारण और समाधान (Rajasthan SSO 2026)",
+ "body": "<p class=\"hero-subtitle\">SSO लॉगिन फेल होने के ज्यादातर कारण छोटे होते हैं। ऊपर से नीचे इन्हें एक-एक करके जांचें।</p>\n<h2>8 आम कारण और समाधान</h2>\n<ol><li><strong>गलत SSO ID या पासवर्ड:</strong> Case Sensitive है। ID याद न हो तो <a href=\"/p/sso-forget-id.html\">ID रिकवर करें</a>।</li><li><strong>कैप्चा गलत:</strong> कैप्चा रीफ्रेश करके दोबारा भरें।</li><li><strong>OTP नहीं आ रहा:</strong> नेटवर्क जांचें, 2-3 मिनट रुककर दोबारा मंगाएं। नंबर बदल गया हो तो जन आधार/ई-मित्र से अपडेट कराएं।</li><li><strong>Password Expired:</strong> Continue दबाकर OTP से नया पासवर्ड बनाएं।</li><li><strong>ID लॉक हो गई:</strong> कुछ देर रुकें या Forgot Password से रीसेट करें।</li><li><strong>सर्वर व्यस्त:</strong> भीड़ वाले समय में पोर्टल धीमा हो सकता है। सुबह जल्दी या रात में आजमाएं।</li><li><strong>ब्राउज़र कैश:</strong> कैश/कुकीज़ साफ करें या दूसरा ब्राउज़र/इनकॉग्निटो आजमाएं।</li><li><strong>दो SSO ID:</strong> गलत ID से लॉगिन हो सकता है। <a href=\"/blog/sso-id-merge-deactivate-delete.html\">मर्ज गाइड</a> देखें।</li></ol>\n<h2>फिर भी समाधान न मिले तो</h2>\n<p>SSO हेल्पलाइन <strong>0141-5123717</strong> पर कॉल करें या <code>helpdesk.sso@rajasthan.gov.in</code> पर ईमेल करें। SMS से ID पाने के लिए रजिस्टर्ड मोबाइल से <code>RJ SSO</code> लिखकर 9223166166 पर भेजें।</p><div style=\"margin:1.5rem 0;padding:1.2rem;background:var(--bg-subtle);border-radius:var(--radius-md);text-align:center;\"><a href=\"https://sso.rajasthan.gov.in/signin\" target=\"_blank\" rel=\"noopener\" class=\"btn btn-primary btn-lg\">⚡ आधिकारिक SSO Login ↗</a></div>\n<!--v2--><h2>एरर मैसेज के अनुसार तुरंत समाधान</h2>\n<div class=\"responsive-table\"><table><thead><tr><th>एरर / स्थिति</th><th>सबसे संभावित कारण</th><th>क्या करें</th></tr></thead><tbody>\n<tr><td>Invalid credentials</td><td>गलत ID/पासवर्ड या दूसरी SSO ID</td><td><a href=\"/p/sso-forget-id.html\">पासवर्ड रीसेट</a>; सही ID जांचें</td></tr>\n<tr><td>Invalid captcha</td><td>कैप्चा गलत टाइप</td><td>कैप्चा रीफ्रेश कर दोबारा भरें</td></tr>\n<tr><td>OTP नहीं आया</td><td>नेटवर्क देरी या पुराना नंबर</td><td>2–3 मिनट रुकें; नंबर अपडेट कराएं</td></tr>\n<tr><td>Password expired</td><td>पासवर्ड की अवधि पूरी</td><td>Continue दबाकर OTP से नया पासवर्ड बनाएं</td></tr>\n<tr><td>पेज खुल नहीं रहा</td><td>सर्वर व्यस्त/कैश</td><td>कैश साफ करें, दूसरा ब्राउज़र या कम भीड़ का समय</td></tr></tbody></table></div>\n<h2>मोबाइल से लॉगिन करते समय ध्यान दें</h2>\n<ul><li>डेस्कटॉप साइट मोड खोलकर देखें — कभी-कभी मोबाइल व्यू में बटन छिप जाते हैं।</li><li>ऑटो-फिल पासवर्ड पुराना हो सकता है; हाथ से टाइप करें।</li><li>VPN बंद करके कोशिश करें।</li></ul>\n<h2>कब हेल्पडेस्क से संपर्क करें?</h2>\n<p>ऊपर के सभी उपाय आजमाने के बाद भी समस्या रहे तो <a href=\"/sso-id-helpdesk-number.html\">SSO हेल्पडेस्क</a> से संपर्क करें। नाम/जन्मतिथि/मोबाइल बदलवाने जैसे मामलों में जन आधार या ई-मित्र से अपडेट कराना पड़ सकता है।</p>\n<!--v3--><h2>लॉगिन समस्या से बचने के 6 नियम</h2>\n<ol><li>पासवर्ड ब्राउज़र के भरोसे न छोड़ें; सुरक्षित जगह नोट रखें।</li><li>रजिस्टर्ड मोबाइल/ईमेल चालू रखें और बदलने पर तुरंत अपडेट करें।</li><li>एक ही SSO ID रखें।</li><li>परीक्षा/रिजल्ट की भीड़ में सुबह जल्दी लॉगिन करें।</li><li>कैप्चा में बड़े-छोटे अक्षर ध्यान से देखें।</li><li>केवल <a href=\"/sso-rajasthan-gov-in.html\">आधिकारिक पता</a> खोलें।</li></ol>",
+ "faq": [
+  {
+   "q": "SSO ID लॉगिन पर Invalid Credentials क्यों दिखता है?",
+   "a": "आम तौर पर ID या पासवर्ड गलत होता है, या आप दूसरी SSO ID से लॉगिन कर रहे होते हैं। पासवर्ड रीसेट करके दोबारा कोशिश करें।"
+  },
+  {
+   "q": "क्या SSO लॉगिन के लिए पैसे लगते हैं?",
+   "a": "नहीं, लॉगिन और ID बनाना फ्री है।"
+  },
+  {
+   "q": "OTP नहीं आ रहा तो क्या करें?",
+   "a": "नेटवर्क जांचें, 2–3 मिनट बाद दोबारा मंगाएं। फिर भी न आए तो रजिस्टर्ड मोबाइल नंबर पुराना/बंद हो सकता है; जन आधार में नया नंबर अपडेट कराएं।"
+  }
+ ],
+ "cluster": "login",
+ "icon": "🛠️",
+ "primaryKeyword": "sso id login problem",
+ "crumb": "लॉगिन समस्या",
+ "related": [
+  "/p/sso-forget-id.html",
+  "/blog/sso-id-merge-deactivate-delete.html",
+  "/sso-id-helpdesk-number.html"
+ ],
+ "summary": "ज्यादातर समस्या गलत पासवर्ड/कैप्चा, OTP देरी, ब्राउज़र कैश या दो SSO ID की वजह से होती है। नीचे 8 कारण और समाधान एक-एक करके जांचें।"
+}

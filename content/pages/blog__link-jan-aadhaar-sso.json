@@ -1,0 +1,36 @@
+{
+ "url": "/blog/link-jan-aadhaar-sso.html",
+ "status": "published",
+ "title": "SSO ID में Jan Aadhaar कैसे लिंक करें? e-KYC गाइड 2026",
+ "description": "एसएसओ आईडी में जन आधार कार्ड लिंक करने और परिवार के सदस्यों का e-KYC अपडेट करने का आसान ऑनलाइन तरीका। जानिए स्टेप-बाय-स्टेप संपूर्ण प्रक्रिया।",
+ "keywords": [
+  "Jan Aadhaar SSO link",
+  "how to link jan aadhaar with sso id",
+  "sso profile update jan aadhaar",
+  "sso ekyc rajasthan",
+  "jan aadhaar number add in sso"
+ ],
+ "datePublished": "2026-01-18",
+ "dateModified": "2026-12-08",
+ "author": "RajSSO Team",
+ "ticker": "💳 राजस्थान सरकारी भर्ती फॉर्म भरने हेतु जन आधार ई-केवाईसी अनिवार्य है।",
+ "tickerBadge": "e-KYC अलर्ट",
+ "type": "article",
+ "h1": "SSO ID में Jan Aadhaar कैसे लिंक करें (Janaadhar SSO ID Link) – e-KYC गाइड 2026",
+ "body": "<p class=\"hero-subtitle\">\n          राजस्थान सरकार के नवीनतम नियमों के अनुसार, यदि आपकी एसएसओ आईडी में जन आधार कार्ड लिंक नहीं है, तो आप राज्य की छात्रवृत्ति, ई-मित्र सेवाओं और सरकारी भर्ती परीक्षाओं (Recruitment Portal OTR) का फॉर्म नहीं भर सकेंगे।\n        </p>\n\n        <p>\n          यदि आपने अपनी एसएसओ आईडी पहले Google (Gmail) से बनाई थी, तो आप नीचे दिए गए सरल चरणों से उसमें जन आधार कार्ड जोड़ सकते हैं:\n        </p>\n\n        <h2>एसएसओ प्रोफाइल में जन आधार लिंक करने की चरणबद्ध प्रक्रिया</h2>\n        <div class=\"timeline-steps\">\n          <div class=\"step-item\">\n            <div class=\"step-marker\">1</div>\n            <div class=\"step-body\">\n              <h3>एसएसओ पोर्टल में लॉगिन करें</h3>\n              <p><code>sso.rajasthan.gov.in</code> पर जाकर अपनी यूजरनेम और पासवर्ड से लॉगिन करें।</p>\n            </div>\n          </div>\n\n          <div class=\"step-item\">\n            <div class=\"step-marker\">2</div>\n            <div class=\"step-body\">\n              <h3>प्रोफाइल एडिट (Update Profile) पर जाएं</h3>\n              <p>ऊपरी दाएं कोने में अपनी प्रोफाइल आइकन पर क्लिक करें अथवा पेंसिल ✏️ (Edit Profile) आइकन पर क्लिक करें।</p>\n            </div>\n          </div>\n\n          <div class=\"step-item\">\n            <div class=\"step-marker\">3</div>\n            <div class=\"step-body\">\n              <h3>\"Jan Aadhaar ID / Enrolment ID\" बॉक्स खोजें</h3>\n              <p>प्रोफाइल विवरण में 'Jan Aadhaar ID' का फील्ड दिखाई देगा। उसके सामने दिए गए एडिट/लिंक बटन पर क्लिक करें।</p>\n            </div>\n          </div>\n\n          <div class=\"step-item\">\n            <div class=\"step-marker\">4</div>\n            <div class=\"step-body\">\n              <h3>10-अंकीय जन आधार संख्या दर्ज करें</h3>\n              <p>अपना जन आधार नंबर दर्ज करके <strong>\"Fetch Members\"</strong> पर क्लिक करें। परिवार के सदस्यों की सूची में से अपना नाम चुनें।</p>\n            </div>\n          </div>\n\n          <div class=\"step-item\">\n            <div class=\"step-marker\">5</div>\n            <div class=\"step-body\">\n              <h3>OTP दर्ज करें व प्रोफाइल अपडेट करें</h3>\n              <p>जन आधार से जुड़े रजिस्टर्ड मोबाइल नंबर पर आया 6-अंकीय ओटीपी दर्ज करें। इसके बाद नीचे दिए गए हरे रंग के <strong>\"Update\"</strong> बटन पर क्लिक करें।</p>\n            </div>\n          </div>\n        </div>\n\n        <div class=\"callout callout-info\">\n          <div>💡</div>\n          <div>\n            <strong>सफलता संदेश:</strong> प्रोफाइल अपडेट होते ही स्क्रीन पर \"Your Profile has been updated successfully\" का पॉपअप आ जाएगा। अब आपका जन आधार कार्ड एसएसओ आईडी से सफलतापूर्वक लिंक हो चुका है।\n          </div>\n        </div>\n\n        <h2>जन आधार लिंक करते समय आने वाली सामान्य समस्याएं व समाधान</h2>\n        <ul>\n          <li><strong>\"Jan Aadhaar Already Mapped\":</strong> इसका अर्थ है कि आपके जन आधार कार्ड से पहले ही कोई दूसरी एसएसओ आईडी बन चुकी है। ऐसे में 'Merge SSO ID' विकल्प का उपयोग करके दोनों खातों को एक करें।</li>\n          <li><strong>ओटीपी (OTP) न आना:</strong> यदि जन आधार में पुराना मोबाइल नंबर जुड़ा है, तो पहले ई-मित्र केंद्र पर जाकर जन आधार में चालू मोबाइल नंबर अपडेट कराएं।</li>\n          <li><strong>नाम या जन्मतिथि का मिसमैच:</strong> जन आधार पोर्टल पर जाकर परिवार के सदस्य का e-KYC (आधार के अनुसार) पूर्ण कराएं।</li>\n        </ul>\n\n        <div style=\"margin-top: 2rem; padding: 1.5rem; background: var(--bg-subtle); border-radius: var(--radius-md); text-align: center;\">\n          <h3>अपनी एसएसओ प्रोफाइल अभी अपडेट करें</h3>\n          <p style=\"font-size:0.9rem; color:var(--text-muted); margin-bottom: 1rem;\">सीधे राजस्थान सरकार के एसएसओ पोर्टल पर जाएं।</p>\n          <a href=\"https://sso.rajasthan.gov.in\" target=\"_blank\" rel=\"noopener\" class=\"btn btn-primary btn-lg\">\n            ⚡ SSO पोर्टल पर जाएं ↗\n          </a>\n        </div>",
+ "faq": [
+  {
+   "q": "जन आधार SSO से लिंक न हो तो क्या दिक्कत आती है?",
+   "a": "छात्रवृत्ति, भर्ती फॉर्म और कुछ सेवाओं में आवेदन अटक सकता है, या आरक्षण/छूट का लाभ नहीं मिल पाता।"
+  },
+  {
+   "q": "Google से बनी SSO ID में जन आधार जोड़ सकते हैं?",
+   "a": "हां, लॉगिन के बाद प्रोफाइल/e-KYC में जन आधार नंबर डालकर OTP से लिंक किया जा सकता है।"
+  }
+ ],
+ "cluster": "register",
+ "icon": "🪪",
+ "primaryKeyword": "janaadhar sso id link",
+ "crumb": "जन आधार लिंक",
+ "summary": "SSO में लॉगिन → प्रोफाइल/e-KYC → <strong>Jan Aadhaar</strong> विकल्प → जन आधार नंबर डालकर OTP सत्यापित करें। जन आधार लिंक न होने पर छात्रवृत्ति/भर्ती फॉर्म में दिक्कत आ सकती है।"
+}

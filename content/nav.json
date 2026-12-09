@@ -1,0 +1,55 @@
+{
+  "topbar": [
+    { "label": "नया अपडेट 2026", "href": "/2026/11/sso-id-new-update-2026.html" },
+    { "label": "SSO लॉगिन", "href": "/p/sso-login.html" },
+    { "label": "आधिकारिक वेबसाइट ↗", "href": "https://sso.rajasthan.gov.in", "external": true },
+    { "label": "हेल्पडेस्क", "href": "/sso-id-helpdesk-number.html" },
+    { "label": "संपर्क", "href": "/contact.html" }
+  ],
+  "header": [
+    { "label": "होम", "href": "/" },
+    { "label": "रजिस्ट्रेशन", "href": "/2026/02/sso-id-kaise-banaye-2026.html" },
+    { "label": "SSO लॉगिन", "href": "/p/sso-login.html" },
+    { "label": "पासवर्ड रीसेट", "href": "/p/sso-forget-id.html" },
+    { "label": "भर्ती & एडमिट कार्ड", "href": "/blog/sso-login-recruitment-portal.html" },
+    { "label": "OMR चेकर", "href": "/omr/" },
+    { "label": "हेल्पलाइन", "href": "/sso-id-helpdesk-number.html" }
+  ],
+  "quick": [
+    { "label": "SSO लॉगिन कैसे करें", "href": "/p/sso-login.html" },
+    { "label": "नई SSO ID कैसे बनाएं", "href": "/2026/02/sso-id-kaise-banaye-2026.html" },
+    { "label": "SSO ID / पासवर्ड भूल गए", "href": "/p/sso-forget-id.html" },
+    { "label": "SSO ID नया अपडेट 2026", "href": "/2026/11/sso-id-new-update-2026.html" },
+    { "label": "भर्ती पोर्टल & एडमिट कार्ड", "href": "/blog/sso-login-recruitment-portal.html" },
+    { "label": "जन आधार लिंक करें", "href": "/blog/link-jan-aadhaar-sso.html" },
+    { "label": "छात्रवृत्ति ऑनलाइन फॉर्म", "href": "/blog/rajasthan-scholarship-sso.html" },
+    { "label": "ई-मित्र SSO सेवाएं", "href": "/blog/emitra-sso-login-services.html" },
+    { "label": "SSO ID मर्ज / डिलीट", "href": "/blog/sso-id-merge-deactivate-delete.html" },
+    { "label": "SSO हेल्पलाइन नंबर", "href": "/sso-id-helpdesk-number.html" }
+  ],
+  "footer": [
+    { "title": "महत्वपूर्ण गाइड", "links": [
+      { "label": "SSO ID कैसे बनाएं", "href": "/2026/02/sso-id-kaise-banaye-2026.html" },
+      { "label": "SSO Login कैसे करें", "href": "/p/sso-login.html" },
+      { "label": "पासवर्ड रीसेट प्रक्रिया", "href": "/p/sso-forget-id.html" },
+      { "label": "sso.rajasthan.gov.in गाइड", "href": "/sso-rajasthan-gov-in.html" },
+      { "label": "भर्ती & एडमिट कार्ड", "href": "/blog/sso-login-recruitment-portal.html" },
+      { "label": "जन आधार e-KYC लिंकिंग", "href": "/blog/link-jan-aadhaar-sso.html" },
+      { "label": "दो SSO ID मर्ज करें", "href": "/blog/sso-id-merge-deactivate-delete.html" }
+    ] },
+    { "title": "सेवाएं & टूल्स", "links": [
+      { "label": "OMR Answer Key चेकर", "href": "/omr/" },
+      { "label": "ई-मित्र SSO लॉगिन", "href": "/blog/emitra-sso-login-services.html" },
+      { "label": "छात्रवृत्ति ऑनलाइन फॉर्म", "href": "/blog/rajasthan-scholarship-sso.html" },
+      { "label": "कर्मचारी SSO लॉगिन", "href": "/sso-id-employee-login.html" },
+      { "label": "JDA SSO लॉगिन", "href": "/jda-sso-login.html" },
+      { "label": "SSO हेल्पलाइन नंबर", "href": "/sso-id-helpdesk-number.html" }
+    ] },
+    { "title": "उपयोगी लिंक्स", "links": [
+      { "label": "हमारे बारे में", "href": "/about.html" },
+      { "label": "संपर्क करें", "href": "/contact.html" },
+      { "label": "गोपनीयता नीति", "href": "/privacy-policy.html" },
+      { "label": "अस्वीकरण", "href": "/disclaimer.html" }
+    ] }
+  ]
+}

@@ -3,10 +3,15 @@
   "baseUrl": "https://www.rajsso.in",
   "tagline": "राजस्थान एसएसओ आईडी पोर्टल 2026",
   "description": "राजस्थान SSO ID लॉगिन, रजिस्ट्रेशन, पासवर्ड रीसेट, भर्ती पोर्टल, एडमिट कार्ड और OMR चेकर की स्वतंत्र हिंदी गाइड।",
-  "alternateNames": ["RajSSO", "rajsso.in", "Raj SSO", "Rajasthan SSO Guide"],
+  "alternateNames": [
+    "RajSSO",
+    "rajsso.in",
+    "Raj SSO",
+    "Rajasthan SSO Guide"
+  ],
   "author": "RajSSO Team",
   "ga": "G-Z8DK9RJNWT",
-  "adsense": "ca-pub-7390404620376273",
+  "adsense": "ca-pub-8310623212168921",
   "adsenseEnabled": true,
   "officialUrl": "https://sso.rajasthan.gov.in",
   "officialLogin": "https://sso.rajasthan.gov.in/signin",
@@ -17,11 +22,16 @@
   "ogImage": "/assets/images/og-image.png",
   "logo": "/assets/images/logo.png",
   "themeColor": "#0f2942",
-  "verification": { "google": "", "bing": "" },
+  "verification": {
+    "google": "",
+    "bing": ""
+  },
   "social": [],
   "ticker": "SSO ID Login Rajasthan का आधिकारिक लिंक sso.rajasthan.gov.in • हेल्पलाइन: 0141-5123717 • ताज़ा गाइड नीचे देखें",
   "tickerBadge": "ताज़ा अपडेट 2026",
   "footerAbout": "राजस्थान के नागरिकों एवं प्रतियोगी परीक्षा अभ्यर्थियों के लिए एक स्वतंत्र शैक्षिक पोर्टल। यहाँ राजस्थान सिंगल साइन ऑन (SSO), ई-मित्र, जन आधार, भर्ती परीक्षाओं और OMR चेकिंग की सटीक व सरल जानकारी दी जाती है।",
   "disclaimerShort": "यह वेबसाइट केवल मार्गदर्शन हेतु बनी एक निजी शैक्षिक गाइड है। यह राजस्थान सरकार या DoIT&C का आधिकारिक पोर्टल नहीं है। आधिकारिक लेन-देन हेतु केवल sso.rajasthan.gov.in पर जाएं।",
-  "features": { "omr": true }
+  "features": {
+    "omr": true
+  }
 }

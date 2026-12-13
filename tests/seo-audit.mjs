@@ -8,7 +8,7 @@ const sm = fs.readFileSync(DIST + 'sitemap.xml', 'utf8'); const inMap = new Set(
 const titles = new Map(); const exists = (u) => fs.existsSync(DIST + (u.endsWith('/') ? u.slice(1) + 'index.html' : u.slice(1)));
 let checked = 0;
 for (const f of files) {
-  const u = urlOf(f); if (u.startsWith('/omr/app')) continue; const h = fs.readFileSync(f, 'utf8'); checked++;
+  const u = urlOf(f); const h = fs.readFileSync(f, 'utf8'); checked++;
   const noindex = /name="robots" content="noindex/.test(h);
   const canon = (h.match(/<link rel="canonical" href="([^"]+)"/) || [])[1];
   if (!noindex && canon !== BASE + u) bad(`${u}: canonical ${canon}`);

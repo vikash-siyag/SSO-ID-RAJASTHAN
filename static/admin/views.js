@@ -156,13 +156,94 @@ VIEWS.redirects = async (v) => {
   v.append(card('301 Redirects', el('p', { class: 'mut small' }, 'Purane/duplicate URLs ko naye par bhejein taaki ranking transfer ho. ?m=1 (purana Blogger), apex→www aur /omr → /omr/ automatic hain.'), el('div', { class: 'row' }, from, to, el('button', { class: 'btn g', on: { click: () => { if (!from.value.startsWith('/') || !to.value.startsWith('/')) return toast('Dono paths "/" se shuru hon', 'err'); R[from.value.trim()] = to.value.trim(); from.value = to.value = ''; d(); } } }, 'Add')), el('div', { class: 'tw', style: 'margin-top:10px' }, el('table', {}, el('thead', {}, el('tr', {}, ['From', 'To', ''].map((h) => el('th', {}, h)))), body)), el('button', { class: 'btn', style: 'margin-top:12px', on: { click: async () => { try { await publish([{ path: 'content/redirects.json', content: JSON.stringify(R, null, 2) + '\n' }], 'Update redirects'); S.redirects = R; dirty(); } catch (e) { toast(e.message, 'err'); } } } }, '🚀 Save & Publish')));
 };
 
-// ================================================================ OMR
+// ================================================================ OMR (dashboard + quick setup wizard)
+const needApi = (v, what) => { v.append(card('API login chahiye', el('p', {}, what + ' ke liye pehle API login karein (upar “API: login”).'), el('button', { class: 'btn', on: { click: apiModal } }, 'Login'))); };
+const aj = (path, opts = {}) => api('/api/admin/omr' + path, { ...opts, body: opts.json ? JSON.stringify(opts.json) : opts.body });
+const dl = async (path, name) => { const r = await fetch('/api/admin/omr' + path, { headers: { Authorization: 'Bearer ' + S.apiTok } }); if (!r.ok) return toast('Export failed', 'err'); const u = URL.createObjectURL(await r.blob()); const a = el('a', { href: u, download: name }); document.body.append(a); a.click(); a.remove(); };
 VIEWS.omr = async (v) => {
-  const health = el('span', { class: 'pill' }, 'checking…'); const pub = el('span', { class: 'pill' }, '…');
-  fetch('/api/health').then((r) => r.json()).then((d) => { health.className = 'pill ok'; health.textContent = 'API online'; }).catch(() => { health.className = 'pill bad'; health.textContent = 'API offline'; });
-  fetch('/api/omr/public').then((r) => r.json()).then((d) => { pub.className = 'pill ' + (d.ok ? 'ok' : 'warn'); pub.textContent = d.ok ? (d.exams?.length || 0) + ' exam(s) public' : 'not ready'; }).catch(() => { pub.className = 'pill bad'; pub.textContent = 'error'; });
-  v.append(card('🧾 OMR Answer Matching & Result Prediction', el('div', { class: 'row' }, health, pub, S.apiTok ? pill('admin logged in', 'ok') : pill('login needed', 'warn')), el('p', {}, 'Pura OMR system (exams, shifts, answer keys, import/export, live ranking, portal verification, audit logs) alag admin page me hai. Same API login use hota hai.'), el('div', { class: 'row' }, S.apiTok ? el('a', { class: 'btn', href: '/admin/omr.html' }, 'Open OMR admin →') : el('button', { class: 'btn', on: { click: apiModal } }, 'API login'), el('a', { class: 'btn g', href: '/omr/', target: '_blank' }, 'Public landing page ↗'), el('a', { class: 'btn g', href: '/omr/app.html', target: '_blank' }, 'Student tool ↗'))),
-    card('Pehli baar setup', el('ol', {}, el('li', {}, 'Database: DEPLOY.md ke steps se D1 + migrations chalayein.'), el('li', {}, 'Secrets: OMR_HASH_SECRET aur ADMIN_SETUP_KEY set karein.'), el('li', {}, 'Upar “API login” → “Pehli baar? Admin account banayein”.'), el('li', {}, 'OMR admin me exam banayein → series/answer-key import → status “open”.'), el('li', {}, 'Exam public karne par /omr/ page par chip ke roop me dikhega (SEO + traffic).'))));
+  const health = el('span', { class: 'pill' }, 'checking…');
+  fetch('/api/health').then((r) => r.json()).then(() => { health.className = 'pill ok'; health.textContent = 'API online'; }).catch(() => { health.className = 'pill bad'; health.textContent = 'API offline'; });
+  v.append(card(null, el('div', { class: 'row' }, el('b', {}, '🧾 OMR Result System'), health, el('div', { class: 'sp' }), el('button', { class: 'btn', on: { click: () => go('omrsetup') } }, '🧙 Quick Setup (naya exam)'), el('a', { class: 'btn g', href: '/admin/omr.html' }, 'Advanced admin →'), el('a', { class: 'btn g', href: '/omr/', target: '_blank', rel: 'noopener' }, 'Student page ↗'))));
+  if (!S.apiTok) return needApi(v, 'OMR dashboard');
+  const d = await aj('/exams'); if (!d.ok) { v.append(card('Error', el('p', { class: 'err' }, d.error || 'Failed to load'))); return; }
+  if (!d.exams.length) { v.append(card('Abhi koi exam nahi', el('p', { class: 'mut' }, 'Quick Setup se 3 minute me RAS / CET exam ban jata hai.'), el('button', { class: 'btn', on: { click: () => go('omrsetup') } }, '🧙 Quick Setup'))); return; }
+  const tot = d.exams.reduce((n, e) => n + (e.submissions || 0), 0);
+  v.append(el('div', { class: 'grid g4' }, stat(d.exams.length, 'Exams'), stat(d.exams.filter((e) => e.status === 'open').length, 'Open'), stat(tot, 'Total OMR submissions'), stat(d.exams.reduce((n, e) => n + (e.pending_verifications || 0), 0), 'Pending verifications')));
+  for (const e of d.exams) {
+    const link = (e.name.toLowerCase().includes('ras') ? '/omr/ras/' : e.name.toLowerCase().includes('cet') ? '/omr/cet/' : '/omr/?exam=' + e.id);
+    const stSel = el('select', { style: 'width:auto' }, ['draft', 'open', 'closed', 'archived'].map((x) => el('option', { value: x, selected: e.status === x }, x)));
+    stSel.onchange = async () => { const r = await aj(`/exams/${e.id}/status`, { method: 'PUT', json: { status: stSel.value } }); if (r.ok) toast('Status: ' + stSel.value, 'ok'); else { toast((r.error || 'Failed') + (r.errors ? ' — ' + r.errors.slice(0, 3).join('; ') : ''), 'err'); stSel.value = e.status; } };
+    const home = el('input', { type: 'checkbox' }); aj('/exams/' + e.id).then((x) => { if (x.ok) home.checked = !!x.settings?.show_on_home; });
+    home.onchange = async () => { const r = await aj('/exams/' + e.id, { method: 'PUT', json: { settings: { show_on_home: home.checked } } }); toast(r.ok ? (home.checked ? 'Home par dikhega' : 'Home se hata diya') : r.error, r.ok ? 'ok' : 'err'); };
+    v.append(card(null, el('div', { class: 'row' }, el('div', { class: 'grow' }, el('b', {}, e.name), el('div', { class: 'mut small' }, `${e.exam_date || ''} • ${e.total_questions} Q • +${e.correct_marks} / −${e.negative_expr || e.negative_num + '/' + e.negative_den} • ${e.shifts} shifts, ${e.series} sets`)), pill(e.status, e.status === 'open' ? 'ok' : 'warn'), pill((e.submissions || 0) + ' submissions', 'blue'), (e.pending_verifications ? pill(e.pending_verifications + ' pending verify', 'bad') : null)),
+      el('div', { class: 'row', style: 'margin-top:10px' }, el('label', { style: 'margin:0;display:flex;gap:6px;align-items:center' }, 'Status', stSel), el('label', { style: 'margin:0;display:flex;gap:6px;align-items:center;font-weight:500' }, home, 'Home/landing par dikhao'),
+        el('button', { class: 'btn g s', on: { click: async () => { if (!confirm('Sabhi submissions ko current answer key se dobara score karein?')) return; const r = await aj(`/exams/${e.id}/rescore`, { method: 'POST', json: {} }); toast(r.ok ? 'Rescored ✓' : r.error, r.ok ? 'ok' : 'err'); } } }, '♻ Rescore'),
+        el('button', { class: 'btn g s', on: { click: () => dl(`/submissions/export?exam_id=${e.id}`, `omr-${e.id}-submissions.csv`) } }, '⬇ Export CSV'),
+        el('a', { class: 'btn g s', href: link, target: '_blank', rel: 'noopener' }, 'Student page ↗'), el('a', { class: 'btn g s', href: '/admin/omr.html' }, 'Manage / answer key →'))));
+  }
+};
+
+const PRESETS = { RAS: { name: 'RAS Pre 2026', total: 150, e: false }, CET: { name: 'CET 2026 Senior Secondary', total: 150, e: true }, Custom: { name: '', total: 100, e: false } };
+function parseKey(text, total) {
+  const t = String(text || '').trim(); if (!t) return { arr: [], n: 0, bad: [] };
+  const pairs = [...t.matchAll(/(\d{1,3})\s*[-.:)=]?\s*([A-Ea-e])(?![A-Za-z])/g)];
+  let arr;
+  if (/\d/.test(t) && pairs.length >= Math.max(5, Math.floor(total * 0.5))) { arr = new Array(total).fill(''); pairs.forEach((m) => { const q = +m[1]; if (q >= 1 && q <= total) arr[q - 1] = m[2].toUpperCase(); }); }
+  else arr = [...t.toUpperCase().replace(/[^A-E]/g, '')];
+  return { arr, n: arr.filter(Boolean).length, bad: arr.map((x, i) => (x === 'E' ? i + 1 : 0)).filter(Boolean) };
+}
+function parseSubjects(text, total) {
+  const out = new Array(total).fill('General'); for (const part of String(text || '').split(/[,\n;]+/)) { const m = part.match(/^\s*(.+?)\s*[:=]\s*(\d+)\s*[-–]\s*(\d+)\s*$/); if (!m) continue; for (let q = +m[2]; q <= Math.min(+m[3], total); q++) out[q - 1] = m[1].trim(); } return out;
+}
+VIEWS.omrsetup = async (v) => {
+  if (!S.apiTok) return needApi(v, 'Quick Setup');
+  const st = { preset: 'CET', shifts: [{ name: 'Shift 1 - Morning', date: '', sets: 'A,B,C,D', syms: '' }] };
+  const F = {}; const box = el('div');
+  const inp = (k, label, val, o = {}) => { const i = el('input', { type: o.type || 'text', value: val, placeholder: o.ph || '' }); F[k] = i; return el('div', { class: o.cls || 'grow' }, el('label', {}, label), i); };
+  const presetBar = el('div', { class: 'tabs' }, Object.keys(PRESETS).map((k) => el('button', { class: k === st.preset ? 'on' : '', on: { click: (ev) => { st.preset = k; const p = PRESETS[k]; F.name.value = p.name; F.total.value = p.total; F.e.checked = p.e; presetBar.querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.textContent === k)); } } }, k)));
+  const e0 = PRESETS.CET; const eBox = el('input', { type: 'checkbox', checked: e0.e }); F.e = eBox;
+  const examCard = card('1️⃣ Exam details', presetBar, el('p', { class: 'mut small' }, 'Preset sirf naam/sawal bharta hai — marks aur negative apni official notice se jaanch lein.'),
+    el('div', { class: 'row' }, inp('name', 'Exam name', e0.name), inp('date', 'Exam date', '', { type: 'date', cls: '' })),
+    el('div', { class: 'row' }, inp('total', 'Total questions', e0.total, { type: 'text', cls: '' }), inp('correct', 'Marks per correct', '1', { cls: '' }), inp('neg', 'Negative (e.g. 1/3 ya 0.25)', '1/3', { cls: '' }), inp('max', 'Max marks', '', { ph: 'auto = total × marks', cls: '' })),
+    el('div', { class: 'row' }, inp('qual', 'Qualifying %', '40', { cls: '' }), inp('subs', 'Student saves (edits)', '3', { cls: '' }), el('div', {}, el('label', {}, 'Result visibility'), (() => { const s = el('select', {}, [['full', 'Full (answers + analysis)'], ['summary', 'Summary only'], ['hidden', 'Hidden']].map(([a, b]) => el('option', { value: a }, b))); F.vis = s; return s; })()), el('div', {}, el('label', {}, 'Verification'), (() => { const s = el('select', {}, [['auto', 'Auto (App No + DOB, no check)'], ['manual', 'Manual (admin approves)']].map(([a, b]) => el('option', { value: a }, b))); F.ver = s; return s; })())),
+    el('label', { style: 'display:flex;gap:8px;align-items:center;font-weight:500' }, eBox, 'OMR me option E (koi uttar nahi) hai'),
+    el('div', { class: 'warn small mut', style: 'margin-top:8px' }, '⚠ “Auto” me koi bhi Application No. + DOB se entry ho sakti hai (official check nahi). Official portal captcha-verification “Advanced admin → Verification” me lagti hai.'));
+  const shiftBox = el('div');
+  const drawShifts = () => { shiftBox.innerHTML = ''; st.shifts.forEach((s, i) => { const n = el('input', { type: 'text', value: s.name, placeholder: 'Shift name' }), d = el('input', { type: 'date', value: s.date }), c = el('input', { type: 'text', value: s.sets, placeholder: 'Sets: A,B,C,D' }), y = el('input', { type: 'text', value: s.syms, placeholder: 'Symbols (optional): ⭐,▲,●,■' }); n.oninput = () => (s.name = n.value); d.oninput = () => (s.date = d.value); c.oninput = () => { s.sets = c.value; drawKeys(); }; y.oninput = () => (s.syms = y.value);
+    shiftBox.append(el('div', { class: 'faqrow' }, el('div', { class: 'row' }, el('div', { class: 'grow' }, n), el('div', {}, d)), el('div', { class: 'row', style: 'margin-top:6px' }, el('div', { class: 'grow' }, c), el('div', { class: 'grow' }, y), el('button', { class: 'btn g s', on: { click: () => { st.shifts.splice(i + 1, 0, { ...s, name: s.name.replace(/(\d+)/, (m) => +m + 1) }); drawShifts(); drawKeys(); } } }, 'Duplicate'), st.shifts.length > 1 ? el('button', { class: 'btn r s', on: { click: () => { st.shifts.splice(i, 1); drawShifts(); drawKeys(); } } }, '✕') : null))); }); };
+  const shiftCard = card('2️⃣ Shifts & paper sets', el('p', { class: 'mut small' }, 'Har shift ke sets comma se likhein (A,B,C,D). Symbol/सिंबल ho to wahi order me likhein — student set pehchanne me aasani hoti hai.'), shiftBox, el('button', { class: 'btn g s', on: { click: () => { st.shifts.push({ name: 'Shift ' + (st.shifts.length + 1), date: '', sets: 'A,B,C,D', syms: '' }); drawShifts(); drawKeys(); } } }, '+ Add shift'));
+  const keyBox = el('div'); const KEYS = {}; let subj;
+  const setList = () => st.shifts.flatMap((s, si) => s.sets.split(/[,\s]+/).filter(Boolean).map((c, ci) => ({ si, shift: s, code: c.toUpperCase(), sym: (s.syms.split(/[,\s]+/).filter(Boolean)[ci]) || '', id: si + '|' + c.toUpperCase() })));
+  const drawKeys = () => { const total = +F.total.value || 0; keyBox.innerHTML = ''; setList().forEach((x) => { const t = el('textarea', { rows: 2, class: 'mono', placeholder: 'ABCD…  ya  1-A 2-C 3-B …' }); t.value = KEYS[x.id] || ''; const cnt = el('span', { class: 'pill' }); const u = () => { KEYS[x.id] = t.value; const k = parseKey(t.value, total); cnt.textContent = `${k.n}/${total}`; cnt.className = 'pill ' + (k.n === total && !k.bad.length ? 'ok' : k.n ? 'warn' : ''); }; t.oninput = u; u(); keyBox.append(el('div', { class: 'faqrow' }, el('div', { class: 'row' }, el('b', {}, `${x.shift.name} • Set ${x.code} ${x.sym}`), cnt), t)); }); };
+  subj = el('textarea', { rows: 2, placeholder: 'Rajasthan GK:1-30, Indian History:31-60, Polity:61-90 …  (optional)' });
+  const keyCard = card('3️⃣ Answer keys', el('p', { class: 'mut small' }, 'Har set ki official answer key paste karein (sirf A/B/C/D — sab letters ek line me, ya “1-A 2-C …”). Abhi baaki ho to khali chhod dein; exam draft rahega.'), keyBox, el('label', {}, 'Subjects (optional) — subject-wise analysis ke liye'), subj);
+  const log = el('div'); const publishChk = el('input', { type: 'checkbox', checked: true }), homeChk = el('input', { type: 'checkbox', checked: true });
+  const run = async (btn) => {
+    const total = +F.total.value; if (!F.name.value.trim() || !(total > 0)) return toast('Exam name aur total questions bharein', 'err');
+    const sets = setList(); if (!sets.length) return toast('Kam se kam ek set chahiye', 'err');
+    const correct = Number(F.correct.value) || 1, max = Number(F.max.value) || Math.round(total * correct * 10000) / 10000;
+    btn.disabled = true; log.innerHTML = ''; const say = (t, ok = true) => log.append(el('div', { class: ok ? 'okk' : 'err', style: 'padding:2px 0' }, (ok ? '✓ ' : '✗ ') + t));
+    try {
+      const ex = await aj('/exams', { method: 'POST', json: { name: F.name.value.trim(), exam_date: F.date.value || null, total_questions: total, max_marks: max, correct_marks: correct, negative: F.neg.value.trim() || '0', unattempted_marks: 0, has_option_e: F.e.checked, e_marks: 0, qualify_percent: Number(F.qual.value) || 0, verification_mode: F.ver.value, max_submissions: Number(F.subs.value) || 1, result_visibility: F.vis.value } });
+      if (!ex.ok) throw new Error(ex.error || 'Exam create failed'); say('Exam bana: #' + ex.id);
+      const subjOf = parseSubjects(subj.value, total); const shiftIds = {}; let complete = true;
+      for (const x of sets) {
+        if (!(x.si in shiftIds)) { const sh = await aj(`/exams/${ex.id}/shifts`, { method: 'POST', json: { name: x.shift.name || 'Shift ' + (x.si + 1), shift_date: x.shift.date || null } }); if (!sh.ok) throw new Error('Shift: ' + sh.error); shiftIds[x.si] = sh.id; }
+        const se = await aj(`/shifts/${shiftIds[x.si]}/series`, { method: 'POST', json: { code: x.code, symbol: x.sym || undefined } }); if (!se.ok) throw new Error(`Set ${x.code}: ${se.error}`);
+        const k = parseKey(KEYS[x.id], total);
+        if (k.n !== total || k.bad.length) { complete = false; say(`${x.shift.name} • ${x.code}: set bana (key ${k.n ? k.n + '/' + total + ' — adhuri' : 'baaki'})`); continue; }
+        let csv = 'qno,seq,series_code,question,option_a,option_b,option_c,option_d,option_e,correct,subject,topic\n'; k.arr.forEach((l, i) => { csv += `${i + 1},${i + 1},${x.code},,,,,,,${l},"${subjOf[i].replace(/"/g, '')}",\n`; });
+        const im = await aj(`/series/${se.id}/import`, { method: 'POST', json: { format: 'csv', data: csv, commit: true } }); if (!im.ok) throw new Error(`Key ${x.code}: ${im.error} ${(im.errors || []).slice(0, 3).join('; ')}`); say(`${x.shift.name} • ${x.code}: key import ✓`);
+      }
+      await aj('/exams/' + ex.id, { method: 'PUT', json: { settings: { show_on_home: homeChk.checked, home_title: F.name.value.trim() } } });
+      if (publishChk.checked && complete) { const p = await aj(`/exams/${ex.id}/status`, { method: 'PUT', json: { status: 'open' } }); if (!p.ok) say('Publish nahi hua: ' + (p.errors ? p.errors.slice(0, 3).join('; ') : p.error), false); else say('Exam OPEN ho gaya — students ab OMR check kar sakte hain 🎉'); }
+      else if (publishChk.checked) say('Keys adhuri hain, isliye exam DRAFT me hai. Keys poori karke Dashboard se Open karein.', false);
+      log.append(el('div', { class: 'row', style: 'margin-top:10px' }, el('button', { class: 'btn', on: { click: () => go('omr') } }, 'Dashboard →'), el('a', { class: 'btn g', href: '/omr/', target: '_blank', rel: 'noopener' }, 'Student page ↗')));
+    } catch (e) { say(e.message, false); btn.disabled = false; }
+  };
+  const goBtn = el('button', { class: 'btn', on: { click: () => run(goBtn) } }, '🚀 Exam banayein');
+  v.append(examCard, shiftCard, keyCard, card('4️⃣ Publish', el('label', { style: 'display:flex;gap:8px;align-items:center;font-weight:500' }, publishChk, 'Keys poori hone par turant OPEN karein'), el('label', { style: 'display:flex;gap:8px;align-items:center;font-weight:500' }, homeChk, 'Home/landing page par dikhayein'), el('div', { style: 'margin-top:12px' }, goBtn), log));
+  F.total.addEventListener('input', drawKeys); drawShifts(); drawKeys();
 };
 
 // ================================================================ MESSAGES

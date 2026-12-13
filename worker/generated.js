@@ -2,6 +2,7 @@
 export const REDIRECTS = {
  "/index.html": "/",
  "/blog/how-to-create-sso-id.html": "/2026/02/sso-id-kaise-banaye-2026.html",
- "/blog/forgot-sso-id-password-reset.html": "/p/sso-forget-id.html"
+ "/blog/forgot-sso-id-password-reset.html": "/p/sso-forget-id.html",
+ "/omr/app.html": "/omr/"
 };
 export const SITE_URL = "https://www.rajsso.in";

@@ -84,7 +84,7 @@ export async function studentRoutes(c) {
   if (r && m === "POST") {
     const e = await c.getExam(num(r[1])); if (!e || e.status !== "open") return bad("This exam is not open", 409);
     const st = await getSt(e.id); if (modeOf(e, st) !== "portal" || !st.portal_captcha_url) return bad("No captcha is needed for this exam", 400);
-    if (await c.limited("omr:cap:" + c.ip, 40, 900000)) return bad("Too many captcha requests. Try again later.", 429);
+    if (await c.limited("omr:cap:" + c.ip, 400, 900000)) return bad("Too many captcha requests. Try again later.", 429);
     const res = await portalCaptcha(DB, e.id, st); if (res.error) return bad(res.error, res.status);
     return ok({ captcha_id: res.captcha_id, image: res.image });
   }
@@ -94,7 +94,7 @@ export async function studentRoutes(c) {
   if (r && m === "POST") {
     const e = await c.getExam(num(r[1])); if (!e || !["open", "closed"].includes(e.status)) return bad("This exam is not available", 404);
     if (!env.OMR_HASH_SECRET || String(env.OMR_HASH_SECRET).length < 16) return bad("Verification is not configured yet (server secret OMR_HASH_SECRET missing). Please contact the admin.", 503);
-    if (await c.limited("omr:vi:" + c.ip, 40, 900000)) return bad("Too many attempts. Try again later.", 429);
+    if (await c.limited("omr:vi:" + c.ip, 400, 900000)) return bad("Too many attempts. Try again later.", 429);
     const b = await c.body(); if (!b) return bad("Invalid request");
     const app = cleanId(b.application_no, 4, 30), roll = b.roll_no ? cleanId(b.roll_no, 3, 30) : null, name = String(b.name || "").trim().replace(/\s+/g, " ");
     if (!app) return bad("Enter a valid application number (letters/digits, 4-30 characters)");

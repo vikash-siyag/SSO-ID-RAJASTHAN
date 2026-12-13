@@ -66,7 +66,7 @@ async function publish(files, message) {
 }
 
 // ---------------------------------------------------------------- shell / router
-const NAV = [['dashboard', '📊', 'Dashboard'], ['pages', '📄', 'Pages & Posts'], ['new', '➕', 'New Page'], ['home', '🏠', 'Homepage'], ['sec', 'SEO'], ['keywords', '🎯', 'Keywords & Rankings'], ['links', '🔗', 'Internal Links'], ['redirects', '↪️', 'Redirects'], ['sec', 'Tools'], ['omr', '🧾', 'OMR System'], ['messages', '✉️', 'Messages'], ['media', '🖼️', 'Media'], ['sec', 'Site'], ['settings', '⚙️', 'Settings & Menus'], ['deploy', '🚀', 'Deploy & Health']];
+const NAV = [['dashboard', '📊', 'Dashboard'], ['pages', '📄', 'Pages & Posts'], ['new', '➕', 'New Page'], ['home', '🏠', 'Homepage'], ['sec', 'SEO'], ['keywords', '🎯', 'Keywords & Rankings'], ['links', '🔗', 'Internal Links'], ['redirects', '↪️', 'Redirects'], ['sec', 'Tools'], ['omr', '🧾', 'OMR Dashboard'], ['omrsetup', '🧙', 'OMR Quick Setup'], ['messages', '✉️', 'Messages'], ['media', '🖼️', 'Media'], ['sec', 'Site'], ['settings', '⚙️', 'Settings & Menus'], ['deploy', '🚀', 'Deploy & Health']];
 function renderNav() {
   const n = $('#nav'); n.innerHTML = '';
   for (const [id, ic, label] of NAV) {
@@ -77,7 +77,7 @@ function renderNav() {
   }
 }
 function go(route, arg = null) { S.route = route; S.arg = arg; $('#side').classList.remove('open'); history.replaceState(null, '', '#' + route + (arg ? '/' + encodeURIComponent(arg) : '')); draw(); }
-const TITLES = { dashboard: 'Dashboard', pages: 'Pages & Posts', new: 'New Page', edit: 'Edit Page', home: 'Homepage', keywords: 'Keywords & Rankings', links: 'Internal Links', redirects: 'Redirects', omr: 'OMR System', messages: 'Messages', media: 'Media', settings: 'Settings & Menus', deploy: 'Deploy & Health' };
+const TITLES = { dashboard: 'Dashboard', pages: 'Pages & Posts', new: 'New Page', edit: 'Edit Page', home: 'Homepage', keywords: 'Keywords & Rankings', links: 'Internal Links', redirects: 'Redirects', omr: 'OMR Dashboard', omrsetup: 'OMR Quick Setup', messages: 'Messages', media: 'Media', settings: 'Settings & Menus', deploy: 'Deploy & Health' };
 function chips() {
   const g = $('#chipGh'), a = $('#chipApi');
   g.className = 'chip ' + (S.gh.token ? 'ok' : 'no'); g.textContent = 'GitHub: ' + (S.gh.token ? S.gh.repo : 'not connected'); g.onclick = connectModal;

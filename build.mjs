@@ -30,7 +30,7 @@ const live = pages.filter((p) => p.status !== 'draft');
 
 const cssHash = hash32(fs.readFileSync(path.join(DIST, 'assets/css/style.css'), 'utf8'));
 const jsHash = hash32(fs.readFileSync(path.join(DIST, 'assets/js/main.js'), 'utf8'));
-const ctx = { site, nav, pages: live, redirects, linkRules, assets: { css: `/assets/css/style.css?v=${cssHash}`, js: `/assets/js/main.js?v=${jsHash}` }, staticPaths: new Set(walk(DIST)) };
+const ctx = { site, nav, pages: live, redirects, linkRules, assets: { css: `/assets/css/style.css?v=${cssHash}`, js: `/assets/js/main.js?v=${jsHash}`, ver: Object.fromEntries(['/assets/omr.css', '/assets/omr.js', '/assets/omr-export.js'].filter((f) => fs.existsSync(path.join(DIST, f))).map((f) => [f, hash32(fs.readFileSync(path.join(DIST, f), 'utf8'))])) }, staticPaths: new Set(walk(DIST)) };
 
 fs.writeFileSync(path.join(DIST, 'admin', 'content-seed', 'pages', '_index.json'), JSON.stringify(pages.map((p) => p.id + '.json')));
 
@@ -49,7 +49,7 @@ fs.writeFileSync(path.join(DIST, '404.html'), rendered['/404.html'] ?? '');
 const indexable = live.filter((p) => !p.noindex && p.type !== 'error');
 const prio = (p) => (p.url === '/' ? '1.0' : p.hub ? '0.9' : ['article', 'guide', 'tool'].includes(p.type) ? '0.8' : '0.4');
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${indexable.map((p) => `  <url><loc>${abs(site, p.url)}</loc><lastmod>${isoDate(p.dateModified || p.datePublished)}</lastmod><changefreq>${p.url === '/' ? 'daily' : 'weekly'}</changefreq><priority>${prio(p)}</priority></url>`).join('\n')}\n</urlset>\n`);
-fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /api/\nDisallow: /omr/app.html\n\nSitemap: ${abs(site, '/sitemap.xml')}\n`);
+fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /api/\n\nSitemap: ${abs(site, '/sitemap.xml')}\n`);
 
 // 5. graph + audit
 const graph = linkGraph(Object.fromEntries(Object.entries(rendered).filter(([u]) => !live.find((p) => p.url === u)?.noindex)));

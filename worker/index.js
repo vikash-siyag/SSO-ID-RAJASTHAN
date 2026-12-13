@@ -124,7 +124,7 @@ async function site(request, env, url) {
   const h = new Headers(res.headers);
   for (const [k, v] of Object.entries(SEC)) h.set(k, v);
   const ct = h.get('Content-Type') || '';
-  const priv = p.startsWith('/admin') || p === '/omr/app.html';
+  const priv = p.startsWith('/admin');
   if (priv) { h.set('Cache-Control', 'no-store'); h.set('X-Robots-Tag', 'noindex, nofollow'); }
   else if (url.searchParams.has('v') && /\.(css|js)$/.test(p)) h.set('Cache-Control', 'public, max-age=31536000, immutable');
   else if (ct.includes('text/html')) h.set('Cache-Control', status === 404 ? 'no-store' : 'public, max-age=300, s-maxage=600');

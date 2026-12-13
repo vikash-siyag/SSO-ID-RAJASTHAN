@@ -51,15 +51,6 @@
   }
   if (cb && inp && out) { cb.addEventListener('click', check); inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') check(); }); }
 
-  // OMR landing: list exams the admin chose to show (no login needed)
-  var ex = $('#omrExams');
-  if (ex && window.fetch) {
-    fetch('/api/omr/public', { headers: { Accept: 'application/json' } }).then(function (r) { return r.json(); }).then(function (d) {
-      if (!d || !d.ok || !d.exams || !d.exams.length) { ex.innerHTML = ''; return; }
-      ex.innerHTML = d.exams.map(function (e) { return '<a class="omr-exam-chip" href="/omr/app.html?exam=' + encodeURIComponent(e.id) + '">' + esc(e.title || e.name) + '</a>'; }).join('');
-    }).catch(function () { ex.innerHTML = ''; });
-  }
-
   // Contact form -> real backend (/api/contact). Messages appear in Admin > Messages.
   window.handleContactSubmit = function (e) {
     e.preventDefault();

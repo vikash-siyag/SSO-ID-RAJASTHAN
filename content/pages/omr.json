@@ -1,53 +1,66 @@
 {
- "url": "/omr/",
+ "status": "published",
  "type": "tool",
  "cluster": "omr",
- "hub": true,
+ "author": "RajSSO Team",
+ "datePublished": "2026-12-08",
+ "dateModified": "2026-12-08",
+ "ticker": "OMR चेकर: उत्तर मिलाएं, अंक और रैंक देखें • लॉगिन अलग से नहीं",
+ "tickerBadge": "OMR चेकर",
+ "cta": false,
+ "sidebar": false,
+ "extraCss": [
+  "/assets/omr.css"
+ ],
+ "extraJs": [
+  "/assets/omr-export.js",
+  "/assets/omr.js"
+ ],
  "icon": "🧾",
- "primaryKeyword": "rajasthan omr answer key check",
+ "summary": "",
+ "url": "/omr/",
+ "hub": true,
+ "primaryKeyword": "omr answer key check",
  "crumb": "OMR चेकर",
  "badge": "नया टूल",
- "title": "Rajasthan OMR Answer Key Check 2026: स्कोर व रैंक चेकर",
- "h1": "OMR Answer Key चेकर – अपना स्कोर, रैंक और रिजल्ट अनुमान (राजस्थान भर्ती परीक्षाएं)",
- "description": "राजस्थान भर्ती परीक्षा के OMR/उत्तर मिलाकर अनुमानित स्कोर, सब्जेक्ट-वाइज़ विश्लेषण और रैंक तुरंत देखें। सेट अपने-आप पहचाना जाता है। लॉगिन की जरूरत नहीं।",
+ "title": "OMR Answer Key Check 2026: RAS, CET Marks, Rank & Result",
+ "h1": "OMR Answer Key चेकर – अपने उत्तर मिलाएं, अंक और रैंक देखें",
+ "description": "राजस्थान भर्ती परीक्षाओं (RAS Pre, CET) के अपने उत्तर OMR से मिलाएं। अनुमानित अंक, निगेटिव मार्किंग, सब्जेक्ट-वाइज़ विश्लेषण और लाइव रैंक — मोबाइल पर आसान।",
  "keywords": [
   "omr answer key check",
-  "rssb omr sheet check",
+  "omr check",
+  "ras pre omr check",
+  "cet omr check",
   "rajasthan exam answer key matching",
-  "result prediction rajasthan",
-  "omr score calculator"
+  "result prediction rajasthan"
  ],
- "ticker": "OMR चेकर: उत्तर मिलाएं, अनुमानित स्कोर और रैंक देखें • लॉगिन की जरूरत नहीं",
- "tickerBadge": "नया टूल",
- "cta": false,
- "sidebar": true,
- "summary": "अपनी परीक्षा चुनें → आवेदन संख्या व जन्मतिथि से सत्यापन → उत्तर भरें → <strong>अनुमानित स्कोर, सब्जेक्ट-वाइज़ विश्लेषण और रैंक</strong> देखें। परिणाम अनुमानित है, आधिकारिक रिजल्ट नहीं।",
- "body": "<div class=\"omr-launch\"><div id=\"omrExams\" class=\"omr-exams\" aria-live=\"polite\"><p>चालू परीक्षाओं की सूची लोड हो रही है…</p></div><a class=\"btn btn-primary btn-lg\" href=\"/omr/app.html\">OMR चेकर शुरू करें →</a><p class=\"omr-launch-note\">अभी कोई परीक्षा सूचीबद्ध नहीं दिखे तो भी टूल खोलकर देख सकते हैं — परीक्षा जुड़ते ही यहां दिखेगी।</p></div>\n<h2>यह OMR चेकर क्या करता है?</h2>\n<p>परीक्षा के बाद अभ्यर्थी अपने उत्तर आधिकारिक/जारी उत्तर कुंजी से मिलाकर यह जानना चाहते हैं कि उनके अंक कितने बने और रैंक कहां है। यह टूल वही काम सरल तरीके से करता है — मोबाइल पर भी आसानी से।</p>\n<ul><li><strong>सेट की स्वतः पहचान:</strong> आपके उत्तरों से पेपर सीरीज/सेट अपने-आप मैच होता है; गलत लगे तो खुद सेट बदल सकते हैं।</li><li><strong>सही मार्किंग नियम:</strong> प्रत्येक सही उत्तर के अंक, निगेटिव मार्किंग (जैसे 1/3), अनुत्तरित प्रश्न — हर परीक्षा के नियम के अनुसार।</li><li><strong>सब्जेक्ट-वाइज़ विश्लेषण:</strong> किस विषय में कितने सही-गलत, ताकि कमजोर हिस्से पता चलें।</li><li><strong>रैंक व नॉर्मलाइजेशन:</strong> शिफ्ट/श्रेणी के अनुसार लाइव रैंक और (जहां लागू हो) नॉर्मलाइज्ड स्कोर।</li><li><strong>PDF/JPG डाउनलोड:</strong> अपना परिणाम विश्लेषण सेव और शेयर करें।</li></ul>\n<h2>कैसे इस्तेमाल करें?</h2>\n<div class=\"timeline-steps\"><div class=\"step-item\"><div class=\"step-marker\">1</div><div class=\"step-body\"><h3>परीक्षा चुनें</h3><p>ऊपर की सूची या टूल में अपनी परीक्षा/शिफ्ट चुनें।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">2</div><div class=\"step-body\"><h3>सत्यापन</h3><p>आवेदन संख्या और जन्मतिथि दर्ज करें। हम इन्हें सुरक्षित (hash) रूप में ही रखते हैं।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">3</div><div class=\"step-body\"><h3>उत्तर भरें</h3><p>प्रश्न-वार या बबल-वार अपने उत्तर भरें; ड्राफ्ट अपने-आप सेव होता रहता है।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">4</div><div class=\"step-body\"><h3>सबमिट करें</h3><p>समीक्षा के बाद सबमिट करें — स्कोर, विश्लेषण और रैंक तुरंत दिखेंगे।</p></div></div></div>\n<h2>जरूरी बातें</h2>\n<div class=\"callout callout-warning\"><div aria-hidden=\"true\">⚠️</div><div>यह टूल अनुमानित परिणाम बताता है। अंतिम और आधिकारिक परिणाम केवल संबंधित भर्ती बोर्ड (RSSB/RPSC आदि) द्वारा घोषित होता है। उत्तर कुंजी बदलने पर अंक बदल सकते हैं।</div></div>\n<p>परीक्षा से जुड़े आवेदन और एडमिट कार्ड के लिए <a href=\"/blog/sso-login-recruitment-portal.html\">भर्ती पोर्टल गाइड</a> देखें। एडमिट कार्ड में दिक्कत हो तो <a href=\"/blog/sso-admit-card-download-2026.html\">एडमिट कार्ड गाइड</a> पढ़ें।</p>",
+ "body": "<div id=\"omr-app\" class=\"omr\"><div class=\"hdr\"><div><b>OMR Answer Key चेकर</b><small>उत्तर भरें · अंक और रैंक देखें</small></div><button class=\"pill\" id=\"omr-out\" type=\"button\" style=\"display:none\">Sign out</button></div><div id=\"livep\"></div><div class=\"bd\" id=\"omr-v\"><noscript><p class=\"err\">इस टूल के लिए JavaScript चालू करना जरूरी है।</p></noscript><p class=\"muted\">लोड हो रहा है…</p></div></div><h2>OMR Answer Key चेकर क्या है?</h2><p>परीक्षा देने के बाद हर अभ्यर्थी जानना चाहता है कि उसके कितने अंक बने और रैंक कहां होगी। यह टूल आपके भरे हुए उत्तरों को उत्तर-कुंजी से मिलाकर <strong>सही-गलत, निगेटिव मार्किंग, अनुमानित अंक और रैंक</strong> बता देता है — बिना अलग अकाउंट बनाए। उपलब्ध परीक्षाएं: <a href=\"/omr/ras/\">RAS Pre 2026 OMR चेक</a> और <a href=\"/omr/cet/\">CET 2026 (Senior Secondary) OMR चेक</a>।</p><h2>कैसे इस्तेमाल करें? (4 आसान स्टेप)</h2><div class=\"timeline-steps\"><div class=\"step-item\"><div class=\"step-marker\">1</div><div class=\"step-body\"><h3>परीक्षा चुनें</h3><p>ऊपर टूल में अपनी परीक्षा चुनें और <strong>Application No. + जन्मतिथि</strong> डालें।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">2</div><div class=\"step-body\"><h3>सेट चुनें या अपने-आप पहचानने दें</h3><p>प्रश्न-पुस्तिका पर छपा सेट/सीरीज़ और सिंबल मिलाएं, या सीधे उत्तर भरें — वेबसाइट आपके उत्तरों से सेट खुद ढूंढ लेती है।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">3</div><div class=\"step-body\"><h3>बबल टैप करें</h3><p>अपनी OMR कॉपी सामने रखें और जो बबल भरा था वही टैप करें। 5 सवाल होते ही अगला स्क्रीन।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">4</div><div class=\"step-body\"><h3>जांचें और सेव करें</h3><p>सारे उत्तर एक बार OMR से मिलाकर Save दबाएं — अंक, सब्जेक्ट-वाइज़ विश्लेषण और रैंक तुरंत दिखेंगे।</p></div></div></div><h2>टूल की खास बातें</h2><ul><li><strong>सेट की अपने-आप पहचान:</strong> आपके उत्तरों से सही शिफ्ट व सीरीज़ चुन ली जाती है; गलत लगे तो खुद बदल सकते हैं।</li><li><strong>मोबाइल-फ्रेंडली बबल एंट्री:</strong> 5-5 सवाल प्रति स्क्रीन, बड़े बटन, ऑटो-सेव ड्राफ्ट।</li><li><strong>पूरा विश्लेषण:</strong> सब्जेक्ट-वाइज़ प्रदर्शन, Right/Wrong/Skip, आपके बबल बनाम उत्तर-कुंजी।</li><li><strong>लाइव रैंक:</strong> ओवरऑल, शिफ्ट, कैटेगरी और जेंडर के अनुसार।</li><li><strong>PDF/JPG डाउनलोड और शेयर:</strong> आपके आवेदन नंबर और जन्मतिथि के बिना।</li><li><strong>प्राइवेसी:</strong> आवेदन संख्या व जन्मतिथि केवल सुरक्षित hash के रूप में सेव होती हैं, रैंक-सूची में नाम मास्क रहते हैं।</li></ul><div class=\"callout callout-warning\"><div aria-hidden=\"true\">⚠️</div><div>यह अनौपचारिक (unofficial) उत्तर-मिलान है। अंतिम और आधिकारिक परिणाम केवल संबंधित भर्ती बोर्ड घोषित करता है; उत्तर-कुंजी बदलने पर अंक बदल सकते हैं।</div></div><p>एडमिट कार्ड या SSO में दिक्कत हो तो <a href=\"/blog/sso-admit-card-download-2026.html\">एडमिट कार्ड गाइड</a> और <a href=\"/blog/sso-login-recruitment-portal.html\">भर्ती पोर्टल गाइड</a> देखें।</p>",
  "faq": [
   {
-   "q": "क्या OMR चेकर के लिए लॉगिन करना पड़ता है?",
-   "a": "नहीं। आवेदन संख्या और जन्मतिथि से सत्यापन होता है; अलग अकाउंट बनाने की जरूरत नहीं।"
+   "q": "क्या OMR चेकर के लिए अलग लॉगिन या SSO चाहिए?",
+   "a": "नहीं। परीक्षा चुनकर Application No. और जन्मतिथि से सत्यापन होता है। दोबारा आने पर वही डिटेल्स डालकर आगे बढ़ सकते हैं।"
   },
   {
    "q": "क्या यह रिजल्ट आधिकारिक है?",
-   "a": "नहीं, यह उत्तर कुंजी के आधार पर अनुमानित स्कोर और रैंक है। आधिकारिक परिणाम केवल भर्ती बोर्ड घोषित करता है।"
+   "a": "नहीं, यह उत्तर-कुंजी पर आधारित अनुमानित स्कोर और रैंक है। आधिकारिक परिणाम केवल भर्ती बोर्ड घोषित करता है।"
   },
   {
    "q": "मेरा सेट गलत पहचाना गया तो?",
-   "a": "“अपना सेट खुद चुनें” विकल्प से सही सेट चुनकर दोबारा देख सकते हैं।"
+   "a": "रिजल्ट पेज पर “Not your set? Choose your own” से सही शिफ्ट और सेट चुनकर दोबारा देख सकते हैं (सीमित बार)।"
   },
   {
-   "q": "मेरी जानकारी कितनी सुरक्षित है?",
-   "a": "आवेदन संख्या और जन्मतिथि को सुरक्षित hash रूप में रखा जाता है और रैंक सूची में नाम मास्क किए जाते हैं।"
+   "q": "क्या मैं अपने उत्तर बाद में बदल सकता/सकती हूँ?",
+   "a": "हां, परीक्षा में तय संख्या तक (आमतौर पर 3 सेव) उत्तर बदलकर दोबारा स्कोर देख सकते हैं; आखिरी सेव के बाद लॉक हो जाता है।"
+  },
+  {
+   "q": "क्या मेरी जानकारी सुरक्षित है?",
+   "a": "आवेदन संख्या और जन्मतिथि सुरक्षित hash रूप में रखी जाती हैं और लीडरबोर्ड में नाम मास्क किए जाते हैं।"
   }
  ],
  "related": [
-  "/blog/sso-login-recruitment-portal.html",
+  "/omr/ras/",
+  "/omr/cet/",
   "/blog/sso-admit-card-download-2026.html",
-  "/blog/rajasthan-cet-12th-level-admit-card-2026-sso.html"
- ],
- "status": "published",
- "author": "RajSSO Team",
- "datePublished": "2026-12-08",
- "dateModified": "2026-12-08"
+  "/blog/sso-login-recruitment-portal.html"
+ ]
 }

@@ -47,7 +47,7 @@ test('redirects: apex->www, ?m=1 (old Blogger), duplicate pages, trailing slash,
 });
 test('404 page has status 404 and noindex; admin + OMR app are noindex', async () => {
   const r = await get('/does-not-exist.html'); assert.equal(r.status, 404); assert.match(await r.text(), /noindex/);
-  for (const p of ['/admin/', '/admin/omr.html', '/omr/app.html']) { const a = await get(p); assert.equal(a.status, 200, p); assert.match(a.headers.get('x-robots-tag'), /noindex/); assert.equal(a.headers.get('cache-control'), 'no-store'); }
+  for (const p of ['/admin/', '/admin/omr.html']) { const a = await get(p); assert.equal(a.status, 200, p); assert.match(a.headers.get('x-robots-tag'), /noindex/); assert.equal(a.headers.get('cache-control'), 'no-store'); }
   assert.equal((await get('/sitemap.xml')).status, 200); assert.equal((await get('/robots.txt')).status, 200);
 });
 test('non-GET on pages is rejected', async () => { const r = await worker.fetch(new Request(SITE + '/', { method: 'POST' }), env); assert.equal(r.status, 405); });
@@ -84,4 +84,12 @@ test('admin: setup once, login, me, messages inbox, logout; wrong password rate-
 test('API without database binding fails clearly; OMR public list works with no exams', async () => {
   const r = await post('/api/contact', { name: 'Rahul', email: 'r@x.in', message: 'x'.repeat(20) }, {}, { ASSETS: env.ASSETS }); assert.equal(r.status, 503);
   const p = await get('/api/omr/public'); assert.equal(p.status, 200); assert.equal((await p.json()).visible, false);
+});
+
+test('OMR: /omr/ pages embed the app; old /omr/app.html redirects; exam deep-link pages carry their key', async () => {
+  let r = await get('/omr/'); let h = await r.text(); assert.equal(r.status, 200); assert.match(h, /id="omr-app"/); assert.match(h, /\/assets\/omr\.js\?v=/); assert.match(h, /\/assets\/omr\.css\?v=/);
+  h = await (await get('/omr/ras/')).text(); assert.match(h, /data-exam="ras"/);
+  h = await (await get('/omr/cet/')).text(); assert.match(h, /data-exam="cet"/); assert.match(h, /name="robots" content="index/);
+  r = await get('/omr/app.html'); assert.equal(r.status, 301); assert.equal(r.headers.get('location'), '/omr/');
+  assert.equal((await get('/assets/omr.js')).status, 200); assert.equal((await get('/assets/omr-export.js')).status, 200);
 });

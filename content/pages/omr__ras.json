@@ -1,6 +1,6 @@
 {
  "status": "published",
- "type": "tool",
+ "type": "app",
  "cluster": "omr",
  "author": "RajSSO Team",
  "datePublished": "2026-12-08",
@@ -19,6 +19,9 @@
  "icon": "🧾",
  "summary": "",
  "url": "/omr/ras/",
+ "exam": "ras",
+ "appTitle": "RAS Pre OMR Check",
+ "appSub": "RPSC RAS Pre 2026",
  "hub": false,
  "primaryKeyword": "ras pre 2026 omr check",
  "crumb": "RAS Pre 2026 OMR चेक",
@@ -31,7 +34,7 @@
   "ras pre marks calculator",
   "ras pre 2026 rank"
  ],
- "body": "<div id=\"omr-app\" class=\"omr\" data-exam=\"ras\"><div class=\"hdr\"><div><b>OMR Answer Key चेकर</b><small>उत्तर भरें · अंक और रैंक देखें</small></div><button class=\"pill\" id=\"omr-out\" type=\"button\" style=\"display:none\">Sign out</button></div><div id=\"livep\"></div><div class=\"bd\" id=\"omr-v\"><noscript><p class=\"err\">इस टूल के लिए JavaScript चालू करना जरूरी है।</p></noscript><p class=\"muted\">लोड हो रहा है…</p></div></div><h2>RAS Pre 2026 में अपने अंक कैसे जानें?</h2><p>RPSC RAS प्रारंभिक परीक्षा के बाद अभ्यर्थी अपनी OMR कॉपी (या कार्बन कॉपी) के उत्तर उत्तर-कुंजी से मिलाते हैं। ऊपर का टूल यही काम सेकंडों में करता है: आप अपने भरे हुए बबल डालें, और <strong>सही, गलत, अनुत्तरित, निगेटिव अंक और अनुमानित स्कोर</strong> तुरंत मिलेगा। मार्किंग स्कीम (सही उत्तर के अंक और निगेटिव) परीक्षा के लिए एडमिन द्वारा तय की जाती है और टूल में दिखती है।</p><h2>स्टेप-बाय-स्टेप</h2><div class=\"timeline-steps\"><div class=\"step-item\"><div class=\"step-marker\">1</div><div class=\"step-body\"><h3>परीक्षा चुनें</h3><p>ऊपर टूल में अपनी परीक्षा चुनें और <strong>Application No. + जन्मतिथि</strong> डालें।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">2</div><div class=\"step-body\"><h3>सेट चुनें या अपने-आप पहचानने दें</h3><p>प्रश्न-पुस्तिका पर छपा सेट/सीरीज़ और सिंबल मिलाएं, या सीधे उत्तर भरें — वेबसाइट आपके उत्तरों से सेट खुद ढूंढ लेती है।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">3</div><div class=\"step-body\"><h3>बबल टैप करें</h3><p>अपनी OMR कॉपी सामने रखें और जो बबल भरा था वही टैप करें। 5 सवाल होते ही अगला स्क्रीन।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">4</div><div class=\"step-body\"><h3>जांचें और सेव करें</h3><p>सारे उत्तर एक बार OMR से मिलाकर Save दबाएं — अंक, सब्जेक्ट-वाइज़ विश्लेषण और रैंक तुरंत दिखेंगे।</p></div></div></div><h2>ध्यान रखें</h2><ul><li>अपनी OMR/कार्बन कॉपी सामने रखकर ही उत्तर भरें — जो बबल भरा था वही डालें, अंदाजे से नहीं।</li><li>प्रश्न-पुस्तिका के सेट/सीरीज़ कोड और सिंबल को अपने सेट से मिलाएं।</li><li>अंतिम उत्तर-कुंजी और आपत्तियों के बाद अंक बदल सकते हैं।</li></ul><div class=\"callout callout-warning\"><div aria-hidden=\"true\">⚠️</div><div>यह अनौपचारिक (unofficial) उत्तर-मिलान है। अंतिम और आधिकारिक परिणाम केवल संबंधित भर्ती बोर्ड घोषित करता है; उत्तर-कुंजी बदलने पर अंक बदल सकते हैं।</div></div><p>अन्य परीक्षा के लिए <a href=\"/omr/\">सभी OMR चेकर</a> या <a href=\"/omr/cet/\">CET OMR चेक</a> देखें। आवेदन-स्थिति और एडमिट कार्ड के लिए <a href=\"/blog/sso-login-recruitment-portal.html\">भर्ती पोर्टल गाइड</a> पढ़ें।</p>",
+ "body": "<h2>RAS Pre 2026 में अपने अंक कैसे जानें?</h2><p>RPSC RAS प्रारंभिक परीक्षा के बाद अभ्यर्थी अपनी OMR कॉपी (या कार्बन कॉपी) के उत्तर उत्तर-कुंजी से मिलाते हैं। ऊपर का टूल यही काम सेकंडों में करता है: आप अपने भरे हुए बबल डालें, और <strong>सही, गलत, अनुत्तरित, निगेटिव अंक और अनुमानित स्कोर</strong> तुरंत मिलेगा। मार्किंग स्कीम (सही उत्तर के अंक और निगेटिव) परीक्षा के लिए एडमिन द्वारा तय की जाती है और टूल में दिखती है।</p><h2>स्टेप-बाय-स्टेप</h2><div class=\"timeline-steps\"><div class=\"step-item\"><div class=\"step-marker\">1</div><div class=\"step-body\"><h3>परीक्षा चुनें</h3><p>ऊपर टूल में अपनी परीक्षा चुनें और <strong>Application No. + जन्मतिथि</strong> डालें।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">2</div><div class=\"step-body\"><h3>अपनी शिफ्ट और पेपर सेट चुनें</h3><p>अपनी परीक्षा की शिफ्ट चुनें, फिर प्रश्न-पुस्तिका पर छपा सेट/सीरीज़ कोड और सिंबल मिलाकर अपना पेपर सेट चुनें — उसके बाद ही बबल भरे जाते हैं।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">3</div><div class=\"step-body\"><h3>बबल टैप करें</h3><p>अपनी OMR कॉपी सामने रखें और जो बबल भरा था वही टैप करें। 5 सवाल होते ही अगला स्क्रीन।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">4</div><div class=\"step-body\"><h3>जांचें और सेव करें</h3><p>सारे उत्तर एक बार OMR से मिलाकर Save दबाएं — अंक, सब्जेक्ट-वाइज़ विश्लेषण और रैंक तुरंत दिखेंगे।</p></div></div></div><h2>ध्यान रखें</h2><ul><li>अपनी OMR/कार्बन कॉपी सामने रखकर ही उत्तर भरें — जो बबल भरा था वही डालें, अंदाजे से नहीं।</li><li>प्रश्न-पुस्तिका के सेट/सीरीज़ कोड और सिंबल को अपने सेट से मिलाएं।</li><li>अंतिम उत्तर-कुंजी और आपत्तियों के बाद अंक बदल सकते हैं।</li></ul><div class=\"callout callout-warning\"><div aria-hidden=\"true\">⚠️</div><div>यह अनौपचारिक (unofficial) उत्तर-मिलान है। अंतिम और आधिकारिक परिणाम केवल संबंधित भर्ती बोर्ड घोषित करता है; उत्तर-कुंजी बदलने पर अंक बदल सकते हैं।</div></div><p>अन्य परीक्षा के लिए <a href=\"/omr/\">सभी OMR चेकर</a> या <a href=\"/omr/cet/\">CET OMR चेक</a> देखें। आवेदन-स्थिति और एडमिट कार्ड के लिए <a href=\"/blog/sso-login-recruitment-portal.html\">भर्ती पोर्टल गाइड</a> पढ़ें।</p>",
  "faq": [
   {
    "q": "RAS Pre 2026 का OMR चेक कैसे करें?",

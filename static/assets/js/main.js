@@ -1,71 +1,189 @@
-/* RajSSO – tiny vanilla JS (no dependencies). Theme, mobile menu, services filter, SSO ID format checker, OMR exam list. */
-(function () {
-  'use strict';
-  var $ = function (s, r) { return (r || document).querySelector(s); };
-  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+/**
+ * Rajasthan SSO Guide - Interactive Features
+ * High-performance, vanilla JavaScript (no dependencies)
+ */
 
-  // Theme toggle
-  var tt = $('#themeToggle');
-  function icon(t) { if (tt) tt.textContent = t === 'dark' ? '☀️' : '🌙'; }
-  icon(document.documentElement.getAttribute('data-theme'));
-  if (tt) tt.addEventListener('click', function () {
-    var n = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-    document.documentElement.setAttribute('data-theme', n);
-    try { localStorage.setItem('theme', n); } catch (e) {}
-    icon(n);
+document.addEventListener('DOMContentLoaded', () => {
+  initTheme();
+  initMobileMenu();
+  initFaqAccordion();
+  initSsoValidator();
+  initServiceFilter();
+  initCopyButtons();
+});
+
+// 1. Theme Toggle (Dark / Light Mode)
+function initTheme() {
+  const themeToggle = document.getElementById('themeToggle');
+  if (!themeToggle) return;
+
+  const savedTheme = localStorage.getItem('theme') || 'light';
+  document.documentElement.setAttribute('data-theme', savedTheme);
+  updateThemeIcon(savedTheme);
+
+  themeToggle.addEventListener('click', () => {
+    const currentTheme = document.documentElement.getAttribute('data-theme');
+    const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', newTheme);
+    localStorage.setItem('theme', newTheme);
+    updateThemeIcon(newTheme);
+  });
+}
+
+function updateThemeIcon(theme) {
+  const themeToggle = document.getElementById('themeToggle');
+  if (!themeToggle) return;
+  themeToggle.innerHTML = theme === 'dark' 
+    ? '☀️ <span class="sr-only" style="display:none">Light</span>' 
+    : '🌙 <span class="sr-only" style="display:none">Dark</span>';
+}
+
+// 2. Mobile Menu Toggle
+function initMobileMenu() {
+  const toggleBtn = document.getElementById('mobileMenuToggle');
+  const mainNav = document.getElementById('mainNav');
+  if (!toggleBtn || !mainNav) return;
+
+  toggleBtn.addEventListener('click', () => {
+    const isExpanded = toggleBtn.getAttribute('aria-expanded') === 'true';
+    toggleBtn.setAttribute('aria-expanded', !isExpanded);
+    mainNav.classList.toggle('show');
   });
 
-  // Mobile menu
-  var btn = $('#mobileMenuToggle'), nav = $('#mainNav');
-  if (btn && nav) {
-    btn.addEventListener('click', function () {
-      var open = btn.getAttribute('aria-expanded') === 'true';
-      btn.setAttribute('aria-expanded', String(!open)); nav.classList.toggle('show', !open);
-    });
-    document.addEventListener('click', function (e) {
-      if (nav.classList.contains('show') && !nav.contains(e.target) && !btn.contains(e.target)) { nav.classList.remove('show'); btn.setAttribute('aria-expanded', 'false'); }
-    });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('show')) { nav.classList.remove('show'); btn.setAttribute('aria-expanded', 'false'); btn.focus(); } });
-  }
+  // Close menu when clicking outside
+  document.addEventListener('click', (e) => {
+    if (!mainNav.contains(e.target) && !toggleBtn.contains(e.target) && mainNav.classList.contains('show')) {
+      mainNav.classList.remove('show');
+      toggleBtn.setAttribute('aria-expanded', 'false');
+    }
+  });
+}
 
-  // Services filter
-  var fb = $$('.filter-btn'), cards = $$('.service-card');
-  fb.forEach(function (b) {
-    b.addEventListener('click', function () {
-      fb.forEach(function (x) { x.classList.remove('active'); }); b.classList.add('active');
-      var f = b.getAttribute('data-filter');
-      cards.forEach(function (c) { c.style.display = (f === 'all' || c.getAttribute('data-category') === f) ? 'flex' : 'none'; });
+// 3. FAQ Accordion
+function initFaqAccordion() {
+  const faqItems = document.querySelectorAll('.faq-item');
+  if (!faqItems.length) return;
+
+  faqItems.forEach(item => {
+    const questionBtn = item.querySelector('.faq-question');
+    if (!questionBtn) return;
+
+    questionBtn.addEventListener('click', () => {
+      const isActive = item.classList.contains('active');
+      
+      // Close other items
+      faqItems.forEach(otherItem => {
+        if (otherItem !== item) {
+          otherItem.classList.remove('active');
+          const otherBtn = otherItem.querySelector('.faq-question');
+          if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      // Toggle current
+      if (isActive) {
+        item.classList.remove('active');
+        questionBtn.setAttribute('aria-expanded', 'false');
+      } else {
+        item.classList.add('active');
+        questionBtn.setAttribute('aria-expanded', 'true');
+      }
     });
   });
+}
 
-  // SSO ID format checker (general format check only; real validity is decided by the official portal)
-  var cb = $('#checkSsoBtn'), inp = $('#ssoCheckInput'), out = $('#ssoCheckResult');
-  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
-  function check() {
-    var v = inp.value.trim(); out.className = 'tool-result show';
-    if (!v) { out.classList.add('invalid'); out.textContent = '⚠️ कृपया अपनी SSO ID दर्ज करें।'; return; }
-    if (/\s/.test(v)) { out.classList.add('invalid'); out.textContent = '❌ SSO ID में स्पेस नहीं होना चाहिए।'; return; }
-    if (/[^a-zA-Z0-9._-]/.test(v)) { out.classList.add('invalid'); out.textContent = '❌ सामान्यतः केवल अक्षर, अंक, डॉट (.), अंडरस्कोर (_) और हाइफन (-) ही रखे जाते हैं।'; return; }
-    out.classList.add('valid');
-    out.innerHTML = '✅ फॉर्मेट सामान्य दिखता है: <code>' + esc(v) + '</code><br><small>यह केवल फॉर्मेट जांच है। ID सही है या नहीं, यह <a href="https://sso.rajasthan.gov.in" target="_blank" rel="noopener">आधिकारिक पोर्टल</a> पर लॉगिन से ही पता चलेगा। ID भूल गए हों तो <a href="/p/sso-forget-id.html">रिकवरी गाइड</a> देखें।</small>';
-  }
-  if (cb && inp && out) { cb.addEventListener('click', check); inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') check(); }); }
+// 4. Interactive Rajasthan SSO ID Format Validator
+function initSsoValidator() {
+  const checkBtn = document.getElementById('checkSsoBtn');
+  const input = document.getElementById('ssoCheckInput');
+  const resultBox = document.getElementById('ssoCheckResult');
+  if (!checkBtn || !input || !resultBox) return;
 
-  // Contact form -> real backend (/api/contact). Messages appear in Admin > Messages.
-  window.handleContactSubmit = function (e) {
-    e.preventDefault();
-    var st = $('#formStatus'), f = $('#contactForm'); if (!st || !f) return;
-    var btn = f.querySelector('button[type=submit],button:not([type])'); if (btn) btn.disabled = true;
-    var body = { name: $('#userName').value, email: $('#userEmail').value, district: ($('#userDistrict') || {}).value || '', category: ($('#queryType') || {}).value || '', message: $('#userMessage').value, website: (f.querySelector('[name=website]') || {}).value || '' };
-    st.style.display = 'block';
-    fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
-      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok && d.ok, d: d }; }); })
-      .then(function (x) {
-        st.style.cssText = 'display:block;padding:.9rem;border-radius:8px;' + (x.ok ? 'background:#dcfce7;color:#15803d;border:1px solid #86efac' : 'background:#fee2e2;color:#b91c1c;border:1px solid #fca5a5');
-        st.textContent = x.ok ? '✅ धन्यवाद! आपका संदेश दर्ज हो गया है। हम 24–48 घंटे में जवाब देने की कोशिश करेंगे।' : '❌ ' + ((x.d && x.d.error) || 'संदेश भेजा नहीं जा सका, कृपया बाद में कोशिश करें।');
-        if (x.ok) f.reset();
-      })
-      .catch(function () { st.style.cssText = 'display:block;padding:.9rem;border-radius:8px;background:#fee2e2;color:#b91c1c'; st.textContent = '❌ नेटवर्क समस्या — कृपया दोबारा कोशिश करें।'; })
-      .then(function () { if (btn) btn.disabled = false; });
+  const validate = () => {
+    const val = input.value.trim();
+    resultBox.classList.remove('valid', 'invalid');
+
+    if (!val) {
+      resultBox.innerHTML = '⚠️ कृपया अपनी एसएसओ आईडी दर्ज करें (Please enter an SSO ID to check).';
+      resultBox.classList.add('invalid', 'show');
+      return;
+    }
+
+    // SSO ID Rules:
+    // Alphanumeric with optional dot or underscore, length 4-30 chars, no spaces, no special characters
+    const validPattern = /^[a-zA-Z0-9._]{4,30}$/;
+    const hasSpace = /\s/.test(val);
+    const hasSpecial = /[^a-zA-Z0-9._]/.test(val);
+
+    if (hasSpace) {
+      resultBox.innerHTML = '❌ <strong>अमान्य फॉर्मेट (Invalid):</strong> एसएसओ आईडी में स्पेस (खाली जगह) नहीं हो सकती। (SSO ID cannot contain spaces).';
+      resultBox.classList.add('invalid', 'show');
+    } else if (hasSpecial) {
+      resultBox.innerHTML = '❌ <strong>अमान्य फॉर्मेट (Invalid):</strong> केवल अक्षर (A-Z), अंक (0-9), डॉट (.) और अंडरस्कोर (_) अनुमत हैं। @, #, $, & आदि मान्य नहीं हैं।';
+      resultBox.classList.add('invalid', 'show');
+    } else if (val.length < 4 || val.length > 30) {
+      resultBox.innerHTML = `❌ <strong>अमान्य लम्बाई (Invalid Length):</strong> एसएसओ आईडी 4 से 30 अक्षरों की होनी चाहिए। वर्तमान लम्बाई: ${val.length} अक्षर।`;
+      resultBox.classList.add('invalid', 'show');
+    } else {
+      // Valid syntax format
+      let typeHint = 'Citizen SSO ID (नागरिक)';
+      if (/^\d{10}$/.test(val)) {
+        typeHint = 'Jan Aadhaar Linked ID (जन आधार)';
+      } else if (/^[rR][jJ]/.test(val)) {
+        typeHint = 'Govt Employee / RajKaj ID (राजकीय कर्मचारी)';
+      }
+
+      resultBox.innerHTML = `✅ <strong>मान्य एसएसओ आईडी फॉर्मेट (Valid Format)!</strong><br>
+        ID: <code>${val}</code> | प्रकार: <strong>${typeHint}</strong><br>
+        <span style="font-size: 0.85em;">आप इस आईडी से <a href="https://sso.rajasthan.gov.in" target="_blank" rel="noopener" style="text-decoration:underline; font-weight:700;">आधिकारिक SSO पोर्टल</a> पर लॉगिन कर सकते हैं।</span>`;
+      resultBox.classList.add('valid', 'show');
+    }
   };
-})();
+
+  checkBtn.addEventListener('click', validate);
+  input.addEventListener('keypress', (e) => {
+    if (e.key === 'Enter') validate();
+  });
+}
+
+// 5. Services Filter Bar
+function initServiceFilter() {
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const serviceCards = document.querySelectorAll('.service-card');
+  if (!filterBtns.length || !serviceCards.length) return;
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const filter = btn.getAttribute('data-filter');
+
+      serviceCards.forEach(card => {
+        const cat = card.getAttribute('data-category');
+        if (filter === 'all' || cat === filter) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  });
+}
+
+// 6. Copy Links or Helpline
+function initCopyButtons() {
+  const copyBtns = document.querySelectorAll('[data-copy]');
+  copyBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const textToCopy = btn.getAttribute('data-copy');
+      navigator.clipboard.writeText(textToCopy).then(() => {
+        const origText = btn.innerHTML;
+        btn.innerHTML = 'Copied! ✓';
+        setTimeout(() => {
+          btn.innerHTML = origText;
+        }, 2000);
+      });
+    });
+  });
+}

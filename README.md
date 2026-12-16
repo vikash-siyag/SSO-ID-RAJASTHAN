@@ -3,6 +3,7 @@
 SEO-first static site generator + admin panel + OMR checker, ek hi **Cloudflare Worker** par.
 
 ```
+legacy/         ← purani site ke ORIGINAL HTML pages (byte-for-byte, kabhi re-render nahi hote)
 content/        ← site ka sara content (JSON) — Admin isi ko GitHub me commit karta hai
   pages/*.json  25 pages (existing URLs same rakhe gaye)
   site.json nav.json links.json redirects.json keywords.json

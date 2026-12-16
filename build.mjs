@@ -28,22 +28,25 @@ const site = readJson('content/site.json'), nav = readJson('content/nav.json'), 
 const pages = fs.readdirSync(R('content/pages')).filter((f) => f.endsWith('.json')).map((f) => ({ id: f.slice(0, -5), ...readJson('content/pages/' + f) }));
 const live = pages.filter((p) => p.status !== 'draft');
 
-const cssHash = hash32(fs.readFileSync(path.join(DIST, 'assets/css/style.css'), 'utf8'));
-const jsHash = hash32(fs.readFileSync(path.join(DIST, 'assets/js/main.js'), 'utf8'));
-const ctx = { site, nav, pages: live, redirects, linkRules, assets: { css: `/assets/css/style.css?v=${cssHash}`, js: `/assets/js/main.js?v=${jsHash}`, ver: Object.fromEntries(['/assets/omr.css', '/assets/omr.js', '/assets/omr-export.js'].filter((f) => fs.existsSync(path.join(DIST, f))).map((f) => [f, hash32(fs.readFileSync(path.join(DIST, f), 'utf8'))])) }, staticPaths: new Set(walk(DIST)) };
+const fh = (f) => hash32(fs.readFileSync(path.join(DIST, f), 'utf8'));
+const ctx = { site, nav, pages: live, redirects, linkRules, assets: { css: [`/assets/css/style.css?v=${fh('assets/css/style.css')}`, `/assets/css/v2.css?v=${fh('assets/css/v2.css')}`], js: `/assets/js/v2.js?v=${fh('assets/js/v2.js')}`, ver: Object.fromEntries(['/assets/omr.css', '/assets/omr.js', '/assets/omr-export.js'].filter((f) => fs.existsSync(path.join(DIST, f))).map((f) => [f, hash32(fs.readFileSync(path.join(DIST, f), 'utf8'))])) }, staticPaths: new Set(walk(DIST)) };
 
 fs.writeFileSync(path.join(DIST, 'admin', 'content-seed', 'pages', '_index.json'), JSON.stringify(pages.map((p) => p.id + '.json')));
 
 // 3. render
 const rendered = {}; const meta = {};
 for (const p of live) {
+  if (p.legacy) {                                   // ORIGINAL pages: copied byte-for-byte, never re-rendered (protects rankings)
+    const src = R('legacy', p.legacyFile); const dst = path.join(DIST, distFile(p.url));
+    fs.mkdirSync(path.dirname(dst), { recursive: true }); fs.copyFileSync(src, dst);
+    rendered[p.url] = fs.readFileSync(src, 'utf8'); if (/name="robots" content="noindex/.test(rendered[p.url])) p.noindex = true; meta[p.url] = { autoLinks: [], headings: 0 }; continue;
+  }
   const out = renderPage(p, ctx);
   rendered[p.url] = out.html; meta[p.url] = { autoLinks: out.autoLinks || [], headings: (out.headings || []).length };
   const file = path.join(DIST, distFile(p.url));
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, out.html);
 }
-fs.writeFileSync(path.join(DIST, '404.html'), rendered['/404.html'] ?? '');
 
 // 4. sitemap / robots / feed of facts for the admin
 const indexable = live.filter((p) => !p.noindex && p.type !== 'error');

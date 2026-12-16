@@ -45,7 +45,7 @@ const EXAM_COLS = ["name", "exam_date", "description", "instructions", "total_qu
 
 // Per-exam options: home-page visibility + verification method (manual / auto / official).
 function parseSettings(b, cur) {
-  const x = { show_on_home: 0, home_title: null, verify_official: 0, official_url: null, verify_api_url: null, verify_api_method: "POST", verify_success_field: null, verify_success_value: null, verify_name_field: null, verify_portal: 0, portal_form_url: null, portal_captcha_url: null, portal_submit_url: null, portal_method: "POST", portal_app_field: null, portal_dob_field: null, portal_captcha_field: null, portal_dob_format: "DD/MM/YYYY", portal_extra_fields: null, portal_success_text: null, portal_fail_text: null, portal_parse: null, ...(cur || {}) };
+  const x = { show_on_home: 0, home_title: null, verify_official: 0, official_url: null, verify_api_url: null, verify_api_method: "POST", verify_success_field: null, verify_success_value: null, verify_name_field: null, verify_portal: 0, portal_form_url: null, portal_captcha_url: null, portal_submit_url: null, portal_method: "POST", portal_app_field: null, portal_dob_field: null, portal_captcha_field: null, portal_dob_format: "DD/MM/YYYY", portal_extra_fields: null, portal_success_text: null, portal_fail_text: null, portal_parse: null, links_json: null, ...(cur || {}) };
   const s = b.settings || {};
   const link = (v, label) => {
     const t = String(v ?? "").trim(); if (!t) return { value: null };
@@ -54,6 +54,17 @@ function parseSettings(b, cur) {
     if (/^(localhost|127\.|10\.|192\.168\.|169\.254\.|0\.|\[)/i.test(u.hostname) || /\.(internal|local)$/i.test(u.hostname)) return { error: label + ": this host is not allowed" };
     return { value: u.toString().slice(0, 500) };
   };
+  if (s.links !== undefined) {
+    const arr = Array.isArray(s.links) ? s.links : [];
+    if (arr.length > 8) return { error: "At most 8 community buttons" };
+    const out = [];
+    for (const it of arr) {
+      const l = link(it && it.url, "Button link"); if (l.error) return { error: l.error }; if (!l.value) continue;
+      const label = str(it.label, 40); if (!label) return { error: "Every button needs a label" };
+      out.push({ label, sub: str(it.sub, 80) || "", url: l.value, kind: ["whatsapp", "telegram", "youtube", "instagram", "link"].includes(it.kind) ? it.kind : "link" });
+    }
+    x.links_json = out.length ? JSON.stringify(out) : null;
+  }
   if (s.show_on_home !== undefined) x.show_on_home = bool(s.show_on_home, 0);
   if (s.home_title !== undefined) x.home_title = str(s.home_title, 80);
   if (b.verification_mode !== undefined) { x.verify_official = b.verification_mode === "official" ? 1 : 0; x.verify_portal = b.verification_mode === "portal" ? 1 : 0; }
@@ -75,7 +86,7 @@ function parseSettings(b, cur) {
 async function writeSettingsImpl(DB, id, x) {
   await DB.prepare(`INSERT INTO omr_exam_settings(exam_id,${SET_COLS.join(",")}) VALUES(?,${SET_COLS.map(() => "?").join(",")}) ON CONFLICT(exam_id) DO UPDATE SET ${SET_COLS.map((k) => k + "=excluded." + k).join(",")}`).bind(id, ...SET_COLS.map((k) => x[k] ?? null)).run();
 }
-const SET_COLS = ["show_on_home", "home_title", "verify_portal", "portal_form_url", "portal_captcha_url", "portal_submit_url", "portal_method", "portal_app_field", "portal_dob_field", "portal_captcha_field", "portal_dob_format", "portal_extra_fields", "portal_success_text", "portal_fail_text", "portal_parse", "verify_official", "official_url", "verify_api_url", "verify_api_method", "verify_success_field", "verify_success_value", "verify_name_field"];
+const SET_COLS = ["show_on_home", "home_title", "verify_portal", "portal_form_url", "portal_captcha_url", "portal_submit_url", "portal_method", "portal_app_field", "portal_dob_field", "portal_captcha_field", "portal_dob_format", "portal_extra_fields", "portal_success_text", "portal_fail_text", "portal_parse", "verify_official", "official_url", "verify_api_url", "verify_api_method", "verify_success_field", "verify_success_value", "verify_name_field", "links_json"];
 
 // Symbol = typed/pasted text and/or a small image (PNG/JPG/WEBP/SVG as data URL). Same code + different symbol = different paper.
 function symOf(b) {
@@ -375,6 +386,34 @@ export async function adminRoutes(c) {
     if (keyChanged) await refreshKeyString(DB, qr.series_id);
     await c.audit(a.id, "question.update", "question", qr.id, { series: qr.series_id, qno: qr.qno, from: qr.correct, to: correct, status });
     return ok({ key_version: ver, needs_rescore: keyChanged && await hasSubs("series_id=?", qr.series_id) });
+  }
+
+  // ---------- DELETED / DOUBTFUL FLAGS (one row per master question; applies to every set of the shift) ----------
+  r = path.match(/^\/api\/admin\/omr\/shifts\/(\d+)\/flags$/);
+  if (r && m === "GET") {
+    const sh = await DB.prepare("SELECT id,exam_id,name,shift_date FROM omr_shifts WHERE id=?").bind(num(r[1])).first(); if (!sh) return bad("Shift not found", 404);
+    const sets = (await DB.prepare("SELECT id,code,set_label,symbol FROM omr_series WHERE shift_id=? AND is_active=1 ORDER BY id").bind(sh.id).all()).results;
+    const rows = (await DB.prepare("SELECT q.seq,q.qno,q.series_id,q.question_text,q.correct,q.status,q.doubtful,q.note FROM omr_questions q WHERE q.series_id IN (SELECT id FROM omr_series WHERE shift_id=? AND is_active=1) ORDER BY q.seq,q.series_id").bind(sh.id).all()).results;
+    const by = new Map();
+    for (const x of rows) { let it = by.get(x.seq); if (!it) { it = { seq: x.seq, text: "", status: x.status, doubtful: 0, note: "", sets: [] }; by.set(x.seq, it); } if (!it.text && x.question_text) it.text = x.question_text; if (x.doubtful) it.doubtful = 1; if (!it.note && x.note) it.note = x.note; if (x.status !== "active") it.status = x.status; it.sets.push({ series_id: x.series_id, qno: x.qno, correct: x.correct }); }
+    return ok({ shift: sh, sets, items: [...by.values()] });
+  }
+  if (r && m === "PUT") {
+    const sh = await DB.prepare("SELECT id,exam_id FROM omr_shifts WHERE id=?").bind(num(r[1])).first(); if (!sh) return bad("Shift not found", 404);
+    const b = await c.body() || {}, items = Array.isArray(b.items) ? b.items : []; if (!items.length || items.length > 300) return bad("Send 1 to 300 items");
+    const sids = (await DB.prepare("SELECT id FROM omr_series WHERE shift_id=?").bind(sh.id).all()).results.map((x) => x.id); let changed = 0, statusChanged = false;
+    for (const it of items) {
+      const seq = num(it.seq, 0); if (seq < 1) return bad("Invalid question number");
+      const cur = await DB.prepare("SELECT status,doubtful,note,correct FROM omr_questions WHERE series_id IN (SELECT id FROM omr_series WHERE shift_id=?) AND seq=? LIMIT 1").bind(sh.id, seq).first(); if (!cur) return bad("Question " + seq + " not found in this shift");
+      const status = it.status === undefined ? cur.status : oneOf(it.status, ["active", "bonus", "cancelled"], null); if (!status) return bad("Invalid status");
+      const doubtful = it.doubtful === undefined ? cur.doubtful : (it.doubtful ? 1 : 0), note = it.note === undefined ? cur.note : str(it.note, 1500);
+      if (status === "active") { const miss = await DB.prepare("SELECT COUNT(*) n FROM omr_questions WHERE series_id IN (SELECT id FROM omr_series WHERE shift_id=?) AND seq=? AND (correct IS NULL OR correct='')").bind(sh.id, seq).first(); if (miss.n) return bad("Question " + seq + ": an active question needs a correct answer in every set — re-import the key first"); }
+      const r2 = await DB.prepare("UPDATE omr_questions SET status=?,doubtful=?,note=? WHERE seq=? AND series_id IN (SELECT id FROM omr_series WHERE shift_id=?)").bind(status, doubtful, note || null, seq, sh.id).run();
+      changed += r2.meta.changes; if (status !== cur.status) statusChanged = true;
+    }
+    if (statusChanged) for (const sid of sids) { await snapshot(sid, "deleted/bonus flags"); await refreshKeyString(DB, sid); }
+    await c.audit(a.id, "question.flags", "shift", sh.id, { items: items.length, statusChanged });
+    return ok({ updated: changed, needs_rescore: statusChanged && await hasSubs("shift_id=?", sh.id) });
   }
 
   // Apply answers (and optionally subject/topic) produced by the master-key matcher to one series in a single call.

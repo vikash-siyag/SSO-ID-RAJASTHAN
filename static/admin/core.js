@@ -25,12 +25,12 @@ async function load() {
   Object.assign(S, { site, nav, redirects, linkRules, keywords, build });
   S.pages = await Promise.all(idx.map(async (f) => ({ id: f.slice(0, -5), ...(await jget(base + 'pages/' + f)) })));
 }
-const ctxFor = (pages = S.pages) => ({ site: S.site, nav: S.nav, pages: pages.filter((p) => p.status !== 'draft'), redirects: S.redirects, linkRules: S.linkRules, assets: { css: '/assets/css/style.css', js: '/assets/js/main.js' } });
+const ctxFor = (pages = S.pages) => ({ site: S.site, nav: S.nav, pages: pages.filter((p) => p.status !== 'draft'), redirects: S.redirects, linkRules: S.linkRules, assets: { css: ['/assets/css/style.css', '/assets/css/v2.css'], js: '/assets/js/v2.js' } });
 function analyze() {
   const ctx = ctxFor(); const rendered = {}; const live = ctx.pages;
-  for (const p of live) rendered[p.url] = renderPage(p, ctx).html;
+  for (const p of live) if (!p.legacy) rendered[p.url] = renderPage(p, ctx).html;
   const graph = linkGraph(Object.fromEntries(Object.entries(rendered).filter(([u]) => !live.find((p) => p.url === u)?.noindex)));
-  const res = Object.fromEntries(live.map((p) => [p.url, auditPage(p, rendered[p.url], ctx, graph)]));
+  const res = Object.fromEntries(live.filter((p) => !p.legacy).map((p) => [p.url, auditPage(p, rendered[p.url], ctx, graph)]));
   return { ctx, rendered, graph, res };
 }
 
@@ -77,7 +77,7 @@ function renderNav() {
   }
 }
 function go(route, arg = null) { S.route = route; S.arg = arg; $('#side').classList.remove('open'); history.replaceState(null, '', '#' + route + (arg ? '/' + encodeURIComponent(arg) : '')); draw(); }
-const TITLES = { dashboard: 'Dashboard', pages: 'Pages & Posts', new: 'New Page', edit: 'Edit Page', home: 'Homepage', keywords: 'Keywords & Rankings', links: 'Internal Links', redirects: 'Redirects', omr: 'OMR Dashboard', omrsetup: 'OMR Quick Setup', messages: 'Messages', media: 'Media', settings: 'Settings & Menus', deploy: 'Deploy & Health' };
+const TITLES = { dashboard: 'Dashboard', pages: 'Pages & Posts', new: 'New Page', edit: 'Edit Page', home: 'Homepage', keywords: 'Keywords & Rankings', links: 'Internal Links', redirects: 'Redirects', omr: 'OMR Dashboard', omrflags: 'Deleted & Doubtful questions', omrsetup: 'OMR Quick Setup', messages: 'Messages', media: 'Media', settings: 'Settings & Menus', deploy: 'Deploy & Health' };
 function chips() {
   const g = $('#chipGh'), a = $('#chipApi');
   g.className = 'chip ' + (S.gh.token ? 'ok' : 'no'); g.textContent = 'GitHub: ' + (S.gh.token ? S.gh.repo : 'not connected'); g.onclick = connectModal;

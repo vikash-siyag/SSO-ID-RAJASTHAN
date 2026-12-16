@@ -1,6 +1,6 @@
 {
  "status": "published",
- "type": "tool",
+ "type": "app",
  "cluster": "omr",
  "author": "RajSSO Team",
  "datePublished": "2026-12-08",
@@ -19,6 +19,9 @@
  "icon": "🧾",
  "summary": "",
  "url": "/omr/cet/",
+ "exam": "cet",
+ "appTitle": "CET 2026 OMR Check",
+ "appSub": "RSSB CET Senior Secondary",
  "hub": false,
  "primaryKeyword": "cet 2026 omr check",
  "crumb": "CET 2026 OMR चेक",
@@ -32,7 +35,7 @@
   "cet senior secondary marks calculator",
   "cet 2026 rank"
  ],
- "body": "<div id=\"omr-app\" class=\"omr\" data-exam=\"cet\"><div class=\"hdr\"><div><b>OMR Answer Key चेकर</b><small>उत्तर भरें · अंक और रैंक देखें</small></div><button class=\"pill\" id=\"omr-out\" type=\"button\" style=\"display:none\">Sign out</button></div><div id=\"livep\"></div><div class=\"bd\" id=\"omr-v\"><noscript><p class=\"err\">इस टूल के लिए JavaScript चालू करना जरूरी है।</p></noscript><p class=\"muted\">लोड हो रहा है…</p></div></div><h2>CET 2026 Senior Secondary में अंक कैसे निकालें?</h2><p>राजस्थान कर्मचारी चयन बोर्ड (RSSB) की CET सीनियर सेकंडरी (12th Level) परीक्षा 1, 2 और 3 दिसंबर 2026 को कई शिफ्टों में हुई। चूंकि अलग-अलग शिफ्ट में अलग सेट/सीरीज़ आए, इसलिए सही सेट से उत्तर मिलाना जरूरी है। यह टूल आपके उत्तरों से सही शिफ्ट-सेट खुद पहचान लेता है और अनुमानित अंक व रैंक दिखाता है।</p><h2>स्टेप-बाय-स्टेप</h2><div class=\"timeline-steps\"><div class=\"step-item\"><div class=\"step-marker\">1</div><div class=\"step-body\"><h3>परीक्षा चुनें</h3><p>ऊपर टूल में अपनी परीक्षा चुनें और <strong>Application No. + जन्मतिथि</strong> डालें।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">2</div><div class=\"step-body\"><h3>सेट चुनें या अपने-आप पहचानने दें</h3><p>प्रश्न-पुस्तिका पर छपा सेट/सीरीज़ और सिंबल मिलाएं, या सीधे उत्तर भरें — वेबसाइट आपके उत्तरों से सेट खुद ढूंढ लेती है।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">3</div><div class=\"step-body\"><h3>बबल टैप करें</h3><p>अपनी OMR कॉपी सामने रखें और जो बबल भरा था वही टैप करें। 5 सवाल होते ही अगला स्क्रीन।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">4</div><div class=\"step-body\"><h3>जांचें और सेव करें</h3><p>सारे उत्तर एक बार OMR से मिलाकर Save दबाएं — अंक, सब्जेक्ट-वाइज़ विश्लेषण और रैंक तुरंत दिखेंगे।</p></div></div></div><h2>CET में ध्यान रखने वाली बातें</h2><ul><li>आवेदन संख्या और जन्मतिथि एडमिट कार्ड के अनुसार डालें — एडमिट कार्ड न मिले तो <a href=\"/blog/rajasthan-cet-12th-level-admit-card-2026-sso.html\">CET एडमिट कार्ड गाइड</a> देखें।</li><li>जिन प्रश्नों में OMR पर विकल्प E (उत्तर नहीं देना) भरा हो, उन्हें E ही चुनें।</li><li>शिफ्ट के अनुसार नॉर्मलाइजेशन लागू होने पर नॉर्मलाइज्ड अंक भी दिखेंगे।</li></ul><div class=\"callout callout-warning\"><div aria-hidden=\"true\">⚠️</div><div>यह अनौपचारिक (unofficial) उत्तर-मिलान है। अंतिम और आधिकारिक परिणाम केवल संबंधित भर्ती बोर्ड घोषित करता है; उत्तर-कुंजी बदलने पर अंक बदल सकते हैं।</div></div><p>RAS के लिए <a href=\"/omr/ras/\">RAS Pre OMR चेक</a> और बाकी जानकारी के लिए <a href=\"/omr/\">OMR चेकर होम</a> देखें।</p>",
+ "body": "<h2>CET 2026 Senior Secondary में अंक कैसे निकालें?</h2><p>राजस्थान कर्मचारी चयन बोर्ड (RSSB) की CET सीनियर सेकंडरी (12th Level) परीक्षा 1, 2 और 3 दिसंबर 2026 को कई शिफ्टों में हुई। चूंकि अलग-अलग शिफ्ट में अलग सेट/सीरीज़ आए, इसलिए सही सेट से उत्तर मिलाना जरूरी है। यह टूल आपके उत्तरों से सही शिफ्ट-सेट खुद पहचान लेता है और अनुमानित अंक व रैंक दिखाता है।</p><h2>स्टेप-बाय-स्टेप</h2><div class=\"timeline-steps\"><div class=\"step-item\"><div class=\"step-marker\">1</div><div class=\"step-body\"><h3>परीक्षा चुनें</h3><p>ऊपर टूल में अपनी परीक्षा चुनें और <strong>Application No. + जन्मतिथि</strong> डालें।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">2</div><div class=\"step-body\"><h3>अपनी शिफ्ट और पेपर सेट चुनें</h3><p>अपनी परीक्षा की शिफ्ट चुनें, फिर प्रश्न-पुस्तिका पर छपा सेट/सीरीज़ कोड और सिंबल मिलाकर अपना पेपर सेट चुनें — उसके बाद ही बबल भरे जाते हैं।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">3</div><div class=\"step-body\"><h3>बबल टैप करें</h3><p>अपनी OMR कॉपी सामने रखें और जो बबल भरा था वही टैप करें। 5 सवाल होते ही अगला स्क्रीन।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">4</div><div class=\"step-body\"><h3>जांचें और सेव करें</h3><p>सारे उत्तर एक बार OMR से मिलाकर Save दबाएं — अंक, सब्जेक्ट-वाइज़ विश्लेषण और रैंक तुरंत दिखेंगे।</p></div></div></div><h2>CET में ध्यान रखने वाली बातें</h2><ul><li>आवेदन संख्या और जन्मतिथि एडमिट कार्ड के अनुसार डालें — एडमिट कार्ड न मिले तो <a href=\"/blog/rajasthan-cet-12th-level-admit-card-2026-sso.html\">CET एडमिट कार्ड गाइड</a> देखें।</li><li>जिन प्रश्नों में OMR पर विकल्प E (उत्तर नहीं देना) भरा हो, उन्हें E ही चुनें।</li><li>शिफ्ट के अनुसार नॉर्मलाइजेशन लागू होने पर नॉर्मलाइज्ड अंक भी दिखेंगे।</li></ul><div class=\"callout callout-warning\"><div aria-hidden=\"true\">⚠️</div><div>यह अनौपचारिक (unofficial) उत्तर-मिलान है। अंतिम और आधिकारिक परिणाम केवल संबंधित भर्ती बोर्ड घोषित करता है; उत्तर-कुंजी बदलने पर अंक बदल सकते हैं।</div></div><p>RAS के लिए <a href=\"/omr/ras/\">RAS Pre OMR चेक</a> और बाकी जानकारी के लिए <a href=\"/omr/\">OMR चेकर होम</a> देखें।</p>",
  "faq": [
   {
    "q": "CET 2026 OMR चेक कब तक कर सकते हैं?",

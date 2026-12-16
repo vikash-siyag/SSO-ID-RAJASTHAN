@@ -9,6 +9,15 @@ Student page: **/omr/** (sab exams) • **/omr/ras/** • **/omr/cet/** (exam-sp
 3. **Answer keys:** har set ki key paste karein — `ABCDABCD…` (ek line) ya `1-A 2-C 3-B …`. Counter `150/150` hara hone par key poori. Subjects optional: `GK:1-30, Polity:31-60`.
 4. **Exam banayein:** keys poori hon to exam turant OPEN ho jata hai aur `/omr/` par dikhta hai. Adhuri keys ho to DRAFT rehta hai.
 
+## Student flow (/omr/, /omr/ras/, /omr/cet/)
+Verify (Application No. + DOB) → **shift chunein** → **paper set chunein (series + symbol)** → bubbles (5-5 sawal) → Check & Save → result (marks, ranks, analysis, PDF). Auto-detect ab default nahi; student ke paas chhota link rehta hai “mujhe set yaad nahi”.
+
+## Deleted & Doubtful (Admin → OMR Dashboard → 🚩 Deleted / Doubtful)
+Shift chunein → question numbers likh kar Deleted / Bonus / Doubtful lagayein, har doubtful sawal ka “kyun ye answer” note likhein → Save. Student ke result me “Deleted & doubtful” button se ye page khulta hai (har set ka question number ke saath). Deleted/Bonus badalne par “Rescore” poochha jata hai.
+
+## Community buttons
+Exam-wise: Dashboard → 🔗 Buttons (WhatsApp / Telegram / YouTube…) — result ke neeche aur save ke baad dikhte hain. Site-wide footer buttons: Settings → Footer buttons.
+
 ## Result ke waqt ka kaam (Admin → OMR Dashboard)
 | Kaam | Kahan |
 |---|---|

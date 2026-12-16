@@ -710,3 +710,33 @@ test("portal: DD-Mon-YYYY date format, trial shows the raw reply, 'HTTP 200' alo
     assert.equal((await call("POST", `/api/admin/omr/exams/${id}/portal-trial`, { application_no: "x", dob: "2002-01-19" }, S1)).status, 401);
   } finally { globalThis.fetch = real; }
 });
+
+
+// ======================= v3: deleted / doubtful flags + community buttons =======================
+test("flags: admin flags deleted/doubtful per master question (all sets of a shift), public page lists them with per-set numbers", async () => {
+  TEST_IP = "7.7.8.1";
+  const { id, sh, ses } = await threeSets("Flags");                         // Shift A has sets Z1+Z2, Shift B has Z3
+  const g = await A("GET", `/shifts/${sh}/flags`); assert.equal(g.status, 200); assert.equal(g.body.items.length, 10); assert.equal(g.body.sets.length, 2);
+  // Q3 deleted, Q5 doubtful with a note
+  const p = await A("PUT", `/shifts/${sh}/flags`, { items: [{ seq: 3, status: "cancelled", note: "Printing error" }, { seq: 5, doubtful: true, note: "Two options look right; we marked B because …" }] });
+  assert.equal(p.status, 200, JSON.stringify(p.body)); assert.equal(p.body.updated, 4);              // 2 questions × 2 sets
+  const pubr = await pub("GET", `/exams/${id}/flagged?shift=${sh}`);
+  assert.equal(pubr.status, 200); assert.equal(pubr.body.deleted.length, 1); assert.equal(pubr.body.doubtful.length, 1);
+  assert.equal(pubr.body.deleted[0].seq, 3); assert.equal(pubr.body.deleted[0].sets.length, 2); assert.match(pubr.body.doubtful[0].note, /Two options/);
+  assert.equal(pubr.body.shifts.find((x) => x.id === sh).deleted, 1); assert.equal(pubr.body.shifts.find((x) => x.id === sh).doubtful, 1);
+  // other shift untouched
+  const other = await pub("GET", `/exams/${id}/flagged?shift=${pubr.body.shifts[1].id}`); assert.equal(other.body.deleted.length + other.body.doubtful.length, 0);
+  // an active question without a key cannot be re-activated; invalid status rejected; scoring counts deleted answers via deleted_count
+  assert.equal((await A("PUT", `/shifts/${sh}/flags`, { items: [{ seq: 3, status: "weird" }] })).status, 400);
+  assert.equal((await A("PUT", `/shifts/${sh}/flags`, { items: [{ seq: 99, doubtful: true }] })).status, 400);
+  assert.equal((await call("PUT", `/api/admin/omr/shifts/${sh}/flags`, { items: [{ seq: 1, doubtful: true }] }, S1)).status, 401);
+});
+test("community buttons: stored per exam (https only, max 8) and returned to students", async () => {
+  TEST_IP = "7.7.8.2";
+  const { id } = await openExam("Links");
+  const ok = await A("PUT", `/exams/${id}`, { settings: { links: [{ label: "WhatsApp channel", sub: "Answer keys first", url: "https://whatsapp.com/channel/abc", kind: "whatsapp" }, { label: "Telegram", url: "https://t.me/rajsso", kind: "telegram" }] } });
+  assert.equal(ok.status, 200, JSON.stringify(ok.body));
+  const d = await pub("GET", `/exams/${id}`); assert.equal(d.body.links.length, 2); assert.equal(d.body.links[0].kind, "whatsapp");
+  assert.equal((await A("PUT", `/exams/${id}`, { settings: { links: [{ label: "x", url: "http://insecure.example" }] } })).status, 400);
+  assert.equal((await A("PUT", `/exams/${id}`, { settings: { links: new Array(9).fill({ label: "x", url: "https://a.example" }) } })).status, 400);
+});

@@ -22,7 +22,7 @@ export async function seed() {
     const ex = await A('POST', '/exams', { name, exam_date: date, total_questions: total, max_marks: total, correct_marks: 1, negative: '1/3', unattempted_marks: 0, has_option_e: e, e_marks: 0, qualify_percent: 40, verification_mode: 'auto', max_submissions: 3, result_visibility: 'full' });
     const id = ex.id; const shifts = [];
     for (const [sn, codes] of [['Shift 1 - Morning', [['A', '⭐'], ['B', '▲']]], ['Shift 2 - Afternoon', [['C', '●'], ['D', '■']]]]) {
-      const sh = (await A('POST', `/exams/${id}/shifts`, { name: sn, shift_date: date })).id;
+      const sh = (await A('POST', `/exams/${id}/shifts`, { name: sn, shift_date: date })).id; shifts.push(sh);
       for (const [code, symbol] of codes) {
         const se = (await A('POST', `/shifts/${sh}/series`, { code, symbol })).id;
         const rnd = crypto.createHash('sha256').update(name + code).digest();
@@ -31,7 +31,8 @@ export async function seed() {
         await A('POST', `/series/${se}/import`, { format: 'csv', data: csv, commit: true });
       }
     }
-    await A('PUT', `/exams/${id}`, { settings: { show_on_home: true, home_title: name } });
+    await A('PUT', `/exams/${id}`, { settings: { show_on_home: true, home_title: name, links: [{ label: 'WhatsApp channel', sub: 'Answer keys & result updates first', url: 'https://whatsapp.com/channel/demo', kind: 'whatsapp' }, { label: 'Telegram', sub: 'All Rajasthan exam news', url: 'https://t.me/demo', kind: 'telegram' }] } });
+    if (id === 2) await A('PUT', `/shifts/${shifts[0] || 3}/flags`, { items: [{ seq: 3, status: 'cancelled', note: 'Question printed with a missing option — treated as deleted for everyone.' }, { seq: 5, doubtful: true, note: 'Two options are defensible. We marked the most likely one; if the board key differs, marks are recalculated automatically.' }] });
     await A('PUT', `/exams/${id}/status`, { status: 'open' });
   }
 }

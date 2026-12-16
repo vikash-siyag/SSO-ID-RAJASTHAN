@@ -9,6 +9,7 @@ const maskName = (n) => { const p = String(n || "Student").trim().split(/\s+/); 
 const dobOk = (s) => { if (!/^\d{4}-\d{2}-\d{2}$/.test(s)) return false; const d = new Date(s + "T00:00:00Z"); if (Number.isNaN(+d) || d.toISOString().slice(0, 10) !== s) return false; const y = d.getUTCFullYear(); return y >= 1940 && y <= new Date().getUTCFullYear() - 14; };
 const cleanId = (s, min, max) => { const v = String(s || "").trim().toUpperCase().replace(/\s+/g, ""); return v.length >= min && v.length <= max && /^[A-Z0-9\/\-]+$/.test(v) ? v : null; };
 
+const linksOf = (st) => { try { const a = JSON.parse((st && st.links_json) || "[]"); return Array.isArray(a) ? a : []; } catch { return []; } };
 function publicExam(e) {
   return {
     id: e.id, name: e.name, exam_date: e.exam_date, description: e.description, instructions: e.instructions, status: e.status,
@@ -57,6 +58,22 @@ export async function studentRoutes(c) {
     return ok({ exams: out, signed_in: !!u });
   }
 
+  // ---- deleted & doubtful questions (public) ----
+  r = path.match(/^\/api\/omr\/exams\/(\d+)\/flagged$/);
+  if (r && m === "GET") {
+    const e = await c.getExam(num(r[1])); if (!e || !["open", "closed"].includes(e.status) || e.result_visibility === "hidden") return bad("Not available", 404);
+    const shifts = (await DB.prepare("SELECT id,name,shift_date FROM omr_shifts WHERE exam_id=? AND is_active=1 ORDER BY sort_order,id").bind(e.id).all()).results;
+    const cnt = (await DB.prepare("SELECT se.shift_id sid, COUNT(DISTINCT CASE WHEN q.status!='active' THEN q.seq END) del, COUNT(DISTINCT CASE WHEN q.doubtful=1 AND q.status='active' THEN q.seq END) dbt FROM omr_questions q JOIN omr_series se ON se.id=q.series_id WHERE se.exam_id=? AND se.is_active=1 GROUP BY se.shift_id").bind(e.id).all()).results;
+    const list = shifts.map((s2, i) => { const x = cnt.find((y) => y.sid === s2.id) || {}; return { id: s2.id, no: i + 1, name: s2.name, date: s2.shift_date, deleted: x.del || 0, doubtful: x.dbt || 0 }; });
+    const sel = list.find((x) => x.id === num(c.url.searchParams.get("shift"), 0)) || list[0]; if (!sel) return ok({ exam: publicExam(e), shifts: [], shift: null, deleted: [], doubtful: [] });
+    const sets = (await DB.prepare("SELECT id,COALESCE(set_label,'Series '||COALESCE(display_code,code)) label FROM omr_series WHERE shift_id=? AND is_active=1 ORDER BY id").bind(sel.id).all()).results;
+    const rows = (await DB.prepare("SELECT q.seq,q.qno,q.series_id,q.question_text,q.opt_a,q.opt_b,q.opt_c,q.opt_d,q.correct,q.status,q.doubtful,q.note FROM omr_questions q WHERE q.series_id IN (SELECT id FROM omr_series WHERE shift_id=? AND is_active=1) AND (q.status!='active' OR q.doubtful=1) ORDER BY q.seq,q.series_id").bind(sel.id).all()).results;
+    const by = new Map();
+    for (const x of rows) { let it = by.get(x.seq); if (!it) { it = { seq: x.seq, status: x.status, text: x.question_text || "", options: { A: x.opt_a, B: x.opt_b, C: x.opt_c, D: x.opt_d }, ref_set: (sets.find((y) => y.id === x.series_id) || {}).label, answer: x.correct, note: x.note || "", sets: [] }; by.set(x.seq, it); } if (!it.note && x.note) it.note = x.note; it.sets.push({ label: (sets.find((y) => y.id === x.series_id) || {}).label, qno: x.qno, correct: x.correct }); }
+    const all = [...by.values()];
+    return ok({ exam: publicExam(e), shifts: list, shift: sel, deleted: all.filter((x) => x.status !== "active"), doubtful: all.filter((x) => x.status === "active"), links: linksOf(await getSt(e.id)) });
+  }
+
   // ---- exam detail (public; personal parts only when signed in) ----
   r = path.match(/^\/api\/omr\/exams\/(\d+)$/);
   if (r && m === "GET") {
@@ -64,7 +81,7 @@ export async function studentRoutes(c) {
     const shifts = (await DB.prepare("SELECT id,name,shift_date FROM omr_shifts WHERE exam_id=? AND is_active=1 ORDER BY sort_order,id").bind(e.id).all()).results;
     const v = await myVer(e.id), s2 = await mySub(e.id), d = u ? await DB.prepare("SELECT series_id,paper_confirmed_at FROM omr_drafts WHERE exam_id=? AND user_id=?").bind(e.id, u.id).first() : null;
     const st = await getSt(e.id);
-    return ok({ signed_in: !!u, verify: verifyInfo(e, st), files_enabled: !!env.FILES, exam: publicExam(e), shifts, verification: verInfo(v), submission_id: s2 ? s2.id : null, attempts: s2 ? { used: s2.attempts_used, max: e.max_submissions } : null, draft: d ? { series_id: d.series_id, confirmed: !!d.paper_confirmed_at } : null });
+    return ok({ signed_in: !!u, verify: verifyInfo(e, st), files_enabled: !!env.FILES, exam: publicExam(e), shifts, verification: verInfo(v), submission_id: s2 ? s2.id : null, attempts: s2 ? { used: s2.attempts_used, max: e.max_submissions } : null, draft: d ? { series_id: d.series_id, confirmed: !!d.paper_confirmed_at } : null, links: linksOf(st) });
   }
 
   // ---- live numbers for the home screen (public, cached 5 minutes) ----
@@ -428,7 +445,8 @@ export async function studentRoutes(c) {
       set: { source: s.set_source, changes_left: Math.max(0, e.max_set_changes - s.set_changes), max_changes: e.max_set_changes },
       shift_info: { no: shiftNo || null, of: shiftRows.length, date: (shiftRows.find((x) => x.id === s.shift_id) || {}).shift_date || null },
       breakdown: { correct_each: e.correct_marks, negative_each: Math.round(negEach * 1e4) / 1e4, negative_expr: e.negative_den === 1 ? String(e.negative_num) : `${e.negative_num}/${e.negative_den}`, qualify_marks: Math.round((s.max_marks * e.qualify_percent) / 100 * 100) / 100 },
-      saves,
+      saves, links: linksOf(await getSt(e.id)),
+      deleted_count: (await DB.prepare("SELECT COUNT(*) n FROM omr_answers WHERE submission_id=? AND result IN ('cancelled','bonus')").bind(s.id).first()).n,
       student_name: e.export_show_name ? v?.name : null,
       shift: sh?.name, shift_id: s.shift_id, series: se, submission_valid: !!s.is_valid, attempts: { used: s.attempts_used, max: e.max_submissions, can_edit: s.attempts_used < e.max_submissions && e.status === "open" },
       summary: { total_questions: s.total_questions, correct: s.correct_count, wrong: s.wrong_count, unattempted: s.unattempted_count, option_e: s.e_count, positive_marks: s.positive_marks, negative_marks: s.negative_marks, raw_score: s.raw_score, normalization_marks: s.norm_adjustment, normalized_score: s.normalized_score, final_score: s.final_score, max_marks: s.max_marks, percentage: s.percentage, qualified: !!s.qualified, qualify_percent: e.qualify_percent, qualify_basis: e.qualify_basis, normalization_applied: s.normalized_score !== null },

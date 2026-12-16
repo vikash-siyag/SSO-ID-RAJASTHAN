@@ -1,5 +1,8 @@
 # Deploy guide — rajsso.in (Cloudflare Workers + GitHub)
 
+> **v3 note — original pages are protected.** `legacy/` folder me aapki purani site ke HTML pages (home, blogs, guides, about, contact, legal) **byte-for-byte original** hain aur waise hi serve hote hain. Sirf naye pages (`sso-rajasthan-gov-in`, helpdesk, employee, JDA, `/omr/…`) naye template par hain. `legacy/` ki files ko GitHub me hi edit karein.
+
+
 Aapke Cloudflare account me **`rajsso-db` (D1)** pehle se ban chuka hai (id `wrangler.toml` me likhi hai). Purana `rajasthan-exam-db` touch nahi hua.
 
 ## A. GitHub par code daalein

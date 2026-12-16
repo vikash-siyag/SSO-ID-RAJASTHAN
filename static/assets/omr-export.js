@@ -2,7 +2,7 @@
    a tiny PDF writer embeds the JPEG page images. Works offline in the browser; buildPDF() is also unit-tested in Node. */
 (function (root) {
   "use strict";
-  var SITE = "Rajasthan Exam Preparation", URLTXT = "https://rajasthan-exam-preparation.pages.dev";
+  var SITE = "RajSSO · OMR Checker", URLTXT = "www.rajsso.in/omr/";
 
   function enc(s) { var o = new Uint8Array(s.length); for (var i = 0; i < s.length; i++) o[i] = s.charCodeAt(i) & 255; return o; }
   function concat(parts) { var n = 0, i; for (i = 0; i < parts.length; i++) n += parts[i].length; var out = new Uint8Array(n), p = 0; for (i = 0; i < parts.length; i++) { out.set(parts[i], p); p += parts[i].length; } return out; }
@@ -39,7 +39,7 @@
     if (root.document && root.document.fonts) { try { await Promise.all([root.document.fonts.load("600 30px Hind"), root.document.fonts.load("700 30px Rajdhani")]); } catch (e) {} }
     var S = data.summary, E = data.exam, W = 1080, pad = 48, y = 0;
     var cv = document.createElement("canvas"); cv.width = W; cv.height = 4200; var g = cv.getContext("2d");
-    var INK = "#1C2541", MAR = "#8E2A3B", GOLD = "#C89B3C", SOFT = "#4A5378", LINE = "#D9CBA6", GOOD = "#3E7A4F", BAD = "#B4402B";
+    var INK = "#1C2541", MAR = "#0F2942", GOLD = "#EA580C", SOFT = "#4A5378", LINE = "#D9CBA6", GOOD = "#3E7A4F", BAD = "#B4402B";
     g.fillStyle = "#FBF8F0"; g.fillRect(0, 0, W, cv.height);
     var F = function (w, s, f) { g.font = w + " " + s + "px " + (f || "Hind, 'Noto Sans Devanagari', system-ui, sans-serif"); };
     var T = function (t, x, yy, col, al) { g.fillStyle = col || INK; g.textAlign = al || "left"; g.fillText(String(t), x, yy); };
@@ -110,7 +110,7 @@
     var A = answers.slice().sort(function (a, b) { return a.qno - b.qno; }), n = A.length, cols = 4, per = Math.ceil(n / cols), W = 1400, pad = 36, gap = 14, colW = (W - 2 * pad - (cols - 1) * gap) / cols, rowH = 40, top = 300;
     var opts = data.exam && data.exam.marking && data.exam.marking.has_option_e ? ["A", "B", "C", "D", "E"] : ["A", "B", "C", "D"];
     var cv = document.createElement("canvas"); cv.width = W; cv.height = top + per * rowH + 150; var g = cv.getContext("2d");
-    var INK = "#1C2541", MAR = "#8E2A3B", GOLD = "#C89B3C", SOFT = "#4A5378", BL = "#1e3a8a", OKC = "#059669", BADC = "#dc2626", BLU = "#2563eb";
+    var INK = "#1C2541", MAR = "#0F2942", GOLD = "#EA580C", SOFT = "#4A5378", BL = "#1e3a8a", OKC = "#059669", BADC = "#dc2626", BLU = "#2563eb";
     g.fillStyle = "#FBF8F0"; g.fillRect(0, 0, W, cv.height);
     g.fillStyle = MAR; g.fillRect(0, 0, W, 120); g.fillStyle = GOLD; g.fillRect(0, 120, W, 8);
     g.textBaseline = "alphabetic"; g.fillStyle = "#fff"; g.font = "700 40px Rajdhani, Hind, sans-serif"; g.textAlign = "left"; g.fillText(SITE, pad, 60);

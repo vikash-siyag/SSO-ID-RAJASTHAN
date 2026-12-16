@@ -1,6 +1,7 @@
 // Post-build crawl of dist/: node tests/seo-audit.mjs   (exit 1 on any failure)
 import fs from 'node:fs'; import path from 'node:path';
 const DIST = new URL('../dist/', import.meta.url).pathname; const BASE = 'https://www.rajsso.in';
+const LEGACY = new Set(fs.readdirSync(new URL('../content/pages/', import.meta.url)).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync(new URL('../content/pages/' + f, import.meta.url), 'utf8'))).filter((p) => p.legacy).map((p) => p.url));
 const files = []; (function w(d) { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); e.isDirectory() ? (!p.includes('/admin') && w(p)) : p.endsWith('.html') && files.push(p); } })(DIST);
 const urlOf = (f) => '/' + path.relative(DIST, f).replace(/index\.html$/, '');
 let fail = 0; const bad = (m) => { fail++; console.log('✗', m); };
@@ -9,6 +10,7 @@ const titles = new Map(); const exists = (u) => fs.existsSync(DIST + (u.endsWith
 let checked = 0;
 for (const f of files) {
   const u = urlOf(f); const h = fs.readFileSync(f, 'utf8'); checked++;
+  if (LEGACY.has(u)) { const ni = /name="robots" content="noindex/.test(h); if (ni && inMap.has(BASE + u)) bad(`${u}: noindex page in sitemap`); if (!ni && !inMap.has(BASE + u)) bad(`${u}: missing from sitemap`); continue; }
   const noindex = /name="robots" content="noindex/.test(h);
   const canon = (h.match(/<link rel="canonical" href="([^"]+)"/) || [])[1];
   if (!noindex && canon !== BASE + u) bad(`${u}: canonical ${canon}`);

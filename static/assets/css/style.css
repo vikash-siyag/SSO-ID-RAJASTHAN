@@ -1449,3 +1449,6 @@ html, body { max-width: 100%; overflow-x: clip; }
 .guide-article { overflow-wrap: anywhere; }
 .guide-article img, .guide-article iframe { max-width: 100%; height: auto; }
 .guide-article code { white-space: normal; word-break: break-word; }
+
+.omr-promo{margin-top:18px;border-top:4px solid var(--accent)}.omr-promo-btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.omr-promo-btns .btn{flex:1 1 150px;text-align:center;text-decoration:none;padding:13px 16px;border-radius:12px;font-weight:700}.omr-promo-all{flex:1 1 100%;color:var(--primary);font-weight:700;text-decoration:none}

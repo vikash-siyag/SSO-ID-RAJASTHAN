@@ -130,7 +130,7 @@ export async function adminRoutes(c) {
           const nokey = qs.filter((x) => x.status === "active" && !x.correct).map((x) => x.qno); if (nokey.length) errors.push(`${tag}: answer key missing for Q${nokey.slice(0, 15).join(", Q")}`);
           const nosub = qs.filter((x) => !x.subject_id).map((x) => x.qno); if (nosub.length) errors.push(`${tag}: subject not mapped for Q${nosub.slice(0, 15).join(", Q")}`);
           const sum = qs.reduce((t, x) => t + (x.marks ?? e.correct_marks), 0);
-          if (Math.abs(sum - e.max_marks) > 0.001) errors.push(`${tag}: question marks add up to ${sum}, but maximum marks is ${e.max_marks}`);
+          if (Math.abs(sum - e.max_marks) > 0.001) errors.push(`${tag}: question marks add up to ${sum}, but maximum marks is ${e.max_marks} (tip: correct marks can be a fraction, e.g. 4/3 for 200 marks over 150 questions)`);
         }
         if (!s.preview_key) warnings.push(`${tag}: no first-page preview uploaded - students cannot visually confirm this paper`);
       }

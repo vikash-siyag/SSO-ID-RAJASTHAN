@@ -75,14 +75,14 @@ export async function portalVerify(DB, examId, st, p) {
   try { text = (await res.text()).slice(0, 2000000); } catch {}
   if (res.status >= 500) return { error: "The official portal is not reachable right now. Please try again later.", status: 502 };
   // Read from the visible text (tags/scripts removed, &nbsp; decoded, spaces collapsed) so patterns match what the debug preview shows.
-  const plain = decodeEntities(text.replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<style[\s\S]*?<\/style>/gi, " ").replace(/<[^>]*>/g, " ")).replace(/\s+/g, " ").trim();
+  const plain = decodeEntities(decodeEntities(text.replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<style[\s\S]*?<\/style>/gi, " ").replace(/<[^>]*>/g, " "))).replace(/\s+/g, " ").trim();
   const has = (needle) => needle && plain.toLowerCase().includes(String(needle).toLowerCase());
   let good = res.ok; if (st.portal_success_text) good = res.ok && has(st.portal_success_text);
   if (good && st.portal_fail_text && has(st.portal_fail_text)) good = false;
   const details = extractDetails(plain, st.portal_parse);
   // Safety: with no success text configured, success needs at least a name read from the reply (never trust "HTTP 200" alone).
   if (!st.portal_success_text && !details.name) good = false;
-  if (p.debug) return { ok: good, debug: { status: res.status, content_type: ct, final_url: res.url, details, text_preview: text.replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<style[\s\S]*?<\/style>/gi, " ").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim().slice(0, 2500), html_preview: text.slice(0, 2500) } };
+  if (p.debug) return { ok: good, debug: { status: res.status, content_type: ct, final_url: res.url, details, text_preview: plain.slice(0, 2500), html_preview: text.slice(0, 2500) } };
   if (!good) return { error: "The official portal did not accept these details. Check the application number, date of birth and captcha, then try again.", status: 422 };
   return { ok: true, details };
 }

@@ -1,0 +1,63 @@
+{
+ "url": "/omr/ras-pre-exam-2026/",
+ "type": "app",
+ "status": "published",
+ "cluster": "omr",
+ "exam": "1",
+ "appTitle": "RAS PRE EXAM 2026 OMR Check",
+ "appSub": "RajSSO OMR Checker",
+ "primaryKeyword": "ras pre exam 2026 omr check",
+ "crumb": "RAS PRE EXAM 2026 OMR चेक",
+ "title": "RAS PRE EXAM 2026 OMR Check: Answer Key, Marks & Rank",
+ "h1": "RAS PRE EXAM 2026 OMR Check – उत्तर मिलाएं, अंक और रैंक देखें",
+ "description": "RAS PRE EXAM 2026 के अपने उत्तर OMR से मिलाएं। शिफ्ट व पेपर सेट चुनें, निगेटिव मार्किंग सहित अनुमानित अंक, सब्जेक्ट-वाइज़ विश्लेषण और लाइव रैंक देखें — मोबाइल पर आसान।",
+ "keywords": [
+  "ras pre exam 2026 omr check",
+  "ras pre exam 2026 answer key check",
+  "ras pre exam 2026 marks calculator",
+  "ras pre exam 2026 rank predictor",
+  "ras pre exam 2026 result 2026"
+ ],
+ "author": "RajSSO Team",
+ "datePublished": "2026-12-20",
+ "dateModified": "2026-12-20",
+ "ticker": "OMR चेकर: उत्तर मिलाएं, अंक और रैंक देखें",
+ "tickerBadge": "OMR चेकर",
+ "cta": false,
+ "sidebar": false,
+ "icon": "🧾",
+ "summary": "",
+ "extraCss": [
+  "/assets/omr.css"
+ ],
+ "extraJs": [
+  "/assets/omr-export.js",
+  "/assets/omr.js"
+ ],
+ "body": "<h2>RAS PRE EXAM 2026 में अपने अंक कैसे जानें?</h2><p>RAS PRE EXAM 2026 देने के बाद हर अभ्यर्थी जानना चाहता है कि उसके कितने अंक बने और रैंक कहां होगी। ऊपर का टूल आपके भरे हुए उत्तर उत्तर-कुंजी से मिलाकर <strong>सही-गलत, निगेटिव मार्किंग, अनुमानित अंक और रैंक</strong> बता देता है — बिना अलग अकाउंट बनाए। अपनी OMR शीट PDF/JPG में डाउनलोड भी कर सकते हैं।</p><h2>RAS PRE EXAM 2026 OMR चेक: स्टेप-बाय-स्टेप</h2><div class=\"timeline-steps\"><div class=\"step-item\"><div class=\"step-marker\">1</div><div class=\"step-body\"><h3>परीक्षा चुनें</h3><p>ऊपर टूल में अपनी परीक्षा चुनें और <strong>Application No. + जन्मतिथि</strong> डालें।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">2</div><div class=\"step-body\"><h3>अपनी शिफ्ट और पेपर सेट चुनें</h3><p>अपनी शिफ्ट चुनें, फिर प्रश्न-पुस्तिका पर छपा सेट/सीरीज़ कोड और सिंबल मिलाकर सेट चुनें।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">3</div><div class=\"step-body\"><h3>बबल टैप करें</h3><p>अपनी OMR कॉपी सामने रखकर वही बबल टैप करें जो आपने भरा था। एक स्क्रीन पर 30 प्रश्न, ऑटो-सेव ड्राफ्ट।</p></div></div><div class=\"step-item\"><div class=\"step-marker\">4</div><div class=\"step-body\"><h3>जांचें और सेव करें</h3><p>“Review / Submit” दबाएं — अंक, सब्जेक्ट-वाइज़ विश्लेषण और रैंक तुरंत दिखेंगे।</p></div></div></div><h2>टूल की खास बातें</h2><ul><li>एक स्क्रीन पर 30 प्रश्न, असली OMR शीट जैसा लेआउट</li><li>शिफ्ट और पेपर सेट की पुष्टि, फिर सही उत्तर-कुंजी से मिलान</li><li>ओवरऑल, शिफ्ट और श्रेणी-वाइज़ लाइव रैंक</li><li>Deleted और doubtful प्रश्नों की सूची कारण सहित</li><li>OMR व विश्लेषण PDF/JPG डाउनलोड</li></ul><div class=\"callout callout-warning\"><div aria-hidden=\"true\">⚠️</div><div>यह अनौपचारिक (unofficial) उत्तर-मिलान है। अंतिम परिणाम केवल संबंधित भर्ती बोर्ड घोषित करता है; उत्तर-कुंजी बदलने पर अंक बदल सकते हैं।</div></div><p>अन्य परीक्षाओं के लिए <a href=\"/omr/\">सभी OMR चेकर</a> देखें। आवेदन और एडमिट कार्ड के लिए <a href=\"/blog/sso-login-recruitment-portal.html\">भर्ती पोर्टल गाइड</a> पढ़ें।</p>",
+ "faq": [
+  {
+   "q": "RAS PRE EXAM 2026 का OMR चेक कैसे करें?",
+   "a": "टूल में परीक्षा चुनें, Application No. और जन्मतिथि डालें, अपनी शिफ्ट व पेपर सेट चुनें, बबल भरें और Review / Submit दबाएं। अंक और रैंक तुरंत दिखेंगे।"
+  },
+  {
+   "q": "क्या यह रिजल्ट आधिकारिक है?",
+   "a": "नहीं, यह उत्तर-कुंजी पर आधारित अनुमानित स्कोर और रैंक है। आधिकारिक परिणाम केवल भर्ती बोर्ड घोषित करता है।"
+  },
+  {
+   "q": "क्या निगेटिव मार्किंग जुड़ती है?",
+   "a": "हां, परीक्षा की मार्किंग स्कीम के अनुसार गलत उत्तरों के निगेटिव अंक काटे जाते हैं और पूरा हिसाब रिजल्ट में दिखता है।"
+  },
+  {
+   "q": "अगर सेट गलत चुन लिया तो?",
+   "a": "रिजल्ट पेज पर “Not your set? Choose your own” से सही शिफ्ट और सेट चुनकर दोबारा देख सकते हैं (सीमित बार)।"
+  },
+  {
+   "q": "क्या मैं अपनी OMR का PDF डाउनलोड कर सकता हूं?",
+   "a": "हां, रिजल्ट पेज से अपनी OMR शीट और विश्लेषण PDF या JPG में डाउनलोड करें।"
+  }
+ ],
+ "related": [
+  "/omr/"
+ ]
+}

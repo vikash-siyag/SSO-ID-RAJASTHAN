@@ -34,5 +34,12 @@
   "features": {
     "omr": true
   },
-  "community": []
+  "community": [
+    {
+      "kind": "whatsapp",
+      "label": "Join Our WhatsApp Channel",
+      "sub": "",
+      "url": "https://whatsapp.com/channel/0029VakeA0R9cDDgbyx0Al3j"
+    }
+  ]
 }

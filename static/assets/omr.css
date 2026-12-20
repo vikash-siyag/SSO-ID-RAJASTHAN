@@ -230,3 +230,19 @@ body.omr-page{display:block!important}.o-app{width:100%}
 /* once the student starts, only the tool is shown (SEO text stays in the HTML for search engines) */
 body.omr-in .o-about{display:none}
 @media (max-width:420px){.o-app{font-size:13.5px}.ob{max-width:30px}.o-app .tiles{gap:6px}}
+
+/* ---- v3 polish: rajsso palette, softer cards, clearer tap targets ---- */
+.omr .card{border-radius:16px;border:1px solid var(--o-line);box-shadow:0 2px 10px rgba(15,41,66,.06)}
+.omr .btn{border-radius:12px;min-height:46px;font-weight:700;transition:transform .08s,box-shadow .15s}.omr .btn:active{transform:scale(.98)}
+.omr .btn.big{min-height:52px;font-size:17px;background:linear-gradient(135deg,var(--o-acc),#c2410c);color:#fff;border:0;box-shadow:0 6px 16px rgba(234,88,12,.28)}
+.omr input,.omr select{min-height:48px;border-radius:12px;border:1.5px solid var(--o-line);font-size:16px}.omr input:focus,.omr select:focus{outline:0;border-color:var(--o-pri);box-shadow:0 0 0 3px rgba(15,41,66,.12)}
+.omr .heroform{background:linear-gradient(135deg,var(--o-pri),#1e3a8a);color:#fff;border-radius:16px;padding:18px 18px 16px;border-bottom:4px solid #f59e0b}
+.omr .heroform h2,.omr .heroform p{color:#fff;margin:0 0 6px}.omr .heroform p{opacity:.9;font-size:14px}
+.omr .ci{border-radius:12px;border:1.5px dashed var(--o-line);background:#fff}.omr .ci img{max-height:54px;max-width:100%}
+.omr .capwait{display:flex;align-items:center;gap:10px;color:var(--o-pri);font-weight:600;font-size:14px;padding:6px 10px}
+.omr .spin{width:18px;height:18px;border:3px solid #cbd5e1;border-top-color:var(--o-acc);border-radius:50%;animation:ospin .8s linear infinite;flex:none}@keyframes ospin{to{transform:rotate(360deg)}}
+.omr .omrfold{padding:0;overflow:hidden}.omr .omrfold>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px;font-weight:800;color:var(--o-pri);background:var(--o-sub)}
+.omr .omrfold>summary::-webkit-details-marker{display:none}.omr .omrfold>summary em{font-style:normal;font-size:12.5px;font-weight:600;color:#fff;background:var(--o-pri);padding:4px 11px;border-radius:999px}
+.omr .omrfold[open]>summary em{background:var(--o-acc)}.omr .omrfold[open]>summary em::after{content:" ▴"}.omr .omrfold:not([open])>summary em::after{content:" ▾"}
+.omr .omrfold>*:not(summary){margin-left:14px;margin-right:14px}.omr .omrfold>*:last-child{margin-bottom:14px}.omr .omrfold>.meta{margin-top:12px}
+@media(max-width:640px){.omr .vform .btn.big{position:sticky;bottom:10px;z-index:4}}

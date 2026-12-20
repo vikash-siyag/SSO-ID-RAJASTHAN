@@ -15,6 +15,12 @@ Verify (Application No. + DOB) → **shift chunein** → **paper set chunein (se
 ## Deleted & Doubtful (Admin → OMR Dashboard → 🚩 Deleted / Doubtful)
 Shift chunein → question numbers likh kar Deleted / Bonus / Doubtful lagayein, har doubtful sawal ka “kyun ye answer” note likhein → Save. Student ke result me “Deleted & doubtful” button se ye page khulta hai (har set ka question number ke saath). Deleted/Bonus badalne par “Rescore” poochha jata hai.
 
+## Exam-wise SEO page (Google me exam ke naam se aane ke liye)
+Dashboard → exam card → **🔍 SEO page** → naam/slug check karke “Create & Publish” (GitHub connect chahiye). Isse `/omr/<slug>/` par us exam ka alag page banta hai (title, description, FAQ, structured data, sitemap) jisme wahi OMR tool khulta hai. RAS aur CET ke pages pehle se bane hain. Naya exam banate hi ye button daba dein, phir Search Console me us URL par “Request indexing”.
+
+## Download (PDF / JPG)
+Student ke “Result PDF/JPG” me uski bhari hui OMR sheet aur “Analysis PDF/JPG” me right/wrong ke saath OMR sheet aati hai — A4 par 6 columns × 25 rows (5-5 ke block), RajSSO logo aur naam ke saath; application number/DOB nahi hota.
+
 ## Community buttons
 Exam-wise: Dashboard → 🔗 Buttons (WhatsApp / Telegram / YouTube…) — result ke neeche aur save ke baad dikhte hain. Site-wide footer buttons: Settings → Footer buttons.
 

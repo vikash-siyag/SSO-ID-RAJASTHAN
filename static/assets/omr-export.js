@@ -140,6 +140,72 @@
     return cv;
   }
 
+  // ---- RajSSO logo (vector, no image file needed) ----
+  function drawLogo(g, x, y, sz) {
+    g.save(); g.translate(x, y); g.scale(sz / 64, sz / 64);
+    var gr = g.createLinearGradient(0, 0, 64, 64); gr.addColorStop(0, "#0f2942"); gr.addColorStop(1, "#1e3a8a");
+    g.fillStyle = gr; g.fill(new Path2D("M32 4 56 13v17c0 15-10 26-24 30C18 56 8 45 8 30V13z"));
+    g.fillStyle = "#fff"; g.font = "800 26px Arial, sans-serif"; g.textAlign = "center"; g.textBaseline = "alphabetic"; g.fillText("R", 32, 42);
+    g.fillStyle = "#ea580c"; g.beginPath(); g.arc(32, 48, 3, 0, Math.PI * 2); g.fill(); g.restore();
+  }
+
+  // ---- OMR-sheet format (6 columns x 25 rows, blocks of five, A-D bubbles) with the student's marks.
+  //      analysis:false -> what the student marked (black); analysis:true -> green right / red wrong / blue E, green ring = key. ----
+  async function renderOMR(data, answers, opt) {
+    opt = opt || {}; var an = !!opt.analysis;
+    if (root.document && root.document.fonts) { try { await Promise.all([root.document.fonts.load("600 24px Hind"), root.document.fonts.load("700 24px Rajdhani")]); } catch (e) {} }
+    var S = data.summary || {}, E = data.exam || {}, mk = E.marking || {}, hasE = !!mk.has_option_e, opts = hasE ? ["A", "B", "C", "D", "E"] : ["A", "B", "C", "D"];
+    var A = (answers || []).slice().sort(function (a, b) { return a.qno - b.qno; });
+    if (!A.length) { var tq = S.total_questions || E.total_questions || 0; for (var q = 1; q <= tq; q++) A.push({ qno: q, selected: null }); }
+    var n = A.length, per = Math.max(5, Math.ceil(n / 6 / 5) * 5), cols = Math.max(1, Math.ceil(n / per));
+    var W = 1240, M = 36, gap = 10, colW = (W - 2 * M - (cols - 1) * gap) / cols, rowH = 43, blk = 12, gridTop = 480;
+    var H = gridTop + 34 + per * rowH + (Math.ceil(per / 5) - 1) * blk + 108;
+    var cv = document.createElement("canvas"); cv.width = W; cv.height = H; var g = cv.getContext("2d"); g.textBaseline = "alphabetic";
+    var INK = "#111827", NAVY = "#0F2942", ORG = "#EA580C", SOFT = "#4B5563", PINK = "#D6336C", OK = "#059669", BAD = "#DC2626", BLU = "#2563EB";
+    g.fillStyle = "#fff"; g.fillRect(0, 0, W, H); g.strokeStyle = INK; g.lineWidth = 2.5; g.strokeRect(18, 18, W - 36, H - 36);
+    function T(t, x, y, f, col, al) { g.font = f; g.fillStyle = col || INK; g.textAlign = al || "left"; g.fillText(String(t), x, y); }
+    // header
+    drawLogo(g, M + 10, 38, 92); T("RajSSO", M + 118, 86, "800 56px Rajdhani, Hind, Arial, sans-serif", NAVY); T("OMR CHECKER · www.rajsso.in/omr", M + 120, 122, "600 22px Hind, sans-serif", SOFT);
+    var pill = an ? "OMR ANSWER ANALYSIS" : "YOUR OMR SHEET"; g.fillStyle = ORG; var pw = 22 + pill.length * 13; g.beginPath(); g.roundRect ? g.roundRect(W - M - pw, 46, pw, 40, 20) : g.rect(W - M - pw, 46, pw, 40); g.fill(); T(pill, W - M - pw / 2, 74, "700 22px Rajdhani, Hind, sans-serif", "#fff", "center");
+    T("PREDICTED · UNOFFICIAL", W - M, 118, "600 20px Hind, sans-serif", SOFT, "right");
+    g.fillStyle = ORG; g.fillRect(M, 150, W - 2 * M, 5);
+    T(String(E.name || "").slice(0, 60), M, 196, "700 36px Rajdhani, Hind, sans-serif", INK);
+    // candidate box + result box
+    var bx = M, by = 216, bh = 230, lw = Math.round((W - 2 * M) * 0.54), rw = W - 2 * M - lw - 12;
+    g.strokeStyle = INK; g.lineWidth = 2; g.strokeRect(bx, by, lw, bh); g.strokeRect(bx + lw + 12, by, rw, bh);
+    var sc = data.series || {}, rows = [["Name", data.student_name || ""], ["Shift", data.shift || ""], ["Paper set", (sc.set_label ? sc.set_label + " · " : "") + "Series " + (sc.code || "-") + (sc.symbol ? "  " + sc.symbol : "")], ["Exam date", E.exam_date || "-"], ["Submission", data.submission_id || ""]];
+    rows.forEach(function (r, i) { var yy = by + 44 + i * 40; T(r[0] + ":", bx + 14, yy, "700 21px Hind, sans-serif", SOFT); T(String(r[1]).slice(0, 42), bx + 150, yy, "600 23px Hind, 'Noto Sans Devanagari', sans-serif", INK); g.strokeStyle = "#cbd5e1"; g.lineWidth = 1; g.beginPath(); g.moveTo(bx + 148, yy + 8); g.lineTo(bx + lw - 14, yy + 8); g.stroke(); });
+    var rx = bx + lw + 12; T(an ? "RESULT & ANALYSIS" : "RESULT SUMMARY", rx + 14, by + 34, "700 22px Rajdhani, Hind, sans-serif", NAVY);
+    T(fmt(S.raw_score, 4), rx + 14, by + 100, "800 58px Rajdhani, Hind, sans-serif", ORG); T("/ " + fmt(S.max_marks, 2) + " marks", rx + 18 + g.measureText(fmt(S.raw_score, 4)).width + 8, by + 100, "600 22px Hind, sans-serif", SOFT);
+    var st = [["Correct", S.correct, OK], ["Wrong", S.wrong, BAD], ["E", S.option_e, BLU], ["Blank", S.unattempted, "#B45309"], ["Deleted", data.deleted_count || 0, SOFT]];
+    st.forEach(function (c, i) { var cx = rx + 14 + i * Math.floor((rw - 20) / 5); T(c[1] == null ? "-" : c[1], cx, by + 150, "800 30px Rajdhani, Hind, sans-serif", c[2]); T(c[0], cx, by + 174, "600 16px Hind, sans-serif", SOFT); });
+    var rk = data.ranks; if (rk && rk.overall) T("Rank " + rk.overall.rank + " / " + rk.overall.participants + (rk.shift ? "   ·   Shift " + rk.shift.rank + " / " + rk.shift.participants : "") + (rk.category ? "   ·   " + (rk.category.name || "Cat.") + " " + rk.category.rank : ""), rx + 14, by + 212, "700 20px Hind, sans-serif", NAVY);
+    // grid
+    function bubble(x, yy, r, letter, a, o) {
+      var fill = null, stroke = PINK, tc = PINK, sel = a.selected === o, lw2 = 1.6;
+      if (sel) { if (an) { fill = a.result === "correct" ? OK : a.result === "wrong" ? BAD : BLU; } else fill = INK; stroke = fill; tc = "#fff"; }
+      g.beginPath(); g.arc(x, yy, r, 0, Math.PI * 2); if (fill) { g.fillStyle = fill; g.fill(); } g.strokeStyle = stroke; g.lineWidth = lw2; g.stroke();
+      if (an && a.correct === o && !sel) { g.beginPath(); g.arc(x, yy, r + 3, 0, Math.PI * 2); g.strokeStyle = OK; g.lineWidth = 3.4; g.stroke(); }
+      T(letter, x, yy + r * 0.38, "700 " + Math.round(r * 1.08) + "px Rajdhani, Hind, sans-serif", tc, "center");
+    }
+    var step = hasE ? 27 : 32, r = hasE ? 11 : 12;
+    for (var c = 0; c < cols; c++) {
+      var x0 = M + c * (colW + gap); g.strokeStyle = INK; g.lineWidth = 1.6; g.strokeRect(x0, gridTop, colW, 34 + per * rowH + (Math.ceil(per / 5) - 1) * blk + 8);
+      opts.forEach(function (o, k) { T(o, x0 + 52 + k * step, gridTop + 24, "800 19px Rajdhani, Hind, sans-serif", INK, "center"); });
+      A.slice(c * per, (c + 1) * per).forEach(function (a, i) {
+        var yy = gridTop + 34 + i * rowH + Math.floor(i / 5) * blk + 20;
+        T(a.qno, x0 + 36, yy + 6, "700 20px Rajdhani, Hind, sans-serif", INK, "right");
+        opts.forEach(function (o, k) { bubble(x0 + 52 + k * step, yy, r, o, a, o); });
+      });
+    }
+    var fy = H - 74;
+    if (an) { T("● right", M, fy, "700 20px Hind, sans-serif", OK); T("● wrong", M + 110, fy, "700 20px Hind, sans-serif", BAD); T("● E", M + 225, fy, "700 20px Hind, sans-serif", BLU); T("◯ green ring = correct key", M + 290, fy, "600 20px Hind, sans-serif", SOFT); }
+    else T("● marked by you   ◯ not marked", M, fy, "600 20px Hind, sans-serif", SOFT);
+    T("Predicted / unofficial result from the answers you entered. Not an official result of the recruiting board.", M, fy + 32, "400 19px Hind, sans-serif", SOFT);
+    drawLogo(g, W - M - 34, H - 86, 40); T("www.rajsso.in/omr", W - M - 44, fy + 32, "700 19px Hind, sans-serif", NAVY, "right");
+    return cv;
+  }
+
   function toJPEG(canvas) { return new Promise(function (res, rej) { canvas.toBlob(function (b) { b ? res(b) : rej(new Error("JPG export failed")); }, "image/jpeg", 0.92); }); }
   function toPDF(canvas, title) {
     var W = canvas.width, pageH = Math.floor(W * 1.4142), pages = [];
@@ -152,6 +218,6 @@
   }
   function save(blob, name) { var a = document.createElement("a"), u = URL.createObjectURL(blob); a.href = u; a.download = name; document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(u); a.remove(); }, 1500); }
 
-  var api = { buildPDF: buildPDF, renderCard: renderCard, renderAnalysis: renderAnalysis, toJPEG: toJPEG, toPDF: toPDF, save: save };
+  var api = { buildPDF: buildPDF, renderCard: renderCard, renderAnalysis: renderAnalysis, renderOMR: renderOMR, toJPEG: toJPEG, toPDF: toPDF, save: save };
   root.REPExport = api; if (typeof module !== "undefined" && module.exports) module.exports = api;
 })(typeof window !== "undefined" ? window : globalThis);

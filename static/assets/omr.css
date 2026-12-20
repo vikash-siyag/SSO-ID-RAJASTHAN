@@ -185,3 +185,48 @@ body.omr-page{margin:0;min-height:100vh;background:linear-gradient(180deg,#dbe7f
 .o-hr2 .o-livepill{flex:none}.o-sheets{flex:1 1 0!important;min-width:0}.o-sheets .livepill{overflow:hidden;text-overflow:ellipsis}.o-lang{flex:none}
 body.omr-page{display:block!important}.o-app{width:100%}
 .ranks3{grid-template-columns:repeat(auto-fit,minmax(100px,1fr))!important}.btngrid .btn:last-child:nth-child(odd){grid-column:1/-1}.o-sheets .livepill{font-size:.75rem;padding:7px 9px}
+
+/* ===================== v4: compact scale + OMR-sheet bubble layout ===================== */
+.o-app{font-size:14px}
+.o-hd{position:relative!important;top:auto!important;padding:9px 12px 10px;border-radius:0 0 18px 18px;gap:6px 10px}
+.o-logo{width:38px;height:38px;border-radius:12px;font-size:19px}
+.o-ttl h1{font-size:.98rem}.o-sub{font-size:.68rem}
+.o-out{min-height:34px;padding:6px 12px;font-size:.78rem}
+.o-lang button{padding:5px 10px;min-height:30px;font-size:.76rem}.o-livepill{font-size:.72rem;padding:4px 9px}
+.o-main{padding:12px 10px 4px}
+.o-app h2{font-size:1.08rem}.o-app h3{font-size:.98rem}
+.o-app .card{padding:12px;border-radius:18px;margin-bottom:11px}
+.o-app .btn{min-height:44px;font-size:.88rem;padding:8px 12px;border-radius:14px}.o-app .btn.big{margin-top:8px}
+.o-app .stp span,.o-app .stp button{font-size:.74rem;padding:8px 6px;min-width:70px}
+.o-app .sr{min-height:56px;padding:10px 12px;border-radius:15px;gap:12px}.o-app .sr b{font-size:.98rem}.o-app .sr .sym{font-size:1.8rem;min-width:40px}
+.o-app input:not([type=checkbox]),.o-app select{min-height:44px;font-size:.95rem}
+.o-app .heroform{padding:13px 14px;border-radius:16px}.o-app .heroform h2{font-size:1.02rem}.o-app .heroform p{font-size:.82rem}
+.avatar{width:46px;height:46px;border-radius:14px;font-size:1.05rem}.stud{padding:12px;border-radius:18px}.stud .nm{font-size:1.02rem}.stud .pills span{font-size:.74rem;padding:2px 9px}.stud .kvg b{font-size:.9rem}
+.o-app .scorehd{padding:10px 12px}.o-app .scorehd b{font-size:1rem}.o-app .chip2{font-size:.9rem;padding:4px 9px}
+.o-app .raw{padding:12px;border-radius:18px;margin:6px 0}.o-app .raw b{font-size:2.3rem}
+.o-app .tile{padding:8px 4px;border-radius:13px}.o-app .tile b{font-size:1.2rem}.o-app .tile small{font-size:.64rem}
+.ranks3 b{font-size:1.45rem!important}.ranks3>div{padding:9px 4px;border-radius:13px}
+.o-app .norm{padding:12px 14px;border-radius:18px}.o-app .norm .nv{font-size:1.7rem}
+.btngrid .btn{font-size:.82rem;min-height:42px}
+.o-app .calc>div{font-size:.84rem;padding:5px 2px}
+/* answer entry: OMR sheet look, 30 questions per screen (2 columns x 15 rows) */
+.o-app .topb{top:0;border-radius:0 0 14px 14px;margin:-12px -10px 10px;padding:8px 12px;font-size:.78rem}
+.o-app .chunk{padding:8px;border-radius:16px;border-width:1.5px}
+.ogrid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.ocol{border:1.5px solid #1f2937;border-radius:9px;padding:4px 3px 6px;background:#fff}[data-theme=dark] .ocol{background:#0f172a;border-color:#475569}
+.ohead{display:flex;align-items:center;padding:0 0 3px;border-bottom:1.5px solid #1f2937;margin-bottom:3px}.ohead b{width:24px;flex:none}.ohead span{flex:1;text-align:center;font-weight:800;font-size:.76rem;color:#111827}[data-theme=dark] .ohead span{color:#e2e8f0}
+.orow{display:flex;align-items:center;padding:1px 0;border-radius:7px;transition:background .3s}.orow.gap{margin-top:8px}
+.orow>b{width:24px;flex:none;text-align:right;padding-right:5px;font-size:.8rem;color:#111827}[data-theme=dark] .orow>b{color:#e2e8f0}
+.ob{flex:1;min-width:0;max-width:33px;aspect-ratio:1/1;margin:0 auto;border-radius:50%;border:1.6px solid #d6336c;background:#fff;color:#d6336c;font:700 .72rem inherit;font-family:inherit;padding:0;cursor:pointer;display:grid;place-items:center;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.ob:active{transform:scale(.9)}.ob.on{background:#111827;border-color:#111827;color:#fff}.ob.e{border-color:#f59e0b;color:#b45309}.ob.e.on{background:#f59e0b;border-color:#f59e0b;color:#000}
+.orow.flash{background:#fde68a}
+.navrow3{position:sticky;bottom:6px;display:grid;grid-template-columns:1fr 1.7fr 1fr;gap:7px;margin-top:9px;z-index:10}.navrow3 .btn{box-shadow:0 6px 16px rgba(0,0,0,.2);padding:8px 6px}
+.o-app .jmp{grid-template-columns:repeat(auto-fill,minmax(66px,1fr))}.o-app .jmp button{height:36px;font-size:.74rem}
+/* read-only OMR sheet (result + analysis) */
+.osheet{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:7px;margin-top:6px}
+.ob.s{pointer-events:none;max-width:21px;font-size:.58rem;cursor:default}.ocol.s .orow>b{width:22px;font-size:.72rem}.ocol.s .ohead span{font-size:.7rem}.ocol.s .orow.gap{margin-top:6px}
+.ob.s.ok{background:#059669;border-color:#059669;color:#fff}.ob.s.bad{background:#dc2626;border-color:#dc2626;color:#fff}.ob.s.blu{background:#2563eb;border-color:#2563eb;color:#fff}.ob.s.key{box-shadow:0 0 0 2px #059669}
+.o-app .cg{gap:8px}.o-app .cr{padding:2px 1px}.o-app .cr i{width:19px;height:19px;font-size:.6rem;line-height:16px}.o-app .cr b{min-width:26px}
+/* once the student starts, only the tool is shown (SEO text stays in the HTML for search engines) */
+body.omr-in .o-about{display:none}
+@media (max-width:420px){.o-app{font-size:13.5px}.ob{max-width:30px}.o-app .tiles{gap:6px}}

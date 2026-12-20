@@ -446,6 +446,7 @@ export async function studentRoutes(c) {
       shift_info: { no: shiftNo || null, of: shiftRows.length, date: (shiftRows.find((x) => x.id === s.shift_id) || {}).shift_date || null },
       breakdown: { correct_each: e.correct_marks, negative_each: Math.round(negEach * 1e4) / 1e4, negative_expr: e.negative_den === 1 ? String(e.negative_num) : `${e.negative_num}/${e.negative_den}`, qualify_marks: Math.round((s.max_marks * e.qualify_percent) / 100 * 100) / 100 },
       saves, links: linksOf(await getSt(e.id)),
+      my_answers: (await DB.prepare("SELECT qno,selected FROM omr_answers WHERE submission_id=? ORDER BY qno").bind(s.id).all()).results,
       deleted_count: (await DB.prepare("SELECT COUNT(*) n FROM omr_answers WHERE submission_id=? AND result IN ('cancelled','bonus')").bind(s.id).first()).n,
       student_name: e.export_show_name ? v?.name : null,
       shift: sh?.name, shift_id: s.shift_id, series: se, submission_valid: !!s.is_valid, attempts: { used: s.attempts_used, max: e.max_submissions, can_edit: s.attempts_used < e.max_submissions && e.status === "open" },

@@ -1,7 +1,7 @@
 {
  "url": "/p/sso-forget-id.html",
  "status": "published",
- "title": "SSO ID या पासवर्ड भूल गए? रीसेट गाइड 2026 | Forgot SSO ID",
+ "title": "SSO ID या पासवर्ड भूल गए? रीसेट गाइड 2027 | Forgot SSO ID",
  "description": "राजस्थान SSO ID या पासवर्ड भूल गए? मोबाइल OTP, जन आधार या SMS (RJ SSO 9223166166) से कुछ मिनट में रीसेट और रिकवर करें। स्टेप-बाय-स्टेप गाइड 2026।",
  "keywords": [
   "Forgot SSO ID",
@@ -11,12 +11,12 @@
   "RJ SSO 9223166166"
  ],
  "datePublished": "2026-01-15",
- "dateModified": "2026-11-28",
+ "dateModified": "2026-12-24",
  "author": "RajSSO Team",
  "ticker": "🔑 एसएमएस से पासवर्ड रिकवर करने हेतु 'RJ SSO PASSWORD' लिखकर 9223166166 पर भेजें।",
  "tickerBadge": "त्वरित सहायता",
  "type": "guide",
- "h1": "SSO ID या पासवर्ड भूल गए? रीसेट व रिकवरी गाइड 2026 (Forgot SSO ID)",
+ "h1": "SSO ID या पासवर्ड भूल गए? रीसेट व रिकवरी गाइड 2027 (Forgot SSO ID)",
  "cluster": "recovery",
  "hub": true,
  "icon": "🔑",

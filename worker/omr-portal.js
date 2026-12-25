@@ -34,12 +34,14 @@ const rid = () => crypto.randomUUID().replace(/-/g, "");
 // Step 1: open the portal form (cookies + hidden fields) and fetch its captcha image.
 export async function portalCaptcha(DB, examId, st) {
   const jar = {}; let hidden = {};
-  const get = async (url) => { const res = await fetch(url, { headers: { "User-Agent": UA, Cookie: jarStr(jar), Accept: "*/*" }, redirect: "follow", signal: AbortSignal.timeout(10000) }); absorb(jar, res); return res; };
+  const get = async (url, ms = 7000) => { const res = await fetch(url, { headers: { "User-Agent": UA, Cookie: jarStr(jar), Accept: "*/*" }, redirect: "follow", signal: AbortSignal.timeout(ms) }); absorb(jar, res); return res; };
+  const capGet = async () => { try { return await get(String(st.portal_captcha_url).replace("{rand}", String(Date.now()))); } catch { return await get(String(st.portal_captcha_url).replace("{rand}", String(Date.now())), 6000); } };
   try {
-    if (st.portal_form_url) { const r = await get(st.portal_form_url); hidden = parseHidden((await r.text()).slice(0, 1500000)); }
     let image = null;
     if (st.portal_captcha_url) {
-      const r = await get(String(st.portal_captcha_url).replace("{rand}", String(Date.now())));
+      let r = await capGet();
+      // The captcha servlet normally starts the session itself. Only load the (heavy) form page if no cookie came back.
+      if (!Object.keys(jar).length && st.portal_form_url) { const f = await get(st.portal_form_url, 9000); hidden = parseHidden((await f.text()).slice(0, 1500000)); r = await capGet(); }
       const ct = r.headers.get("content-type") || "";
       if (!r.ok || !/^image\//i.test(ct)) return { error: "The official portal did not return a captcha image. Please try again.", status: 502 };
       const buf = await r.arrayBuffer(); if (buf.byteLength > 300000) return { error: "Captcha image too large", status: 502 };

@@ -35,7 +35,7 @@ test('works even if the platform answers .html with a pretty-URL redirect (URL n
   const r = await get('/p/sso-login.html', {}, { ...env, ASSETS: assets(true) }); assert.equal(r.status, 200); assert.match(await r.text(), /SSO/);
 });
 test('redirects: apex->www, ?m=1 (old Blogger), duplicate pages, trailing slash, extensionless', async () => {
-  let r = await worker.fetch(new Request('https://rajsso.in/p/sso-login.html?m=1', { redirect: 'manual' }), env); assert.equal(r.status, 301); assert.equal(r.headers.get('location'), 'https://www.rajsso.in/p/sso-login.html?m=1');
+  let r = await worker.fetch(new Request('https://rajsso.in/p/sso-login.html?m=1', { redirect: 'manual' }), env); assert.equal(r.status, 301); assert.equal(r.headers.get('location'), 'https://www.rajsso.in/p/sso-login.html');
   r = await get('/p/sso-login.html?m=1'); assert.equal(r.status, 301); assert.equal(r.headers.get('location'), '/p/sso-login.html');
   r = await get('/?m=1'); assert.equal(r.headers.get('location'), '/');
   r = await get('/blog/how-to-create-sso-id.html'); assert.equal(r.status, 301); assert.equal(r.headers.get('location'), '/2026/02/sso-id-kaise-banaye-2026.html');

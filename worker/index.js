@@ -108,21 +108,29 @@ async function fetchAsset(env, url, request) {
 async function site(request, env, url) {
   const m = request.method;
   if (m !== 'GET' && m !== 'HEAD') return new Response('Method Not Allowed', { status: 405, headers: { Allow: 'GET, HEAD' } });
-  let p = url.pathname;
-  const sp = url.searchParams;
-  // canonical host + tracking/legacy-blogger params
-  if (url.hostname === 'rajsso.in') return redirect('https://www.rajsso.in' + p + url.search);
-  if (sp.has('m') || sp.has('amp') || sp.get('output') === 'amp') { sp.delete('m'); sp.delete('amp'); sp.delete('output'); const q = sp.toString(); return redirect(p + (q ? '?' + q : '')); }
-  if (REDIRECTS[p]) return redirect(REDIRECTS[p]);
-  if (p.length > 1 && p.endsWith('/index.html')) return redirect(p.slice(0, -10));
-  if (p !== '/' && !p.endsWith('/') && !/\.[a-z0-9]+$/i.test(p)) {                 // /omr -> /omr/ ; /about -> /about.html
-    const dir = await env.ASSETS.fetch(new Request(new URL(p + '/index.html', url).toString(), { method: 'GET' }));
-    return redirect(dir.status === 200 ? p + '/' : p + '.html');
+  const p = url.pathname;
+  const sp = new URLSearchParams(url.search);
+  // One hop only: protocol, host, Blogger params and path are fixed in a single 301.
+  const prod = url.hostname === 'rajsso.in' || url.hostname === 'www.rajsso.in';
+  const fixOrigin = prod && (url.hostname === 'rajsso.in' || url.protocol === 'http:');
+  let dropped = false;
+  if (sp.has('m') || sp.has('amp') || sp.get('output') === 'amp') { sp.delete('m'); sp.delete('amp'); sp.delete('output'); dropped = true; }
+  let to = REDIRECTS[p] || (p.endsWith('/index.html') ? p.slice(0, -10) : p);
+  if (to !== '/' && !to.endsWith('/') && !/\.[a-z0-9]+$/i.test(to)) {          // /omr -> /omr/ ; /about -> /about.html ; unknown -> real 404
+    for (const [probe, dest] of [[to + '/index.html', to + '/'], [to + '.html', to + '.html']]) {
+      const r = await env.ASSETS.fetch(new Request(new URL(probe, url).toString(), { method: 'GET' }));
+      if (r.status === 200) { to = dest; break; }
+    }
+  }
+  if (fixOrigin || dropped || to !== p) {
+    const q = dropped ? (sp.toString() ? '?' + sp : '') : url.search;
+    return redirect((fixOrigin ? 'https://www.rajsso.in' : '') + to + q);
   }
   let res = await fetchAsset(env, url, request), status = res.status;
   if (status === 404) { res = await fetchAsset(env, new URL('/404.html', url), request); status = 404; }
   const h = new Headers(res.headers);
   for (const [k, v] of Object.entries(SEC)) h.set(k, v);
+  if (url.hostname.endsWith('.workers.dev')) h.set('X-Robots-Tag', 'noindex');   // keep the preview host out of search
   const ct = h.get('Content-Type') || '';
   const priv = p.startsWith('/admin');
   if (priv) { h.set('Cache-Control', 'no-store'); h.set('X-Robots-Tag', 'noindex, nofollow'); }

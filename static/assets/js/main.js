@@ -133,7 +133,7 @@ function initSsoValidator() {
         typeHint = 'Govt Employee / RajKaj ID (राजकीय कर्मचारी)';
       }
 
-      resultBox.innerHTML = `✅ <strong>मान्य एसएसओ आईडी फॉर्मेट (Valid Format)!</strong><br>
+      resultBox.innerHTML = `✅ <strong>फॉर्मेट ठीक दिखता है</strong> (यह अनौपचारिक जांच है; आधिकारिक पुष्टि SSO पोर्टल पर करें)<br>
         ID: <code>${val}</code> | प्रकार: <strong>${typeHint}</strong><br>
         <span style="font-size: 0.85em;">आप इस आईडी से <a href="https://sso.rajasthan.gov.in" target="_blank" rel="noopener" style="text-decoration:underline; font-weight:700;">आधिकारिक SSO पोर्टल</a> पर लॉगिन कर सकते हैं।</span>`;
       resultBox.classList.add('valid', 'show');

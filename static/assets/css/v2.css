@@ -51,3 +51,5 @@ details.faq-item .faq-answer{padding:0 1.2rem 1rem;max-height:none;display:block
 .responsive-table th,.responsive-table td{border:1px solid var(--border-color);padding:.65rem .8rem;text-align:left;vertical-align:top}
 .responsive-table th{background:var(--bg-subtle)}
 @media print{.gov-top-bar,.site-header,.guide-sidebar,.site-footer,.cta-box,.related-section{display:none!important}}
+
+.key-facts{width:100%;border-collapse:collapse;margin:1rem 0}.key-facts caption{text-align:left;font-weight:700}.key-facts th,.key-facts td{border:1px solid #8884;padding:.5rem;text-align:left;overflow-wrap:anywhere}

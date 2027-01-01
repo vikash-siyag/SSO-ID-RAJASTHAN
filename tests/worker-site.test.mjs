@@ -94,10 +94,12 @@ test('OMR: /omr/ pages embed the app; old /omr/app.html redirects; exam deep-lin
   assert.equal((await get('/assets/omr.js')).status, 200); assert.equal((await get('/assets/omr-export.js')).status, 200);
 });
 
-test('ORIGINAL pages are served byte-for-byte (rankings protection)', async () => {
+test('ORIGINAL pages are served unchanged apart from inlined CSS', async () => {
   const fs2 = await import('node:fs');
+  const { inlineCss } = await import('../lib/lazy.mjs');
+  const css = fs2.readFileSync(new URL('../static/assets/css/style.css', import.meta.url), 'utf8');
   for (const [url, file] of [['/', 'index.html'], ['/p/sso-login.html', 'p/sso-login.html'], ['/2026/02/sso-id-kaise-banaye-2026.html', '2026/02/sso-id-kaise-banaye-2026.html'], ['/blog/rajasthan-sso-kya-hai.html', 'blog/rajasthan-sso-kya-hai.html'], ['/about.html', 'about.html']]) {
     const r = await get(url); assert.equal(r.status, 200, url);
-    assert.equal(await r.text(), fs2.readFileSync(new URL('../legacy/' + file, import.meta.url), 'utf8'), url + ' must equal the original HTML');
+    assert.equal(await r.text(), inlineCss(fs2.readFileSync(new URL('../legacy/' + file, import.meta.url), 'utf8'), css), url + ' must equal the original HTML');
   }
 });

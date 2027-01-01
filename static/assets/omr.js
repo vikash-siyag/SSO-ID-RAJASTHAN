@@ -67,7 +67,7 @@ function studentCard(vr,e){const c=JSON.parse(localStorage.getItem("omr_card_"+e
 
 /* ---------- verification (public) ---------- */
 function verifyView(e,d,old){const vi=d.verify,off=vi.mode==="official",portal=vi.mode==="portal";
- const app=el("input",{placeholder:"Application No. (e.g. 2026XXXXXXXX)",autocomplete:"off",inputmode:"text","aria-label":"Application number"});
+ const app=el("input",{placeholder:"Application No. (e.g. 2027XXXXXXXX)",autocomplete:"off",inputmode:"text","aria-label":"Application number"});
  const nm=el("input",{placeholder:"Your name (as on admit card)",autocomplete:"name"}),roll=el("input",{placeholder:"Roll number (if you have it)"}),proof=el("input",{placeholder:d.files_enabled?"Admit-card link (optional if you upload next)":"Downloaded admit-card link (Google Drive / https) *"});
  const sel=(ph,opts)=>el("select",{"aria-label":ph},el("option",{value:""},ph),opts.map(o=>el("option",{value:o[0]},o[1])));
  const dd=sel("Day",Array.from({length:31},(_,i)=>[pad2(i+1),i+1])),mm=sel("Month",["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"].map((m,i)=>[pad2(i+1),m])),yy0=new Date().getFullYear(),yy=sel("Year",Array.from({length:yy0-14-1949},(_,i)=>[String(yy0-15-i),yy0-15-i]));

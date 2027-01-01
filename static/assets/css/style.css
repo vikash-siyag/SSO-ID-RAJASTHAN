@@ -1452,3 +1452,12 @@ html, body { max-width: 100%; overflow-x: clip; }
 
 .omr-promo{margin-top:18px;border-top:4px solid var(--accent)}.omr-promo-btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
 .omr-promo-btns .btn{flex:1 1 150px;text-align:center;text-decoration:none;padding:13px 16px;border-radius:12px;font-weight:700}.omr-promo-all{flex:1 1 100%;color:var(--primary);font-weight:700;text-decoration:none}
+
+/* Accessibility: contrast and visible links */
+:root{--secondary:#c2410c}
+[data-theme="dark"] :is(.section-tag,.service-hindi-title,.service-link,.brand-title span){color:#fb923c}
+.footer-bottom{color:#94a3b8}
+main :is(p,li,td) a:not([class]),main div>a:not([class]){text-decoration:underline;text-underline-offset:2px}
+[data-theme="dark"] :is(p,li,td,div)>a:not([class]),[data-theme="dark"] a:has(>.portal-btn-label),[data-theme="dark"] .portal-btn,[data-theme="dark"] .portal-btn *{color:#93c5fd}
+footer a:not([class]),[data-theme="dark"] footer a:not([class]){color:#93c5fd}
+footer .brand-title span{color:#fb923c}

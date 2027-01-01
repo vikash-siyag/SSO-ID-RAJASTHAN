@@ -1,4 +1,5 @@
 // rajsso.in – one Cloudflare Worker: static site (ASSETS) + redirects/headers + API (admin login, contact form, OMR).
+import { handleLive } from './live.js';
 import { handleOmr } from './omr.js';
 import { getAdmin, hashPassword, verifyPassword, createSession, sha256, randomHex } from './auth.js';
 import { REDIRECTS } from './generated.js';
@@ -143,6 +144,7 @@ async function site(request, env, url) {
 
 export default {
   async fetch(request, env) {
+    { const u = new URL(request.url); if (u.hostname !== 'rajsso.in' && !(u.hostname === 'www.rajsso.in' && u.protocol === 'http:')) { const r = await handleLive(request, env, u, { getAdmin }); if (r) return r; } }
     const url = new URL(request.url);
     if (url.pathname.startsWith('/api/')) return api(request, env, url);
     return site(request, env, url);
